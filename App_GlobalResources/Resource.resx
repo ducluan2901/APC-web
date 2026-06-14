@@ -1,0 +1,3567 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="FailureTextLogin" xml:space="preserve">
+    <value>Wrong Username or Password</value>
+  </data>
+  <data name="LanguageText" xml:space="preserve">
+    <value>Select Language</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Viễn Thông Bình Dương</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="PasswordRequiredErrorMessage" xml:space="preserve">
+    <value>Required Password</value>
+  </data>
+  <data name="RememberMeText" xml:space="preserve">
+    <value>Remember</value>
+  </data>
+  <data name="Slogan" xml:space="preserve">
+    <value>"Turning the shortages of yesterday into the availability of today and the perfection of tomorrow"</value>
+  </data>
+  <data name="ThemeText" xml:space="preserve">
+    <value>Select Theme</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="UserNameRequiredErrorMessage" xml:space="preserve">
+    <value>Required Username</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="LoginStatus" xml:space="preserve">
+    <value>You are not Logged in!</value>
+  </data>
+  <data name="LoginToDo" xml:space="preserve">
+    <value>to check your messages.</value>
+  </data>
+  <data name="SubHeader" xml:space="preserve">
+    <value>&lt;p&gt;CT-IN is your &lt;b&gt;&lt;font size="2" color="#ff9900" face="Arial"&gt;right choice&lt;/font&gt;&lt;/b&gt; for Telecommunications and IT services. The center of our
+        activities is:&lt;br&gt;
+        &lt;br&gt;
+   &lt;ul&gt;     &lt;li&gt; To
+        give the highest satisfactions to customers' needs &lt;/li&gt;
+       &lt;li&gt;To
+        provide the best
+        solutions, products and engineering&amp;nbsp;services&lt;/li&gt;
+       &lt;li&gt;To
+        develop Win-Win Partnership relations&lt;/li&gt;
+
+       &lt;li&gt;For
+        shareholders' values&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="WelcomeSite" xml:space="preserve">
+    <value>Welcome to &lt;b&gt;CT-IN&lt;/b&gt;</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Administrators</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>Backup</value>
+  </data>
+  <data name="Bans" xml:space="preserve">
+    <value>Bans</value>
+  </data>
+  <data name="Blocks" xml:space="preserve">
+    <value>Blocks</value>
+  </data>
+  <data name="Configuration" xml:space="preserve">
+    <value>Configuration</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="HotNew" xml:space="preserve">
+    <value>Hot News</value>
+  </data>
+  <data name="InsertingData" xml:space="preserve">
+    <value>Inserting Data</value>
+  </data>
+  <data name="Members" xml:space="preserve">
+    <value>Members</value>
+  </data>
+  <data name="Messages" xml:space="preserve">
+    <value>Messages</value>
+  </data>
+  <data name="Moudules" xml:space="preserve">
+    <value>Moudules</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>News</value>
+  </data>
+  <data name="NewsLetter" xml:space="preserve">
+    <value>News Letter</value>
+  </data>
+  <data name="Surveys" xml:space="preserve">
+    <value>Surveys</value>
+  </data>
+  <data name="BackText" xml:space="preserve">
+    <value>&amp;nbsp;Back &amp;nbsp;</value>
+  </data>
+  <data name="DisplayPaging" xml:space="preserve">
+    <value>Displaying results {0}-{1} (of {2}) </value>
+  </data>
+  <data name="FirstText" xml:space="preserve">
+    <value>&amp;nbsp;First &amp;nbsp;</value>
+  </data>
+  <data name="LabelText" xml:space="preserve">
+    <value>Page &amp;nbsp;</value>
+  </data>
+  <data name="LastText" xml:space="preserve">
+    <value>&amp;nbsp;Last &amp;nbsp;</value>
+  </data>
+  <data name="NextText" xml:space="preserve">
+    <value>&amp;nbsp;Next &amp;nbsp;</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Accept</value>
+  </data>
+  <data name="AccountInfor" xml:space="preserve">
+    <value>Account Information</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="Agree" xml:space="preserve">
+    <value>I agree</value>
+  </data>
+  <data name="Birthday" xml:space="preserve">
+    <value>Birthday</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirm Password</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Fullname" xml:space="preserve">
+    <value>Fullname</value>
+  </data>
+  <data name="ID" xml:space="preserve">
+    <value>Identify</value>
+  </data>
+  <data name="Man" xml:space="preserve">
+    <value>Male</value>
+  </data>
+  <data name="Mobile" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="PersonalInfo" xml:space="preserve">
+    <value>Personal Information</value>
+  </data>
+  <data name="RegistrationPolicy" xml:space="preserve">
+    <value>Registration Policy</value>
+  </data>
+  <data name="RequiredBirthday" xml:space="preserve">
+    <value>Required Birthday</value>
+  </data>
+  <data name="RequiredConfirmPassword" xml:space="preserve">
+    <value>Required Confirm Password</value>
+  </data>
+  <data name="RequiredEmail" xml:space="preserve">
+    <value>Required Email</value>
+  </data>
+  <data name="RequiredFullname" xml:space="preserve">
+    <value>Required Fullname</value>
+  </data>
+  <data name="RequiredID" xml:space="preserve">
+    <value>Required Identify</value>
+  </data>
+  <data name="RequiredPasswordCompare" xml:space="preserve">
+    <value>Password is not match</value>
+  </data>
+  <data name="RequiredSex" xml:space="preserve">
+    <value>Required Sex</value>
+  </data>
+  <data name="RequireValidID" xml:space="preserve">
+    <value>Invalid Identify</value>
+  </data>
+  <data name="Sex" xml:space="preserve">
+    <value>Sex</value>
+  </data>
+  <data name="SuccessfulCreateUser" xml:space="preserve">
+    <value>You created user successfully.</value>
+  </data>
+  <data name="Woman" xml:space="preserve">
+    <value>Female</value>
+  </data>
+  <data name="RequiredAgree" xml:space="preserve">
+    <value>You have to agree with Policy Registration</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Account</value>
+  </data>
+  <data name="AccountDescription" xml:space="preserve">
+    <value>This Module allows users view and edit personal information in website.</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AdminDescription" xml:space="preserve">
+    <value>Administration Modules allows Administrators manage all of activities in website.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Do you really want to delete this record? &lt;br&gt;If it's true, please click </value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Customers" xml:space="preserve">
+    <value>Customers</value>
+  </data>
+  <data name="DefaultError" xml:space="preserve">
+    <value>Have an error in creating processing. Contact with Administrators to complete Registration.</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="DuplicateEmail" xml:space="preserve">
+    <value>Existed Email. Try another one!</value>
+  </data>
+  <data name="DuplicateUsername" xml:space="preserve">
+    <value>Existed Username. Try another one!</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Forgot Password?</value>
+  </data>
+  <data name="here" xml:space="preserve">
+    <value>here</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="InActive" xml:space="preserve">
+    <value>InActive</value>
+  </data>
+  <data name="InvalidAnswer" xml:space="preserve">
+    <value>Invalid Answer.</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Invalid Email.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Invalid Password.</value>
+  </data>
+  <data name="InvalidQuestion" xml:space="preserve">
+    <value>Invalid Question.</value>
+  </data>
+  <data name="InvalidUserName" xml:space="preserve">
+    <value>Invalid Username.</value>
+  </data>
+  <data name="LoginText" xml:space="preserve">
+    <value>Welcome to &lt;b&gt;CT-IN&lt;/b&gt;</value>
+  </data>
+  <data name="NameCat" xml:space="preserve">
+    <value>Category  Name</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Products" xml:space="preserve">
+    <value>Products</value>
+  </data>
+  <data name="ProviderError" xml:space="preserve">
+    <value>Provider Error.</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>Return</value>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="SuccessfulAdd" xml:space="preserve">
+    <value>You added successfully</value>
+  </data>
+  <data name="SuccessfulDelete" xml:space="preserve">
+    <value>You deleted successfully</value>
+  </data>
+  <data name="SuccessfulEdit" xml:space="preserve">
+    <value>You edited successfully</value>
+  </data>
+  <data name="SuccessfulRegistration" xml:space="preserve">
+    <value>Congratulation, you registered successfully. You can use this account to access website.</value>
+  </data>
+  <data name="UnderContent" xml:space="preserve">
+    <value>&lt;marquee&gt;Welcome to CT-IN's website&lt;/marquee&gt;</value>
+  </data>
+  <data name="UserRejected" xml:space="preserve">
+    <value>User Rejected!</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="WelcomeUser" xml:space="preserve">
+    <value>Hello &lt;b&gt;{0}&lt;/b&gt;</value>
+  </data>
+  <data name="CategoryInfo" xml:space="preserve">
+    <value>Category Information</value>
+  </data>
+  <data name="RequiredNameCat" xml:space="preserve">
+    <value>Required  Category name</value>
+  </data>
+  <data name="BeginContent" xml:space="preserve">
+    <value>Begin Part</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="ErrorMessage" xml:space="preserve">
+    <value>There is some errors in processing</value>
+  </data>
+  <data name="ExtendedContent" xml:space="preserve">
+    <value>Extend Part</value>
+  </data>
+  <data name="ImageNew" xml:space="preserve">
+    <value>Image New</value>
+  </data>
+  <data name="IsDicussion" xml:space="preserve">
+    <value>Is Dicussion?</value>
+  </data>
+  <data name="NewInfo" xml:space="preserve">
+    <value>New Information</value>
+  </data>
+  <data name="Non" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="OnHomePage" xml:space="preserve">
+    <value>Is on Homepage?</value>
+  </data>
+  <data name="RequiredBeginContent" xml:space="preserve">
+    <value>Required Begin Part</value>
+  </data>
+  <data name="RequiredExtendedContent" xml:space="preserve">
+    <value>Required Extend Part</value>
+  </data>
+  <data name="RequiredTitle" xml:space="preserve">
+    <value>Required Title</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="onTime" xml:space="preserve">
+    <value>on</value>
+  </data>
+  <data name="PostedBy" xml:space="preserve">
+    <value>Posted by</value>
+  </data>
+  <data name="UploadImageError" xml:space="preserve">
+    <value>Only upload image in filetype: jpg, jpeg, gif.</value>
+  </data>
+  <data name="NewestNews" xml:space="preserve">
+    <value>Today's Popular Articles:</value>
+  </data>
+  <data name="HotProducts" xml:space="preserve">
+    <value>Hot Products</value>
+  </data>
+  <data name="ProductDescription" xml:space="preserve">
+    <value>Product Description</value>
+  </data>
+  <data name="ProductImage" xml:space="preserve">
+    <value>Product Image</value>
+  </data>
+  <data name="ProductInfo" xml:space="preserve">
+    <value>Product Information</value>
+  </data>
+  <data name="ProductName" xml:space="preserve">
+    <value>Product Name</value>
+  </data>
+  <data name="ProductType" xml:space="preserve">
+    <value>Product Type</value>
+  </data>
+  <data name="ProductTypeInfo" xml:space="preserve">
+    <value>Product Type Information</value>
+  </data>
+  <data name="ProductUnitCost" xml:space="preserve">
+    <value>Product Unit Cost</value>
+  </data>
+  <data name="RequiredProductDescription" xml:space="preserve">
+    <value>Required Product Description</value>
+  </data>
+  <data name="RequiredProductName" xml:space="preserve">
+    <value>Required Product Name</value>
+  </data>
+  <data name="RequiredProductTypeName" xml:space="preserve">
+    <value>Required Product Type Name</value>
+  </data>
+  <data name="RequiredProductUnitCost" xml:space="preserve">
+    <value>Required Product Unit Cost</value>
+  </data>
+  <data name="CatsMan" xml:space="preserve">
+    <value>Categories Managements</value>
+  </data>
+  <data name="NewsMan" xml:space="preserve">
+    <value>News Managements</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="AddToCart" xml:space="preserve">
+    <value>Add to cart</value>
+  </data>
+  <data name="Cart" xml:space="preserve">
+    <value>Cart</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="RemoveAllItem" xml:space="preserve">
+    <value>Remove all items</value>
+  </data>
+  <data name="RemoveItem" xml:space="preserve">
+    <value>(Remove item)</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Comment</value>
+  </data>
+  <data name="ConfirmOrder" xml:space="preserve">
+    <value>Confirm order</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Contact Information</value>
+  </data>
+  <data name="ContactName" xml:space="preserve">
+    <value>Contact's name</value>
+  </data>
+  <data name="Fax" xml:space="preserve">
+    <value>Fax</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NonOrderStatus" xml:space="preserve">
+    <value>Not order yet</value>
+  </data>
+  <data name="OrderedStatus" xml:space="preserve">
+    <value>Ordered</value>
+  </data>
+  <data name="RequiredContactName" xml:space="preserve">
+    <value>Required Contact's name</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Tel" xml:space="preserve">
+    <value>Tel</value>
+  </data>
+  <data name="Web" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="GetRSS" xml:space="preserve">
+    <value>Get Rss data</value>
+  </data>
+  <data name="RequiredRSSChanel" xml:space="preserve">
+    <value>Required Rss Chanel</value>
+  </data>
+  <data name="RSSChanel" xml:space="preserve">
+    <value>Rss Chanel</value>
+  </data>
+  <data name="RSSChanelInfo" xml:space="preserve">
+    <value>Rss Chanel Information</value>
+  </data>
+  <data name="RSSExchangeRate" xml:space="preserve">
+    <value>Rss exchange rate</value>
+  </data>
+  <data name="RSSNews" xml:space="preserve">
+    <value>Rss news</value>
+  </data>
+  <data name="RSSPath" xml:space="preserve">
+    <value>Rss path</value>
+  </data>
+  <data name="RSSType" xml:space="preserve">
+    <value>Rss type</value>
+  </data>
+  <data name="Fail" xml:space="preserve">
+    <value>fail (s)</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>success (es)</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Read more</value>
+  </data>
+  <data name="RSSBuy" xml:space="preserve">
+    <value>Buy</value>
+  </data>
+  <data name="RSSCurrencyCode" xml:space="preserve">
+    <value>CurrencyCode</value>
+  </data>
+  <data name="RSSSell" xml:space="preserve">
+    <value>Sell</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>User's group</value>
+  </data>
+  <data name="GroupInfo" xml:space="preserve">
+    <value>Group's information</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Group's name</value>
+  </data>
+  <data name="RequiredGroupName" xml:space="preserve">
+    <value>Required group's name</value>
+  </data>
+  <data name="Roles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="RequiredUserRole" xml:space="preserve">
+    <value>Required Role</value>
+  </data>
+  <data name="RequiredRole" xml:space="preserve">
+    <value>Required Role</value>
+  </data>
+  <data name="Rules" xml:space="preserve">
+    <value>Rule</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Allow</value>
+  </data>
+  <data name="AllUser" xml:space="preserve">
+    <value>All Users (*)</value>
+  </data>
+  <data name="Anonymous" xml:space="preserve">
+    <value>Anonymous Users (?)</value>
+  </data>
+  <data name="CreateNewRuleFor" xml:space="preserve">
+    <value>Create new rule for</value>
+  </data>
+  <data name="Deny" xml:space="preserve">
+    <value>Deny</value>
+  </data>
+  <data name="Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="InheritedFromHigherLevel" xml:space="preserve">
+    <value>Inherited from higher level</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="RuleAppliesTo" xml:space="preserve">
+    <value>Rule applies to:</value>
+  </data>
+  <data name="SelectRole" xml:space="preserve">
+    <value>Select role</value>
+  </data>
+  <data name="SelectUser" xml:space="preserve">
+    <value>Select user</value>
+  </data>
+  <data name="ThisRole" xml:space="preserve">
+    <value>This role:</value>
+  </data>
+  <data name="ThisUser" xml:space="preserve">
+    <value>This user:</value>
+  </data>
+  <data name="Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>(Change your password?)</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>New pasword</value>
+  </data>
+  <data name="NewPasswordConfirm" xml:space="preserve">
+    <value>Confirm new password</value>
+  </data>
+  <data name="RequiredNewPassword" xml:space="preserve">
+    <value>Required new password</value>
+  </data>
+  <data name="RequiredPassword" xml:space="preserve">
+    <value>Required password</value>
+  </data>
+  <data name="SuccessfulChangePassword" xml:space="preserve">
+    <value>Change password successfully</value>
+  </data>
+  <data name="WrongPassword" xml:space="preserve">
+    <value>Wrong password</value>
+  </data>
+  <data name="RequiredServiceName" xml:space="preserve">
+    <value>Required Service Name</value>
+  </data>
+  <data name="RequiredServiceTypeName" xml:space="preserve">
+    <value>Required Service Type Name</value>
+  </data>
+  <data name="RequiredServiceUnitCost" xml:space="preserve">
+    <value>Required Service Unit Cost</value>
+  </data>
+  <data name="ServiceImage" xml:space="preserve">
+    <value>Service Image</value>
+  </data>
+  <data name="ServiceInfo" xml:space="preserve">
+    <value>Services Information</value>
+  </data>
+  <data name="ServiceName" xml:space="preserve">
+    <value>Service's Name</value>
+  </data>
+  <data name="ServiceType" xml:space="preserve">
+    <value>Service type</value>
+  </data>
+  <data name="ServiceTypeInfo" xml:space="preserve">
+    <value>Service type information</value>
+  </data>
+  <data name="ServiceUnitCost" xml:space="preserve">
+    <value>Service Unit Cost</value>
+  </data>
+  <data name="isRequiredServicesProperties" xml:space="preserve">
+    <value>Is Required Services's Property?</value>
+  </data>
+  <data name="RequiredServicePropertiesName" xml:space="preserve">
+    <value>Required Servies's Property Name</value>
+  </data>
+  <data name="RequiredServicePropertiesType" xml:space="preserve">
+    <value>Reuqired Servies's Property Type</value>
+  </data>
+  <data name="ServiceProperties" xml:space="preserve">
+    <value>Services's Properties</value>
+  </data>
+  <data name="ServicePropertiesInfo" xml:space="preserve">
+    <value>Services'sProperty Information</value>
+  </data>
+  <data name="ServicePropertiesName" xml:space="preserve">
+    <value>Servies's Property Name</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="RegisterService" xml:space="preserve">
+    <value>Register Services</value>
+  </data>
+  <data name="HotServices" xml:space="preserve">
+    <value>Hot services</value>
+  </data>
+  <data name="Cost" xml:space="preserve">
+    <value>Cost</value>
+  </data>
+  <data name="SumQuantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="RegisteredDate" xml:space="preserve">
+    <value>Registered Date</value>
+  </data>
+  <data name="AccountName" xml:space="preserve">
+    <value>Account Name</value>
+  </data>
+  <data name="Bank" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="ContractInfo" xml:space="preserve">
+    <value>ContractInfo</value>
+  </data>
+  <data name="CustomerAddr" xml:space="preserve">
+    <value>Customer Address</value>
+  </data>
+  <data name="CustomerCode" xml:space="preserve">
+    <value>Customer Code</value>
+  </data>
+  <data name="CustomerInfo" xml:space="preserve">
+    <value>Customer Infomation</value>
+  </data>
+  <data name="CustomerName" xml:space="preserve">
+    <value>Customer Name</value>
+  </data>
+  <data name="ExpireDate" xml:space="preserve">
+    <value>Expire Date</value>
+  </data>
+  <data name="IdentifyNum" xml:space="preserve">
+    <value>Identify Number</value>
+  </data>
+  <data name="IdentifyType" xml:space="preserve">
+    <value>Identify Type</value>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>Issued Date</value>
+  </data>
+  <data name="IssueLocation" xml:space="preserve">
+    <value>Issued Location</value>
+  </data>
+  <data name="PaymentInfo" xml:space="preserve">
+    <value>Payment Information</value>
+  </data>
+  <data name="AccountNum" xml:space="preserve">
+    <value>Account Number</value>
+  </data>
+  <data name="BillAddr" xml:space="preserve">
+    <value>Billing Address</value>
+  </data>
+  <data name="BillDate" xml:space="preserve">
+    <value>Billing Date</value>
+  </data>
+  <data name="BillType" xml:space="preserve">
+    <value>Billing Type</value>
+  </data>
+  <data name="ContractStatus" xml:space="preserve">
+    <value>ContractStatus</value>
+  </data>
+  <data name="DemandType" xml:space="preserve">
+    <value>Demand Type</value>
+  </data>
+  <data name="Devices" xml:space="preserve">
+    <value>Devices</value>
+  </data>
+  <data name="MoneyType" xml:space="preserve">
+    <value>Money Type</value>
+  </data>
+  <data name="PaymentAddr" xml:space="preserve">
+    <value>Payment Address</value>
+  </data>
+  <data name="PaymentCode" xml:space="preserve">
+    <value>Payment Code</value>
+  </data>
+  <data name="PaymentName" xml:space="preserve">
+    <value>Payment Name</value>
+  </data>
+  <data name="PaymentType" xml:space="preserve">
+    <value>Payment Type</value>
+  </data>
+  <data name="Representative" xml:space="preserve">
+    <value>Representative</value>
+  </data>
+  <data name="RepTel" xml:space="preserve">
+    <value>Tel</value>
+  </data>
+  <data name="ResidentAddr" xml:space="preserve">
+    <value>Resident Address</value>
+  </data>
+  <data name="SubcriberAddr" xml:space="preserve">
+    <value>Subcriber Address</value>
+  </data>
+  <data name="SubcriberName" xml:space="preserve">
+    <value>Subcriber Name</value>
+  </data>
+  <data name="SubcriberNum" xml:space="preserve">
+    <value>Subcriber Number</value>
+  </data>
+  <data name="SubcriberStatus" xml:space="preserve">
+    <value>Subcriber Status</value>
+  </data>
+  <data name="TelBook" xml:space="preserve">
+    <value>Telbook</value>
+  </data>
+  <data name="TelBookName" xml:space="preserve">
+    <value>Telbook's Name</value>
+  </data>
+  <data name="TotalMoney" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="ValueAddedService" xml:space="preserve">
+    <value>Value Added Services</value>
+  </data>
+  <data name="AddService" xml:space="preserve">
+    <value>Add Service</value>
+  </data>
+  <data name="ContinueAddSubcriber" xml:space="preserve">
+    <value>Add Another Subcriber</value>
+  </data>
+  <data name="ReturnContract" xml:space="preserve">
+    <value>Return to the Contract</value>
+  </data>
+  <data name="ReturnContractList" xml:space="preserve">
+    <value>Return to the contract list</value>
+  </data>
+  <data name="ReturnSubcriberList" xml:space="preserve">
+    <value>Return to the subcriber list</value>
+  </data>
+  <data name="SuccessfulAddSubcriber" xml:space="preserve">
+    <value>Added Subcriber Successfully</value>
+  </data>
+  <data name="TaxNum" xml:space="preserve">
+    <value>Tax Number</value>
+  </data>
+  <data name="ContinueAddAnother" xml:space="preserve">
+    <value>Add Another Record</value>
+  </data>
+  <data name="DeviceInfo" xml:space="preserve">
+    <value>Device information</value>
+  </data>
+  <data name="RequiredDeviceName" xml:space="preserve">
+    <value>Required device's name</value>
+  </data>
+  <data name="TellService" xml:space="preserve">
+    <value>Tell service</value>
+  </data>
+  <data name="RepresentativeName" xml:space="preserve">
+    <value>Representative Name</value>
+  </data>
+  <data name="RepresentativePosition" xml:space="preserve">
+    <value>Representative Position</value>
+  </data>
+  <data name="ResidentAddress" xml:space="preserve">
+    <value>Resident Address</value>
+  </data>
+  <data name="ResidentEmail" xml:space="preserve">
+    <value>Resident Email</value>
+  </data>
+  <data name="ResidentFax" xml:space="preserve">
+    <value>Resident Fax</value>
+  </data>
+  <data name="ResidentTel" xml:space="preserve">
+    <value>Resident Tel</value>
+  </data>
+  <data name="RequiredCustomerAddr" xml:space="preserve">
+    <value>Require Customer Address</value>
+  </data>
+  <data name="RequiredCustomerCode" xml:space="preserve">
+    <value>Require CustomerCode</value>
+  </data>
+  <data name="RequiredCustomerName" xml:space="preserve">
+    <value>Require CustomerName</value>
+  </data>
+  <data name="RequiredIN" xml:space="preserve">
+    <value>Require Identify Number</value>
+  </data>
+  <data name="PaymentDate" xml:space="preserve">
+    <value>Payment Date</value>
+  </data>
+  <data name="ValueDate" xml:space="preserve">
+    <value>Value date</value>
+  </data>
+  <data name="ValueDeviceInfo" xml:space="preserve">
+    <value>Value date information</value>
+  </data>
+  <data name="ReturnContractDetail" xml:space="preserve">
+    <value>Return to contract detail</value>
+  </data>
+  <data name="ReturnPaymentDetail" xml:space="preserve">
+    <value>Return to payment detail</value>
+  </data>
+  <data name="ReturnSubcriberDetail" xml:space="preserve">
+    <value>Return to Subcriber Detail</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SubcriberList" xml:space="preserve">
+    <value>Subcriber List</value>
+  </data>
+  <data name="RequiredTelServiceName" xml:space="preserve">
+    <value>Service name is required</value>
+  </data>
+  <data name="RequiredTelServicePropertiesItems" xml:space="preserve">
+    <value>Item list is required</value>
+  </data>
+  <data name="ServiceSelect" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="TelServiceDescription" xml:space="preserve">
+    <value>Service description</value>
+  </data>
+  <data name="TelServiceInfo" xml:space="preserve">
+    <value>Information of service</value>
+  </data>
+  <data name="TelServiceName" xml:space="preserve">
+    <value>Service name</value>
+  </data>
+  <data name="TelServicePropertiesInfo" xml:space="preserve">
+    <value>Information of service's property</value>
+  </data>
+  <data name="TelServicePropertyIsRequied" xml:space="preserve">
+    <value>Is required</value>
+  </data>
+  <data name="TelServicePropertyItemList" xml:space="preserve">
+    <value>Item list</value>
+  </data>
+  <data name="TelServicePropertyName" xml:space="preserve">
+    <value>Property name</value>
+  </data>
+  <data name="TelServicePropertyType" xml:space="preserve">
+    <value>Property type</value>
+  </data>
+  <data name="RequiredTelServicePropertiesName" xml:space="preserve">
+    <value>Property name is required</value>
+  </data>
+  <data name="ServicePrice" xml:space="preserve">
+    <value>Service Price</value>
+  </data>
+  <data name="ValueAddedServiceInfo" xml:space="preserve">
+    <value>Value Added Services</value>
+  </data>
+  <data name="ValueAddedServicePriceInfo" xml:space="preserve">
+    <value>Value Added Service Prices</value>
+  </data>
+  <data name="DeviceName" xml:space="preserve">
+    <value>Device's Name</value>
+  </data>
+  <data name="RequiredValueAddedServiceName" xml:space="preserve">
+    <value>Required Value Added Service's Name</value>
+  </data>
+  <data name="Contract" xml:space="preserve">
+    <value>Contract</value>
+  </data>
+  <data name="SubcriberDevelopment" xml:space="preserve">
+    <value>Subcriber Development</value>
+  </data>
+  <data name="TelServiceProperty" xml:space="preserve">
+    <value>TelService Property</value>
+  </data>
+  <data name="ValueAddedServicePrices" xml:space="preserve">
+    <value>Value Added Service Prices</value>
+  </data>
+  <data name="ValueDevice" xml:space="preserve">
+    <value>Value Device</value>
+  </data>
+  <data name="BankInfo" xml:space="preserve">
+    <value>Bank's Information</value>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>Bank Name</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Nation" xml:space="preserve">
+    <value>Nation</value>
+  </data>
+  <data name="NationalInfo" xml:space="preserve">
+    <value>National Information</value>
+  </data>
+  <data name="RequiredNationalName" xml:space="preserve">
+    <value>Require National Name</value>
+  </data>
+  <data name="CustomerType" xml:space="preserve">
+    <value>Customer Type</value>
+  </data>
+  <data name="RequiredBankName" xml:space="preserve">
+    <value>Require Bank's Name</value>
+  </data>
+  <data name="RequiredEthnicName" xml:space="preserve">
+    <value>Require Ethnic's Name</value>
+  </data>
+  <data name="AllCustomerType" xml:space="preserve">
+    <value>All customer type</value>
+  </data>
+  <data name="PromotionPercentage" xml:space="preserve">
+    <value>Promotion percentage</value>
+  </data>
+  <data name="PromotionPrice" xml:space="preserve">
+    <value>Promotion price</value>
+  </data>
+  <data name="CurrencyInfo" xml:space="preserve">
+    <value>Currency Information</value>
+  </data>
+  <data name="CurrencyName" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="CustomerTypeInfo" xml:space="preserve">
+    <value>Customer Type's Information</value>
+  </data>
+  <data name="CustomerTypeName" xml:space="preserve">
+    <value>Customer Type's Name</value>
+  </data>
+  <data name="IdentifyTypeInfo" xml:space="preserve">
+    <value>Identify Type's Information</value>
+  </data>
+  <data name="IndentityTypeName" xml:space="preserve">
+    <value>Indentity Type's Name</value>
+  </data>
+  <data name="RequiredCurrencyName" xml:space="preserve">
+    <value>Required Currency's Name</value>
+  </data>
+  <data name="RequiredCustomerType" xml:space="preserve">
+    <value>Require Customer Type's Name</value>
+  </data>
+  <data name="RequiredIdentifyType" xml:space="preserve">
+    <value>Require Identify Type</value>
+  </data>
+  <data name="PaymentTypesInfo" xml:space="preserve">
+    <value>Payment Types' Information</value>
+  </data>
+  <data name="PaymentTypesName" xml:space="preserve">
+    <value>Payment Type</value>
+  </data>
+  <data name="RequiredPaymentType" xml:space="preserve">
+    <value>Require Payment Type</value>
+  </data>
+  <data name="PriceIsInvalid" xml:space="preserve">
+    <value>Price is invalid</value>
+  </data>
+  <data name="PromotionPercentageIsInvalid" xml:space="preserve">
+    <value>Promotion percentage is invalid</value>
+  </data>
+  <data name="PromotionPriceIsInvalid" xml:space="preserve">
+    <value>Promotion price is invalid</value>
+  </data>
+  <data name="Debt" xml:space="preserve">
+    <value>Debt</value>
+  </data>
+  <data name="Paid" xml:space="preserve">
+    <value>Paid</value>
+  </data>
+  <data name="SumMoney" xml:space="preserve">
+    <value>Sum Money</value>
+  </data>
+  <data name="EthnicInfo" xml:space="preserve">
+    <value>Ethnic's Information</value>
+  </data>
+  <data name="Building" xml:space="preserve">
+    <value>Building</value>
+  </data>
+  <data name="ImproveProfile" xml:space="preserve">
+    <value>Improve Profile</value>
+  </data>
+  <data name="Payments" xml:space="preserve">
+    <value>Payments</value>
+  </data>
+  <data name="Ethnic" xml:space="preserve">
+    <value>Ethnic</value>
+  </data>
+  <data name="ContractNumber" xml:space="preserve">
+    <value>Contract number</value>
+  </data>
+  <data name="PaymentIsClosed" xml:space="preserve">
+    <value>Paid</value>
+  </data>
+  <data name="PaymentIsPending" xml:space="preserve">
+    <value>Not paid</value>
+  </data>
+  <data name="AddSubcriber" xml:space="preserve">
+    <value>Add new Subcriber</value>
+  </data>
+  <data name="AddPayment" xml:space="preserve">
+    <value>Add new Payment</value>
+  </data>
+  <data name="AccountList" xml:space="preserve">
+    <value>Account List</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>Assign</value>
+  </data>
+  <data name="AssignInfo" xml:space="preserve">
+    <value>Assign Information</value>
+  </data>
+  <data name="AssignedComment" xml:space="preserve">
+    <value>Assigned Comment</value>
+  </data>
+  <data name="AssignedDate" xml:space="preserve">
+    <value>Assigned Date</value>
+  </data>
+  <data name="BuildingList" xml:space="preserve">
+    <value>Employee List</value>
+  </data>
+  <data name="RequireIssueLocation" xml:space="preserve">
+    <value>Require Issue Location</value>
+  </data>
+  <data name="ReturnAssign" xml:space="preserve">
+    <value>Return to the Assignment list</value>
+  </data>
+  <data name="BuildingPhasesInfo" xml:space="preserve">
+    <value>Building Phases' Information</value>
+  </data>
+  <data name="BuildingPhasesName" xml:space="preserve">
+    <value>Building Phase's Name</value>
+  </data>
+  <data name="RequiredBuildingPhase" xml:space="preserve">
+    <value>Require Building Phase's Name</value>
+  </data>
+  <data name="IsBuilding" xml:space="preserve">
+    <value>Property in Building Phase?</value>
+  </data>
+  <data name="FinishedBuilding" xml:space="preserve">
+    <value>Finished building</value>
+  </data>
+  <data name="Accountnumber" xml:space="preserve">
+    <value>Account number</value>
+  </data>
+  <data name="SubcriberInfo" xml:space="preserve">
+    <value>Subcriber's Information</value>
+  </data>
+  <data name="TechnicalParam" xml:space="preserve">
+    <value>Technical Parametters</value>
+  </data>
+  <data name="BuildingPhases" xml:space="preserve">
+    <value>Building Phases</value>
+  </data>
+  <data name="AcceptedRegister" xml:space="preserve">
+    <value>Accepted Register</value>
+  </data>
+  <data name="CompletedProfile" xml:space="preserve">
+    <value>Completed Profile</value>
+  </data>
+  <data name="Dissolution" xml:space="preserve">
+    <value>Dissolution</value>
+  </data>
+  <data name="Halted" xml:space="preserve">
+    <value>Halted</value>
+  </data>
+  <data name="InBuilding" xml:space="preserve">
+    <value>In Building</value>
+  </data>
+  <data name="Inited" xml:space="preserve">
+    <value>Inited</value>
+  </data>
+  <data name="MovedSubcriber" xml:space="preserve">
+    <value>Moved Subcriber</value>
+  </data>
+  <data name="Paymened" xml:space="preserve">
+    <value>Paymened</value>
+  </data>
+  <data name="RefusedRegister" xml:space="preserve">
+    <value>Refused Register</value>
+  </data>
+  <data name="RegisterOnWebsite" xml:space="preserve">
+    <value>Register On Website</value>
+  </data>
+  <data name="MoneyGive" xml:space="preserve">
+    <value>Money Give</value>
+  </data>
+  <data name="PaymentAll" xml:space="preserve">
+    <value>Payment All</value>
+  </data>
+  <data name="Promotion" xml:space="preserve">
+    <value>Promotion</value>
+  </data>
+  <data name="BuildingAssigments" xml:space="preserve">
+    <value>BuildingAssigments</value>
+  </data>
+  <data name="ChangeDevice" xml:space="preserve">
+    <value>Change Device</value>
+  </data>
+  <data name="ChangeProperty" xml:space="preserve">
+    <value>Change Property</value>
+  </data>
+  <data name="ChangeSubcriber" xml:space="preserve">
+    <value>Change Subcriber</value>
+  </data>
+  <data name="ChangeValueAdded" xml:space="preserve">
+    <value>Change Value Added</value>
+  </data>
+  <data name="ContractList" xml:space="preserve">
+    <value>Contract List</value>
+  </data>
+  <data name="PendingSubcriber" xml:space="preserve">
+    <value>Pend Subcriber</value>
+  </data>
+  <data name="RestoreSubcriber" xml:space="preserve">
+    <value>Restore Subcriber</value>
+  </data>
+  <data name="StopSubcriber" xml:space="preserve">
+    <value>Stop Subcriber</value>
+  </data>
+  <data name="StopDate" xml:space="preserve">
+    <value>Stop Date</value>
+  </data>
+  <data name="StopReason" xml:space="preserve">
+    <value>Stop Reason</value>
+  </data>
+  <data name="StopSubcriber_Message_Fail" xml:space="preserve">
+    <value>Cannot stop subcriber.</value>
+  </data>
+  <data name="StopSubcriber_Message_Success" xml:space="preserve">
+    <value>Stopped This Subcriber Successful.</value>
+  </data>
+  <data name="AssignedContent" xml:space="preserve">
+    <value>Assigned Content</value>
+  </data>
+  <data name="FinishedBuildingInfo" xml:space="preserve">
+    <value>Finished Building Information</value>
+  </data>
+  <data name="PendDate" xml:space="preserve">
+    <value>Pending Date</value>
+  </data>
+  <data name="PendReason" xml:space="preserve">
+    <value>Pending Reason</value>
+  </data>
+  <data name="PendSubcriber_Message_Fail" xml:space="preserve">
+    <value>Cannot pend  this subcriber.</value>
+  </data>
+  <data name="PendSubcriber_Message_Success" xml:space="preserve">
+    <value>Pend subcriber successful.</value>
+  </data>
+  <data name="RestoreDate" xml:space="preserve">
+    <value>Restore Date</value>
+  </data>
+  <data name="RestoreReason" xml:space="preserve">
+    <value>Restore Reason</value>
+  </data>
+  <data name="RestoreSubcriber_Message_Fail" xml:space="preserve">
+    <value>Cannot restore this subcriber.</value>
+  </data>
+  <data name="RestoreSubcriber_Message_Success" xml:space="preserve">
+    <value>Restore subcriber successful.</value>
+  </data>
+  <data name="SubcriberDevelopmentDesc" xml:space="preserve">
+    <value>This Sub systems help bussiness man controls subcribers flexibly</value>
+  </data>
+  <data name="SubcriberInfoNew" xml:space="preserve">
+    <value>Subcriber Information New</value>
+  </data>
+  <data name="SubcriberInfoOld" xml:space="preserve">
+    <value>Subcriber Information Old</value>
+  </data>
+  <data name="ChangeRight" xml:space="preserve">
+    <value>Change Right</value>
+  </data>
+  <data name="ContractDate" xml:space="preserve">
+    <value>Contract's date</value>
+  </data>
+  <data name="ContractNum" xml:space="preserve">
+    <value>Contract's number</value>
+  </data>
+  <data name="Nationality" xml:space="preserve">
+    <value>Nationality</value>
+  </data>
+  <data name="PaymentList" xml:space="preserve">
+    <value>Payment List</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="ChangeDavice_Message_Fail" xml:space="preserve">
+    <value>Cannot change this device.</value>
+  </data>
+  <data name="ChangeDevice_Message_Success" xml:space="preserve">
+    <value>Changed device successful.</value>
+  </data>
+  <data name="ChangeProperty_Message_Fail" xml:space="preserve">
+    <value>Cannot change this property.</value>
+  </data>
+  <data name="ChangeProperty_Message_Success" xml:space="preserve">
+    <value>Changed property successful.</value>
+  </data>
+  <data name="ChangeRight_Message_Fail" xml:space="preserve">
+    <value>Cannot change use right of this subcriber .</value>
+  </data>
+  <data name="ChangeRight_Message_Success" xml:space="preserve">
+    <value>Changed use right of this subcriber successful.</value>
+  </data>
+  <data name="ChangeValueAdded_Message_Fail" xml:space="preserve">
+    <value>Cannot change this value added service.</value>
+  </data>
+  <data name="ChangeValueAdded_Message_Success" xml:space="preserve">
+    <value>Changed value added service successful.</value>
+  </data>
+  <data name="String1" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ChangeReason" xml:space="preserve">
+    <value>Change Reason</value>
+  </data>
+  <data name="JumpToAssign" xml:space="preserve">
+    <value>Jump to Assignment for this contract</value>
+  </data>
+  <data name="AccountNumberExist" xml:space="preserve">
+    <value>Account Number Exists.</value>
+  </data>
+  <data name="ContractNoExist" xml:space="preserve">
+    <value>Contract No Exists.</value>
+  </data>
+  <data name="PaymentCodeExist" xml:space="preserve">
+    <value>Payment Code Exists.</value>
+  </data>
+  <data name="SubcriberAdd" xml:space="preserve">
+    <value>Add new Subcriber</value>
+  </data>
+  <data name="SubcriberEdit" xml:space="preserve">
+    <value>Edit the Subcriber</value>
+  </data>
+  <data name="ChooseBuildingPhase" xml:space="preserve">
+    <value>Choose Building Phase</value>
+  </data>
+  <data name="ContractAddNew_Message_Fail" xml:space="preserve">
+    <value>Cannot add new this contract.</value>
+  </data>
+  <data name="ContractAddNew_Message_Success" xml:space="preserve">
+    <value>Added new contract successful.</value>
+  </data>
+  <data name="ContractDelete_Message_Fail" xml:space="preserve">
+    <value>Cannot delete this contract.</value>
+  </data>
+  <data name="ContractDelete_Message_Success" xml:space="preserve">
+    <value>Deleted this contract successful.</value>
+  </data>
+  <data name="ContractEdit_Message_Fail" xml:space="preserve">
+    <value>Cannot edit this contract.</value>
+  </data>
+  <data name="ContractEdit_Message_Success" xml:space="preserve">
+    <value>Edited this contract successful.</value>
+  </data>
+  <data name="PaymentAddNew_Message_Fail" xml:space="preserve">
+    <value>Cannot add new payment.</value>
+  </data>
+  <data name="PaymentAddNew_Message_Success" xml:space="preserve">
+    <value>Added new payment successful.</value>
+  </data>
+  <data name="PaymentDelete_Message_Fail" xml:space="preserve">
+    <value>Cannot delete this payment.</value>
+  </data>
+  <data name="PaymentDelete_Message_Success" xml:space="preserve">
+    <value>Deleted this payment successful.</value>
+  </data>
+  <data name="PaymentEdit_Message_Fail" xml:space="preserve">
+    <value>Cannot edit this payment successful.</value>
+  </data>
+  <data name="PaymentEdit_Message_Success" xml:space="preserve">
+    <value>Edited this payment successful.</value>
+  </data>
+  <data name="SubcriberAddNew_Message_Success" xml:space="preserve">
+    <value>Added new subcriber successful.</value>
+  </data>
+  <data name="SubcriberDelete_Message_Fail" xml:space="preserve">
+    <value>Cannot delete this subcriber.</value>
+  </data>
+  <data name="SubcriberDelete_Message_Success" xml:space="preserve">
+    <value>Deleted this subcriber successful.</value>
+  </data>
+  <data name="SubcriberEdit_Message_Fail" xml:space="preserve">
+    <value>Cannot edit this subcriber.</value>
+  </data>
+  <data name="SubcriberEdit_Message_Success" xml:space="preserve">
+    <value>Edited this subcriber successful.</value>
+  </data>
+  <data name="SubcriberAddNew_Message_Fail" xml:space="preserve">
+    <value>Cannot add new subcriber.</value>
+  </data>
+  <data name="Reports" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="DeviceCode" xml:space="preserve">
+    <value>Device's Code</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="RequiredDeviceCode" xml:space="preserve">
+    <value>Required Device's Code</value>
+  </data>
+  <data name="RequiredServiceCode" xml:space="preserve">
+    <value>Required Service's Code</value>
+  </data>
+  <data name="ServiceCode" xml:space="preserve">
+    <value>Service's Code</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Report_Channel" xml:space="preserve">
+    <value>TSL, MEGAWAN channels Report</value>
+  </data>
+  <data name="Report_DataTelServices" xml:space="preserve">
+    <value>Statistic of services report </value>
+  </data>
+  <data name="Report_Developement" xml:space="preserve">
+    <value>Service development report</value>
+  </data>
+  <data name="Report_DevelopmentTelServices" xml:space="preserve">
+    <value>Subcriber development of services report</value>
+  </data>
+  <data name="Report_NewSubcriber" xml:space="preserve">
+    <value>New subcriber report</value>
+  </data>
+  <data name="Report_StatusTelServices" xml:space="preserve">
+    <value>Service status Report</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>From date</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>To date</value>
+  </data>
+  <data name="Day" xml:space="preserve">
+    <value>Day</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="Year" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="ToMonth" xml:space="preserve">
+    <value>To month</value>
+  </data>
+  <data name="CreateRule" xml:space="preserve">
+    <value>Create Rule</value>
+  </data>
+  <data name="DontAccept" xml:space="preserve">
+    <value>Don't Accept</value>
+  </data>
+  <data name="DontAcceptRegister" xml:space="preserve">
+    <value>Register didn't Accept</value>
+  </data>
+  <data name="RegisterFail" xml:space="preserve">
+    <value>Register Failed.</value>
+  </data>
+  <data name="RegisterSuccess" xml:space="preserve">
+    <value>Register Successful.</value>
+  </data>
+  <data name="CustomerProsInfo" xml:space="preserve">
+    <value>Customer's Properties Info</value>
+  </data>
+  <data name="CustomerProsName" xml:space="preserve">
+    <value>Customer's Properties Name</value>
+  </data>
+  <data name="CustomerProsType" xml:space="preserve">
+    <value>Customer's Properties Type</value>
+  </data>
+  <data name="RequiredCustomerPro" xml:space="preserve">
+    <value>Required Customer's Properties</value>
+  </data>
+  <data name="AddedInformation" xml:space="preserve">
+    <value>Added information</value>
+  </data>
+  <data name="CustomerProItems" xml:space="preserve">
+    <value>Customer's Property Items</value>
+  </data>
+  <data name="CustomerSearch" xml:space="preserve">
+    <value>Customer Search</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="Report_SubcriberExecution" xml:space="preserve">
+    <value>Subcriber's execution report</value>
+  </data>
+  <data name="Partner" xml:space="preserve">
+    <value>Partner</value>
+  </data>
+  <data name="Export2Excel" xml:space="preserve">
+    <value>Export to Excel</value>
+  </data>
+  <data name="CustomerComplaint" xml:space="preserve">
+    <value>Complaint management</value>
+  </data>
+  <data name="ComplaintContent" xml:space="preserve">
+    <value>Complaint content</value>
+  </data>
+  <data name="ComplaintFinishedStatus" xml:space="preserve">
+    <value>Resolved</value>
+  </data>
+  <data name="ComplaintInfo" xml:space="preserve">
+    <value>Complaint information</value>
+  </data>
+  <data name="ComplaintInitiationStatus" xml:space="preserve">
+    <value>Initiation</value>
+  </data>
+  <data name="ComplaintPendingStatus" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="ComplaintReason" xml:space="preserve">
+    <value>Complaint reason</value>
+  </data>
+  <data name="ComplaintSolution" xml:space="preserve">
+    <value>Complaint solution</value>
+  </data>
+  <data name="ComplaintStatus" xml:space="preserve">
+    <value>Complaint status</value>
+  </data>
+  <data name="ComplaintType" xml:space="preserve">
+    <value>Complaint type</value>
+  </data>
+  <data name="RequiredComplaintContent" xml:space="preserve">
+    <value>Required complaint content</value>
+  </data>
+  <data name="RequiredComplaintTelephone" xml:space="preserve">
+    <value>Required telephone(or Account)</value>
+  </data>
+  <data name="Telephone" xml:space="preserve">
+    <value>Telephone (or Account)</value>
+  </data>
+  <data name="FAQ" xml:space="preserve">
+    <value>FAQ</value>
+  </data>
+  <data name="FAQAnswer" xml:space="preserve">
+    <value>Answer</value>
+  </data>
+  <data name="FaqInfo" xml:space="preserve">
+    <value>FAQ </value>
+  </data>
+  <data name="FAQQuestion" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="FaqType" xml:space="preserve">
+    <value>FAQ type</value>
+  </data>
+  <data name="RequiredFaqAnswer" xml:space="preserve">
+    <value>Required answer</value>
+  </data>
+  <data name="RequiredFaqQuestion" xml:space="preserve">
+    <value>Required question</value>
+  </data>
+  <data name="WorkingCalendar" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>* &lt;u&gt;&lt;b&gt;Answer:&lt;/b&gt;&lt;/u&gt;</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>* &lt;u&gt;&lt;b&gt;Question:&lt;/b&gt;&lt;/u&gt;</value>
+  </data>
+  <data name="CrmHotInfor" xml:space="preserve">
+    <value>CRM hot news</value>
+  </data>
+  <data name="CrmHotInforCountQuery" xml:space="preserve">
+    <value>Count Query</value>
+  </data>
+  <data name="CrmHotInforMainQuery" xml:space="preserve">
+    <value>Detailed Query</value>
+  </data>
+  <data name="CrmHotInforSubject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="RequiredCrmHotInforCountQuery" xml:space="preserve">
+    <value>Count query is required</value>
+  </data>
+  <data name="RequiredCrmHotInforDetailedQuery" xml:space="preserve">
+    <value>Detailed query is required</value>
+  </data>
+  <data name="RequiredCrmHotInforSubject" xml:space="preserve">
+    <value>Subject is required</value>
+  </data>
+  <data name="InvalidCrmHotInforCountQuery" xml:space="preserve">
+    <value>SQL Query is invalid</value>
+  </data>
+  <data name="CustomerCareInfo" xml:space="preserve">
+    <value>Urgent news (for customer care)</value>
+  </data>
+  <data name="FAQList" xml:space="preserve">
+    <value>FAQ list</value>
+  </data>
+  <data name="Report_SubcriberBalance" xml:space="preserve">
+    <value>Subcriber Balance Report</value>
+  </data>
+  <data name="Report_FailForm" xml:space="preserve">
+    <value>Fail Form</value>
+  </data>
+  <data name="PrintForm" xml:space="preserve">
+    <value>Print Form</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="CustomerCare" xml:space="preserve">
+    <value>Customer support</value>
+  </data>
+  <data name="CustomerCareDesc" xml:space="preserve">
+    <value>Customer care is first priority of Binh Duong post</value>
+  </data>
+  <data name="BillingOnline" xml:space="preserve">
+    <value>Billing online</value>
+  </data>
+  <data name="CustomerFeedback" xml:space="preserve">
+    <value>Customer feedback</value>
+  </data>
+  <data name="DictionaryOnline" xml:space="preserve">
+    <value>Online dictionary</value>
+  </data>
+  <data name="FixedPhoneRegistration" xml:space="preserve">
+    <value>Fixed phone registration</value>
+  </data>
+  <data name="GoldPrice" xml:space="preserve">
+    <value>Gold price</value>
+  </data>
+  <data name="InternetRegistration" xml:space="preserve">
+    <value>Internet MegaVNN registration</value>
+  </data>
+  <data name="LottteryResult" xml:space="preserve">
+    <value>Lottery result</value>
+  </data>
+  <data name="TelephoneList" xml:space="preserve">
+    <value>Telephone list</value>
+  </data>
+  <data name="USDRate" xml:space="preserve">
+    <value>USD rate</value>
+  </data>
+  <data name="WebsiteList" xml:space="preserve">
+    <value>Website list</value>
+  </data>
+  <data name="ComplaintTypeInfo" xml:space="preserve">
+    <value>Complaint Type's Information</value>
+  </data>
+  <data name="FaqTypeInfo" xml:space="preserve">
+    <value>Faq Type Information</value>
+  </data>
+  <data name="RequiredComplaintType" xml:space="preserve">
+    <value>Required Complaint Type</value>
+  </data>
+  <data name="RequireFaqType" xml:space="preserve">
+    <value>Required Faq Type</value>
+  </data>
+  <data name="ComplaintReasonInfo" xml:space="preserve">
+    <value>Complaint Reason Information</value>
+  </data>
+  <data name="RequiredComplaintReason" xml:space="preserve">
+    <value>Required Complaint Reason</value>
+  </data>
+  <data name="ServiceUsingRegistration" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="CurrencyRate" xml:space="preserve">
+    <value>Currency Rate</value>
+  </data>
+  <data name="GoldBuy" xml:space="preserve">
+    <value>Buy</value>
+  </data>
+  <data name="GoldInfo" xml:space="preserve">
+    <value>Gold Price</value>
+  </data>
+  <data name="GoldSell" xml:space="preserve">
+    <value>Sell</value>
+  </data>
+  <data name="GoldSource" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="GoldType" xml:space="preserve">
+    <value>Gold Type</value>
+  </data>
+  <data name="USDGoldInfo" xml:space="preserve">
+    <value>Gold price and Currency rate</value>
+  </data>
+  <data name="BillingInfor" xml:space="preserve">
+    <value>Billing information</value>
+  </data>
+  <data name="ClientRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ClientUserName" xml:space="preserve">
+    <value>Telephone number (or account number)</value>
+  </data>
+  <data name="ClientUserNameRequiredErrorMessage" xml:space="preserve">
+    <value>Telephone number (or account number) is required</value>
+  </data>
+  <data name="EmailIsInvalid" xml:space="preserve">
+    <value>Email is invalid</value>
+  </data>
+  <data name="ChangePasswordInfo" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="Postage" xml:space="preserve">
+    <value>Postage Information</value>
+  </data>
+  <data name="TelNumber" xml:space="preserve">
+    <value>Telephone Number</value>
+  </data>
+  <data name="InvalidClientRegistration" xml:space="preserve">
+    <value>Username must be telephone number or account number</value>
+  </data>
+  <data name="UserNameIsExist" xml:space="preserve">
+    <value>Telephone (or Account) is exist</value>
+  </data>
+  <data name="ViewPostage" xml:space="preserve">
+    <value>View </value>
+  </data>
+  <data name="RequiredTelNumber" xml:space="preserve">
+    <value>Required Telephone number</value>
+  </data>
+  <data name="DestinationCall" xml:space="preserve">
+    <value>Destination Call</value>
+  </data>
+  <data name="DurationTime" xml:space="preserve">
+    <value>Duration Time</value>
+  </data>
+  <data name="EndTime" xml:space="preserve">
+    <value>End Time</value>
+  </data>
+  <data name="Money" xml:space="preserve">
+    <value>Money</value>
+  </data>
+  <data name="PostageMonth" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Start Time</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="Report_FailDetail" xml:space="preserve">
+    <value>Fail Detail Subcriber Report</value>
+  </data>
+  <data name="Report_FailSubcriberReport" xml:space="preserve">
+    <value>Fail Subcriber Report</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>Telecommunications Center</value>
+  </data>
+  <data name="Report_LostContactInDay" xml:space="preserve">
+    <value>Subcriber's loss contact in day Report</value>
+  </data>
+  <data name="Report_LostContact" xml:space="preserve">
+    <value>Subcriber's loss contact Report</value>
+  </data>
+  <data name="Report_AccountTotalComparation" xml:space="preserve">
+    <value>Percentage account development chart</value>
+  </data>
+  <data name="ComplaintDate" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="CustomerComplaintInfo" xml:space="preserve">
+    <value>Customer complaint</value>
+  </data>
+  <data name="CustomerContractInformation" xml:space="preserve">
+    <value>Customer contract information</value>
+  </data>
+  <data name="CustomerInformationUpdate" xml:space="preserve">
+    <value>Update information</value>
+  </data>
+  <data name="CustomerDebt" xml:space="preserve">
+    <value>Customer Debt</value>
+  </data>
+  <data name="Report_AccountNumberComparation" xml:space="preserve">
+    <value>Account total comparation</value>
+  </data>
+  <data name="DynamicReport" xml:space="preserve">
+    <value>Dynamic reports</value>
+  </data>
+  <data name="Report_AnnualAccountDevelopment" xml:space="preserve">
+    <value>Annual Account Development Report</value>
+  </data>
+  <data name="ReportName" xml:space="preserve">
+    <value>Report Name</value>
+  </data>
+  <data name="ReportQuery" xml:space="preserve">
+    <value>Report's Query</value>
+  </data>
+  <data name="RequiredQuery" xml:space="preserve">
+    <value>Require Query</value>
+  </data>
+  <data name="RequiredReportName" xml:space="preserve">
+    <value>Require Report's Name</value>
+  </data>
+  <data name="SaveQuery" xml:space="preserve">
+    <value>Save Query</value>
+  </data>
+  <data name="ReportInfo" xml:space="preserve">
+    <value>Report's Information</value>
+  </data>
+  <data name="Report_OpticalCable" xml:space="preserve">
+    <value>Optical cable statistics report</value>
+  </data>
+  <data name="Report_AirCondition" xml:space="preserve">
+    <value>Thunder filter and air condition device report</value>
+  </data>
+  <data name="Report_PowerSupply" xml:space="preserve">
+    <value>Power Supply Report</value>
+  </data>
+  <data name="ClientRegisterChecking" xml:space="preserve">
+    <value>Customer registration</value>
+  </data>
+  <data name="EmployeeName" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="EomployeeList" xml:space="preserve">
+    <value>Employee list</value>
+  </data>
+  <data name="AssignmentNote" xml:space="preserve">
+    <value>Assignment Note</value>
+  </data>
+  <data name="AddItem" xml:space="preserve">
+    <value>Add item</value>
+  </data>
+  <data name="AddNewEvent" xml:space="preserve">
+    <value>Add new event</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>days</value>
+  </data>
+  <data name="EndDateAndTime" xml:space="preserve">
+    <value>End date and time:</value>
+  </data>
+  <data name="EndOfTimeScale" xml:space="preserve">
+    <value>End of time scale:</value>
+  </data>
+  <data name="Fulltimescale" xml:space="preserve">
+    <value>Full time scale</value>
+  </data>
+  <data name="Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="IncludeEndTime" xml:space="preserve">
+    <value>Include end time</value>
+  </data>
+  <data name="Insert" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Repeat</value>
+  </data>
+  <data name="Set" xml:space="preserve">
+    <value>Set</value>
+  </data>
+  <data name="SetDate" xml:space="preserve">
+    <value>Set date</value>
+  </data>
+  <data name="ShowValueMarks" xml:space="preserve">
+    <value>Show value marks</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start date:</value>
+  </data>
+  <data name="StartDateAndTime" xml:space="preserve">
+    <value>Start date and time:</value>
+  </data>
+  <data name="StartOfTimeScale" xml:space="preserve">
+    <value>Start of time scale:</value>
+  </data>
+  <data name="StartOn" xml:space="preserve">
+    <value>Start on:</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>Task:</value>
+  </data>
+  <data name="Timescaleinterval" xml:space="preserve">
+    <value>Time scale interval</value>
+  </data>
+  <data name="Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="WorkContent" xml:space="preserve">
+    <value>Work Content</value>
+  </data>
+  <data name="AllowedMaterial" xml:space="preserve">
+    <value>Allowed Material</value>
+  </data>
+  <data name="RemaniningMaterial" xml:space="preserve">
+    <value>Remanining material</value>
+  </data>
+  <data name="UnexpectedWork" xml:space="preserve">
+    <value>Unexpected Work</value>
+  </data>
+  <data name="UsedMaterial" xml:space="preserve">
+    <value>Used material</value>
+  </data>
+  <data name="WorkResult" xml:space="preserve">
+    <value>Work result</value>
+  </data>
+  <data name="RequiredContent" xml:space="preserve">
+    <value>Required Work content</value>
+  </data>
+  <data name="RequiredMaterial" xml:space="preserve">
+    <value>Required material</value>
+  </data>
+  <data name="ValueAddedServiceCodeDuplicate" xml:space="preserve">
+    <value>Value Added Service's Code Duplicated</value>
+  </data>
+  <data name="CareerType" xml:space="preserve">
+    <value>Career</value>
+  </data>
+  <data name="SourvenirDay" xml:space="preserve">
+    <value>Sourvenir day</value>
+  </data>
+  <data name="DeviceCodeDuplicate" xml:space="preserve">
+    <value>Device's code duplicate</value>
+  </data>
+  <data name="AccountNumberDuplicated" xml:space="preserve">
+    <value>Duplicate Account Number</value>
+  </data>
+  <data name="IdentifyNumberDuplicated" xml:space="preserve">
+    <value>Duplicate Identify Number</value>
+  </data>
+  <data name="TaxNumberDuplicated" xml:space="preserve">
+    <value>Duplicate Tax Number</value>
+  </data>
+  <data name="DslamInfo" xml:space="preserve">
+    <value>DSLAM's information</value>
+  </data>
+  <data name="DslamName" xml:space="preserve">
+    <value>DSLAM</value>
+  </data>
+  <data name="Requireddslam_name" xml:space="preserve">
+    <value>DSLAM's name is required</value>
+  </data>
+  <data name="InvalidDateRange" xml:space="preserve">
+    <value>Start date must be set before end date</value>
+  </data>
+  <data name="NoFinishAccountToday" xml:space="preserve">
+    <value>There is no finished account today</value>
+  </data>
+  <data name="AccountHistory" xml:space="preserve">
+    <value>Changed accounts' history</value>
+  </data>
+  <data name="DeviceHistory" xml:space="preserve">
+    <value>Changed devices'  history</value>
+  </data>
+  <data name="HistoryManagement" xml:space="preserve">
+    <value>History Management</value>
+  </data>
+  <data name="PropertyHistory" xml:space="preserve">
+    <value>Changed service properties' history</value>
+  </data>
+  <data name="ServiceHistory" xml:space="preserve">
+    <value>Changed services' history</value>
+  </data>
+  <data name="HistoryPropertyChangedDate" xml:space="preserve">
+    <value>Changed date</value>
+  </data>
+  <data name="HistoryPropertyChangedUser" xml:space="preserve">
+    <value>Changed user</value>
+  </data>
+  <data name="HistoryPropertyComment" xml:space="preserve">
+    <value>Comment</value>
+  </data>
+  <data name="HistoryPropertyName" xml:space="preserve">
+    <value>Property name</value>
+  </data>
+  <data name="HistoryPropertyNewValue" xml:space="preserve">
+    <value>New value</value>
+  </data>
+  <data name="ExportXML" xml:space="preserve">
+    <value>ADSL Xml generation</value>
+  </data>
+  <data name="HistoryPropertyIP" xml:space="preserve">
+    <value>Machine</value>
+  </data>
+  <data name="HistoryAccountChangeStatus" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="HistoryNewAccountName" xml:space="preserve">
+    <value>New account name</value>
+  </data>
+  <data name="HistoryNewAccountNumber" xml:space="preserve">
+    <value>New account number</value>
+  </data>
+  <data name="HistoryOldAccountName" xml:space="preserve">
+    <value>Old account name</value>
+  </data>
+  <data name="HistoryOldAccountNumber" xml:space="preserve">
+    <value>Old account number</value>
+  </data>
+  <data name="HistoryMoveStatus" xml:space="preserve">
+    <value>Move to another</value>
+  </data>
+  <data name="HistoryPendingStatus" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="HistoryRecoverStatus" xml:space="preserve">
+    <value>Recover</value>
+  </data>
+  <data name="HistoryTerminationStatus" xml:space="preserve">
+    <value>Terminated </value>
+  </data>
+  <data name="PendingDay" xml:space="preserve">
+    <value>Pending days</value>
+  </data>
+  <data name="PromotionContent" xml:space="preserve">
+    <value>Promotion content</value>
+  </data>
+  <data name="PromotionDate" xml:space="preserve">
+    <value>Promotion effective date</value>
+  </data>
+  <data name="PromotionInfo" xml:space="preserve">
+    <value>Promotion information</value>
+  </data>
+  <data name="PromotionName" xml:space="preserve">
+    <value>Promotion name</value>
+  </data>
+  <data name="Promotions" xml:space="preserve">
+    <value>Promotion management</value>
+  </data>
+  <data name="RequiredNamePromotionName" xml:space="preserve">
+    <value>Promotion name is required</value>
+  </data>
+  <data name="PromotionSubcriber" xml:space="preserve">
+    <value>Promotion</value>
+  </data>
+  <data name="Report_Promotion" xml:space="preserve">
+    <value>Promotion report</value>
+  </data>
+  <data name="AccountRecoverRequest" xml:space="preserve">
+    <value>Recover request</value>
+  </data>
+  <data name="AccountStatuses" xml:space="preserve">
+    <value>Account status</value>
+  </data>
+  <data name="PendingAccountADSLPendingRequest" xml:space="preserve">
+    <value>Pending request</value>
+  </data>
+  <data name="PendingAccountADSLSuspend" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="PendingAccountBothDirectionPendingRequest" xml:space="preserve">
+    <value>both directions pending request</value>
+  </data>
+  <data name="PendingAccountBothDirectionSuspend" xml:space="preserve">
+    <value>Suspended both directions</value>
+  </data>
+  <data name="PendingAccountIncomingDirectionPendingRequest" xml:space="preserve">
+    <value>Incoming direction pending request</value>
+  </data>
+  <data name="PendingAccountIncomingDirectionSuspend" xml:space="preserve">
+    <value>Suspended incoming direction</value>
+  </data>
+  <data name="PendingAccountOutcomingDirectionPendingRequest" xml:space="preserve">
+    <value>Outcoming direction pending request</value>
+  </data>
+  <data name="PendingAccountOutcomingDirectionSuspend" xml:space="preserve">
+    <value>Suspended outcoming direction</value>
+  </data>
+  <data name="PendingAccountAccountStatusChoose" xml:space="preserve">
+    <value>Choose account status</value>
+  </data>
+  <data name="RequiredAccountStatus" xml:space="preserve">
+    <value>Account status is required</value>
+  </data>
+  <data name="IdentifyNumberCheck" xml:space="preserve">
+    <value>IdentifyNumber must be Number</value>
+  </data>
+  <data name="SubcriberNumberChecked" xml:space="preserve">
+    <value>SubcriberNumber must be Number</value>
+  </data>
+  <data name="AccountRecoverStatus" xml:space="preserve">
+    <value>Recover account</value>
+  </data>
+  <data name="DSNT" xml:space="preserve">
+    <value>Money Collector</value>
+  </data>
+  <data name="District" xml:space="preserve">
+    <value>District</value>
+  </data>
+  <data name="DistrictCode" xml:space="preserve">
+    <value>District Code</value>
+  </data>
+  <data name="DistrictInfo" xml:space="preserve">
+    <value>District Information</value>
+  </data>
+  <data name="Hamlet" xml:space="preserve">
+    <value>Hamlet</value>
+  </data>
+  <data name="RequiredDistrict" xml:space="preserve">
+    <value>Require input district name</value>
+  </data>
+  <data name="RequiredDistrictCode" xml:space="preserve">
+    <value>Require input district code</value>
+  </data>
+  <data name="Village" xml:space="preserve">
+    <value>Village</value>
+  </data>
+  <data name="RequiredVillage" xml:space="preserve">
+    <value>Required input Village Name</value>
+  </data>
+  <data name="VillageInfo" xml:space="preserve">
+    <value>Village Information</value>
+  </data>
+  <data name="RequiredUsername" xml:space="preserve">
+    <value>Username required</value>
+  </data>
+  <data name="HamletInfo" xml:space="preserve">
+    <value>Hamlet's Information</value>
+  </data>
+  <data name="RequiredHamlet" xml:space="preserve">
+    <value>Required input Hamlet's Information</value>
+  </data>
+  <data name="DistrictNameDuplicate" xml:space="preserve">
+    <value>District name is duplicated</value>
+  </data>
+  <data name="HamletNameDuplicate" xml:space="preserve">
+    <value>Hamlet name is duplicated</value>
+  </data>
+  <data name="VillageNameDuplicate" xml:space="preserve">
+    <value>Village name is duplicated</value>
+  </data>
+  <data name="NoFinishedAccountFound" xml:space="preserve">
+    <value>No finished account found</value>
+  </data>
+  <data name="AccountNumberChecked" xml:space="preserve">
+    <value>Account number must be number</value>
+  </data>
+  <data name="FaxChecked" xml:space="preserve">
+    <value>Fax must be number</value>
+  </data>
+  <data name="TellNumberChecked" xml:space="preserve">
+    <value>Telephone number must be number</value>
+  </data>
+  <data name="DSNTInfo" xml:space="preserve">
+    <value>Collector's Information</value>
+  </data>
+  <data name="RequiredCollectorName" xml:space="preserve">
+    <value>Require Collector's Name</value>
+  </data>
+  <data name="MovedAccountStatus" xml:space="preserve">
+    <value>Account is tranfered</value>
+  </data>
+  <data name="Centre119" xml:space="preserve">
+    <value>Centre</value>
+  </data>
+  <data name="NumOfFailure" xml:space="preserve">
+    <value>Times of Failure</value>
+  </data>
+  <data name="Report119" xml:space="preserve">
+    <value>Report 119</value>
+  </data>
+  <data name="Report_FailSubcriberReportByDistrict" xml:space="preserve">
+    <value>Failure subcriber report by district</value>
+  </data>
+  <data name="Report_FailureSubcriberDetail" xml:space="preserve">
+    <value>Failure subcriber report in detail</value>
+  </data>
+  <data name="InvalidNumOfFailure" xml:space="preserve">
+    <value>Number required</value>
+  </data>
+  <data name="RequiredTimesOfFailures" xml:space="preserve">
+    <value>Require times of failures</value>
+  </data>
+  <data name="Station" xml:space="preserve">
+    <value>Station</value>
+  </data>
+  <data name="StationCode" xml:space="preserve">
+    <value>Station parameter</value>
+  </data>
+  <data name="StationCodeRequired" xml:space="preserve">
+    <value>Station parameter  is required</value>
+  </data>
+  <data name="StationInfo" xml:space="preserve">
+    <value>Station list</value>
+  </data>
+  <data name="StationName" xml:space="preserve">
+    <value>Station name</value>
+  </data>
+  <data name="StationNameRequired" xml:space="preserve">
+    <value>Station name is required</value>
+  </data>
+  <data name="ConfirmFinish" xml:space="preserve">
+    <value>Confirm finishing the subcriber</value>
+  </data>
+  <data name="FinishedSubcriber" xml:space="preserve">
+    <value>Subcriber finished successfully</value>
+  </data>
+  <data name="FinishSubcriberFail" xml:space="preserve">
+    <value>Finish subcriber fails</value>
+  </data>
+  <data name="CustomerAddressIsRequired" xml:space="preserve">
+    <value>Customer address is required</value>
+  </data>
+  <data name="CustomerCodeIsRequired" xml:space="preserve">
+    <value>Customer code is required</value>
+  </data>
+  <data name="CustomerNameIsRequired" xml:space="preserve">
+    <value>Customer name is required</value>
+  </data>
+  <data name="CustomerTypeRequired" xml:space="preserve">
+    <value>Customer type is required</value>
+  </data>
+  <data name="IdentifyNumberRequired" xml:space="preserve">
+    <value>Identity number is required</value>
+  </data>
+  <data name="IdentityTypeRequired" xml:space="preserve">
+    <value>Identity type is required</value>
+  </data>
+  <data name="NormalAddressIsRequired" xml:space="preserve">
+    <value>Normal address is required</value>
+  </data>
+  <data name="PaymentNameRequired" xml:space="preserve">
+    <value>Payment name is required</value>
+  </data>
+  <data name="ReprensentativeNameRequired" xml:space="preserve">
+    <value>Representative name is required</value>
+  </data>
+  <data name="ErrorMessageSummary" xml:space="preserve">
+    <value>Error message:</value>
+  </data>
+  <data name="CustomerAddrRequired" xml:space="preserve">
+    <value>Require Customer's Address</value>
+  </data>
+  <data name="CustomerNameRequired" xml:space="preserve">
+    <value>Require Customer's name</value>
+  </data>
+  <data name="IdentifyNumRequired" xml:space="preserve">
+    <value>Require Identify Number</value>
+  </data>
+  <data name="IdentifyTypeRequired" xml:space="preserve">
+    <value>Require Identify's Type</value>
+  </data>
+  <data name="IssueLocationRequired" xml:space="preserve">
+    <value>Reqirire Issue location</value>
+  </data>
+  <data name="PaymentAddrRequired" xml:space="preserve">
+    <value>Require payment address</value>
+  </data>
+  <data name="PaymentCodeRequired" xml:space="preserve">
+    <value>Require payment code</value>
+  </data>
+  <data name="QuantityExceeded" xml:space="preserve">
+    <value>Quantity exceeds max value</value>
+  </data>
+  <data name="RepresentativeRequired" xml:space="preserve">
+    <value>Require Representative</value>
+  </data>
+  <data name="ResidentAddrRequired" xml:space="preserve">
+    <value>Require resident address</value>
+  </data>
+  <data name="SubcriberAddrRequired" xml:space="preserve">
+    <value>Require subcriber's address</value>
+  </data>
+  <data name="SubcriberNameRequired" xml:space="preserve">
+    <value>Require subcriber's name</value>
+  </data>
+  <data name="SubcriberNumRequired" xml:space="preserve">
+    <value>Require subcriber's number</value>
+  </data>
+  <data name="IssueDateRequired" xml:space="preserve">
+    <value>Issued date is required</value>
+  </data>
+  <data name="BuildingAssignmentInfo" xml:space="preserve">
+    <value>Building assignment information</value>
+  </data>
+  <data name="NoBuildingAssignmentFound" xml:space="preserve">
+    <value>No building assignment found</value>
+  </data>
+  <data name="AIS" xml:space="preserve">
+    <value>Administration Information System</value>
+  </data>
+  <data name="AISDesc" xml:space="preserve">
+    <value>Administration Information System</value>
+  </data>
+  <data name="Meter" xml:space="preserve">
+    <value>Meter</value>
+  </data>
+  <data name="ChangeContract" xml:space="preserve">
+    <value>Change Contract</value>
+  </data>
+  <data name="Brownser" xml:space="preserve">
+    <value>Brownser</value>
+  </data>
+  <data name="CounterInfo" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+  <data name="VisitedDate" xml:space="preserve">
+    <value>Visited date</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>version</value>
+  </data>
+  <data name="NoADSLSelected" xml:space="preserve">
+    <value>No contract selected</value>
+  </data>
+  <data name="PromotionDayNote" xml:space="preserve">
+    <value>remaining promotion days</value>
+  </data>
+  <data name="PromotionNote" xml:space="preserve">
+    <value>You have</value>
+  </data>
+  <data name="ProomotionPeriodOver" xml:space="preserve">
+    <value>Your promotion period is over</value>
+  </data>
+  <data name="PromotionDateRange" xml:space="preserve">
+    <value>Customer promotion date range (months)</value>
+  </data>
+  <data name="PromotionDateRangeIsRequired" xml:space="preserve">
+    <value>Customer promotion date range is required</value>
+  </data>
+  <data name="PromotionDateRangeIsValid" xml:space="preserve">
+    <value>Customer promotion date range is invalid</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP address</value>
+  </data>
+  <data name="dslamcode" xml:space="preserve">
+    <value>Parameter</value>
+  </data>
+  <data name="DSlamSlotportbras" xml:space="preserve">
+    <value>Slot/port Bras</value>
+  </data>
+  <data name="RepresentativeB" xml:space="preserve">
+    <value>Business Representative</value>
+  </data>
+  <data name="Signature" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="SignatureName" xml:space="preserve">
+    <value>Signature's Name</value>
+  </data>
+  <data name="AffectCurrentShift" xml:space="preserve">
+    <value>Available at the moment of failure</value>
+  </data>
+  <data name="AffectNextShift" xml:space="preserve">
+    <value>Affect next shift if on the break time</value>
+  </data>
+  <data name="MinFailNumOfHours" xml:space="preserve">
+    <value>Minimum hours of failure</value>
+  </data>
+  <data name="ReportDate" xml:space="preserve">
+    <value>Report day</value>
+  </data>
+  <data name="ByDateRange" xml:space="preserve">
+    <value>By date range</value>
+  </data>
+  <data name="ByMonth" xml:space="preserve">
+    <value>ByMonth</value>
+  </data>
+  <data name="ADSL" xml:space="preserve">
+    <value>ADSL</value>
+  </data>
+  <data name="FixPhone" xml:space="preserve">
+    <value>Fix Phone</value>
+  </data>
+  <data name="GPhone" xml:space="preserve">
+    <value>GPhone</value>
+  </data>
+  <data name="OnlineLookUp" xml:space="preserve">
+    <value>Online look up</value>
+  </data>
+  <data name="AssignmentGroupName" xml:space="preserve">
+    <value>Assignment group</value>
+  </data>
+  <data name="BuildingInfo" xml:space="preserve">
+    <value>Building Information</value>
+  </data>
+  <data name="SubcriberDontExist" xml:space="preserve">
+    <value>Subcriber don't exist</value>
+  </data>
+  <data name="CompletedBuilding" xml:space="preserve">
+    <value>Completed building</value>
+  </data>
+  <data name="VTVP" xml:space="preserve">
+    <value>Bình Dương TELECOM</value>
+  </data>
+  <data name="AllService" xml:space="preserve">
+    <value>All services</value>
+  </data>
+  <data name="AssignmentEmployeeName" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="EmployeesList" xml:space="preserve">
+    <value>Employees list</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="NewCategoryParent" xml:space="preserve">
+    <value>Parent category</value>
+  </data>
+  <data name="Ordering" xml:space="preserve">
+    <value>Ordering</value>
+  </data>
+  <data name="OrderSave" xml:space="preserve">
+    <value>Order save</value>
+  </data>
+  <data name="publish" xml:space="preserve">
+    <value>Publish</value>
+  </data>
+  <data name="PublishedStatus" xml:space="preserve">
+    <value>Published</value>
+  </data>
+  <data name="SuccessfulPublish" xml:space="preserve">
+    <value>You published item successfully</value>
+  </data>
+  <data name="unpublish" xml:space="preserve">
+    <value>Unpublish</value>
+  </data>
+  <data name="UnPublishedStatus" xml:space="preserve">
+    <value>Unpublish</value>
+  </data>
+  <data name="SuccessfulUnPublish" xml:space="preserve">
+    <value>You unpublished item successfully</value>
+  </data>
+  <data name="SuccessfulUpdateOrder" xml:space="preserve">
+    <value>You update sort order succesfully</value>
+  </data>
+  <data name="CopyToAnotherLanguage" xml:space="preserve">
+    <value>Copy to another language</value>
+  </data>
+  <data name="ErrorCopyToAnotherLanguage" xml:space="preserve">
+    <value>You  have to choose another language to copy</value>
+  </data>
+  <data name="ExistItemWithLanguage" xml:space="preserve">
+    <value>Item with this language alreadly exists. Please choose another language</value>
+  </data>
+  <data name="SuccessCopyToAnotherLanguage" xml:space="preserve">
+    <value>You copied item successfully</value>
+  </data>
+  <data name="NewAuthor" xml:space="preserve">
+    <value>Author</value>
+  </data>
+  <data name="NewCreatedDate" xml:space="preserve">
+    <value>Created date</value>
+  </data>
+  <data name="NewPublishedDate" xml:space="preserve">
+    <value>Published date</value>
+  </data>
+  <data name="NewPublisher" xml:space="preserve">
+    <value>Publisher</value>
+  </data>
+  <data name="NewModifiedDate" xml:space="preserve">
+    <value>Last modified date</value>
+  </data>
+  <data name="NewModifiedUser" xml:space="preserve">
+    <value>Last modified user</value>
+  </data>
+  <data name="NewEvent" xml:space="preserve">
+    <value>Sự kiện</value>
+  </data>
+  <data name="FailureSecurityImageLogin" xml:space="preserve">
+    <value>Security strng is invalid</value>
+  </data>
+  <data name="NewsLetterSelectCategories" xml:space="preserve">
+    <value>Select categories to get news</value>
+  </data>
+  <data name="NewsLetterThankyou" xml:space="preserve">
+    <value>Thank you to join our newsletter. We will sent you a confirm email soon</value>
+  </data>
+  <data name="AuthenticateVerification" xml:space="preserve">
+    <value>Security code</value>
+  </data>
+  <data name="NewsLetterExistEmail" xml:space="preserve">
+    <value>The email is exist, please enter another.</value>
+  </data>
+  <data name="NewsLetter_ClickHere" xml:space="preserve">
+    <value>click here.</value>
+  </data>
+  <data name="NewsLetter_ErrSendValidationEmail" xml:space="preserve">
+    <value>Your email address has been added to our database but the validation email to confirm your email address could not be sent at this time. To make another attempt for the validation email to be sent again please</value>
+  </data>
+  <data name="NewsLetter_NotValidatedEmailYet" xml:space="preserve">
+    <value>Your email address is already in our database but it has not been validated yet. If you will like a validation email sent to this email address again then</value>
+  </data>
+  <data name="NewsLetter_Registration" xml:space="preserve">
+    <value>You email address has been added to our database. To complete the registration an email has been sent to your email address. Please click the link in that email to validate your email address. Thanks.</value>
+  </data>
+  <data name="NewsLetter_ValidatedEmail" xml:space="preserve">
+    <value>Your validated email address is already in our database. There is no need to subscribe again.</value>
+  </data>
+  <data name="DVBCVTTHType" xml:space="preserve">
+    <value>DVBCVTTHT type</value>
+  </data>
+  <data name="pdffile" xml:space="preserve">
+    <value>Choose PDF file</value>
+  </data>
+  <data name="RequiredServicePriceName" xml:space="preserve">
+    <value>servpice price name is required</value>
+  </data>
+  <data name="ServicePriceType" xml:space="preserve">
+    <value>Service price type</value>
+  </data>
+  <data name="servicerpicename" xml:space="preserve">
+    <value>service price name</value>
+  </data>
+  <data name="ShortName" xml:space="preserve">
+    <value>Short name is required</value>
+  </data>
+  <data name="WordFile" xml:space="preserve">
+    <value>Choose WORD file</value>
+  </data>
+  <data name="ServicePriceInfo" xml:space="preserve">
+    <value>Service price information</value>
+  </data>
+  <data name="UploadFileError" xml:space="preserve">
+    <value>Can not upload this file</value>
+  </data>
+  <data name="PdfFileView" xml:space="preserve">
+    <value>Pdf File</value>
+  </data>
+  <data name="WordFileView" xml:space="preserve">
+    <value>Word File</value>
+  </data>
+  <data name="RequiredNameServicePriceType" xml:space="preserve">
+    <value>Service price type name is required</value>
+  </data>
+  <data name="ServicePriceTypeInfo" xml:space="preserve">
+    <value>Service price type information</value>
+  </data>
+  <data name="ServicePriceTypeName" xml:space="preserve">
+    <value>Service price type</value>
+  </data>
+  <data name="NewsLetter_ErrDeleteJob" xml:space="preserve">
+    <value>Jobs and Subcribes data are exist. Can't delete the job(s).</value>
+  </data>
+  <data name="NewsLetter_AddEmail" xml:space="preserve">
+    <value>Add Prepared Email</value>
+  </data>
+  <data name="NewsLetter_AddJob" xml:space="preserve">
+    <value>Add Job</value>
+  </data>
+  <data name="NewsLetter_Body" xml:space="preserve">
+    <value>Body</value>
+  </data>
+  <data name="NewsLetter_CompletedOn" xml:space="preserve">
+    <value>Completed On</value>
+  </data>
+  <data name="NewsLetter_CreatedOn" xml:space="preserve">
+    <value>Created On</value>
+  </data>
+  <data name="NewsLetter_Date" xml:space="preserve">
+    <value>Dê nghị. kích hợp tìa on</value>
+  </data>
+  <data name="NewsLetter_delete" xml:space="preserve">
+    <value>Email bị xóa</value>
+  </data>
+  <data name="NewsLetter_DeleteEmails" xml:space="preserve">
+    <value>Delete Prepared Email(s)</value>
+  </data>
+  <data name="NewsLetter_DeleteJob" xml:space="preserve">
+    <value>Delete Job(s)</value>
+  </data>
+  <data name="NewsLetter_DeleteMail" xml:space="preserve">
+    <value>Delete Them Right Now</value>
+  </data>
+  <data name="NewsLetter_DeleteSelectedEmail" xml:space="preserve">
+    <value>Delete Selected Prepared Email(s)</value>
+  </data>
+  <data name="NewsLetter_DeleteSelectedJob" xml:space="preserve">
+    <value>Delete Selected Job(s)</value>
+  </data>
+  <data name="NewsLetter_EmailsSent" xml:space="preserve">
+    <value>Emails Sent</value>
+  </data>
+  <data name="NewsLetter_JobID" xml:space="preserve">
+    <value>Job #</value>
+  </data>
+  <data name="NewsLetter_LogMessage" xml:space="preserve">
+    <value>Log Message</value>
+  </data>
+  <data name="NewsLetter_Manage" xml:space="preserve">
+    <value>Manage Prepared Emails and Jobs</value>
+  </data>
+  <data name="NewsLetter_ManageEmails" xml:space="preserve">
+    <value>Manage Prepared Emails</value>
+  </data>
+  <data name="NewsLetter_ManageSubscribers" xml:space="preserve">
+    <value>Manage Subscribers</value>
+  </data>
+  <data name="NewsLetter_MangeJobs" xml:space="preserve">
+    <value>Manage Jobs</value>
+  </data>
+  <data name="NewsLetter_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NewsLetter_Nonresponding" xml:space="preserve">
+    <value>Nonresponding Subscribers (&gt;1 Month):</value>
+  </data>
+  <data name="NewsLetter_PreparedEmail" xml:space="preserve">
+    <value>Prepared Email</value>
+  </data>
+  <data name="NewsLetter_Questionable" xml:space="preserve">
+    <value>Questionable Subscribers:</value>
+  </data>
+  <data name="NewsLetter_RatioCompleted" xml:space="preserve">
+    <value>% Completed</value>
+  </data>
+  <data name="NewsLetter_SelectEmails" xml:space="preserve">
+    <value>Please select 1 or more prepared emails to delete:</value>
+  </data>
+  <data name="NewsLetter_SelectJob" xml:space="preserve">
+    <value>Please select 1 or more jobs to delete:</value>
+  </data>
+  <data name="NewsLetter_SeleteJob" xml:space="preserve">
+    <value>Please select 1 or more jobs to start:</value>
+  </data>
+  <data name="NewsLetter_Sendmail" xml:space="preserve">
+    <value>Send Them Email Right Now</value>
+  </data>
+  <data name="NewsLetter_Size" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="NewsLetter_StartJob" xml:space="preserve">
+    <value>Start Job(s)</value>
+  </data>
+  <data name="NewsLetter_StartSeletedJob" xml:space="preserve">
+    <value>Start Selected Job(s)</value>
+  </data>
+  <data name="NewsLetter_Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="NewsLetter_SubscriberCount" xml:space="preserve">
+    <value>Subscriber Count</value>
+  </data>
+  <data name="NewsLetter_UpdateEmail" xml:space="preserve">
+    <value>Update PreparedEmail</value>
+  </data>
+  <data name="NewsLetter_UpdateJob" xml:space="preserve">
+    <value>Update Job</value>
+  </data>
+  <data name="NewsLetter_Validated" xml:space="preserve">
+    <value>Validated Subscribers:</value>
+  </data>
+  <data name="NewsLetter_Wait24" xml:space="preserve">
+    <value>Subscribers Awaiting Validation Email (&gt;24 hrs):</value>
+  </data>
+  <data name="NewsLetter_EmailSend2Validated" xml:space="preserve">
+    <value>We have received your request to be subscribed to [0] . To complete the subscription process please click the link below:\r\n\r\n [1] \r\n\r\nThanks.</value>
+  </data>
+  <data name="NewsLetter_SuccessfullyUnsubscribed" xml:space="preserve">
+    <value>Your email address has been successfully unsubscribed from our newsletter.</value>
+  </data>
+  <data name="NewsLetter_UnsuccessfullyUnsubscribed" xml:space="preserve">
+    <value>Either your email address has already been removed from our database or the data you provided does not  match our data in the database, thus your email address could not be removed.</value>
+  </data>
+  <data name="NewsLetter_FieldRequired" xml:space="preserve">
+    <value>* Field(s) marked with asterisk are required.</value>
+  </data>
+  <data name="NewsLetter_Unsubscribe" xml:space="preserve">
+    <value>Unsubscribe</value>
+  </data>
+  <data name="NewsLetter_UnsubscribeEmail" xml:space="preserve">
+    <value>Please enter your email address to unsubscribe:</value>
+  </data>
+  <data name="NewsLetter_ValidateEmail" xml:space="preserve">
+    <value>Validate Your Email</value>
+  </data>
+  <data name="NewsLetter_EditEmail" xml:space="preserve">
+    <value>Edit Prepared Email</value>
+  </data>
+  <data name="ServiceTemplates" xml:space="preserve">
+    <value>Service Templates</value>
+  </data>
+  <data name="ServiceTemplateType" xml:space="preserve">
+    <value>Service Template Types</value>
+  </data>
+  <data name="RequiredNameServiceTemplateType" xml:space="preserve">
+    <value>Required Name Service Template Type</value>
+  </data>
+  <data name="RequiredServiceTemplatesName" xml:space="preserve">
+    <value>Required Service Template Name</value>
+  </data>
+  <data name="ServiceTemplatesInfo" xml:space="preserve">
+    <value>Service Template Information</value>
+  </data>
+  <data name="ServiceTemplatesName" xml:space="preserve">
+    <value>Service Template Name</value>
+  </data>
+  <data name="ServiceTemplateTypeInfo" xml:space="preserve">
+    <value>Service Template Type Information</value>
+  </data>
+  <data name="ServiceTemplateTypeName" xml:space="preserve">
+    <value>Service Template Type Name</value>
+  </data>
+  <data name="DynamicMenu" xml:space="preserve">
+    <value>Dynamic menu</value>
+  </data>
+  <data name="Forum" xml:space="preserve">
+    <value>Forum</value>
+  </data>
+  <data name="MenuAnnoucement" xml:space="preserve">
+    <value>News</value>
+  </data>
+  <data name="MenuAnnoucementNews" xml:space="preserve">
+    <value>Announcements - News</value>
+  </data>
+  <data name="MenuBDNetwork" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="MenuBDTelecom" xml:space="preserve">
+    <value>Overall introduction</value>
+  </data>
+  <data name="MenuBDUnit" xml:space="preserve">
+    <value>Subsidiary units</value>
+  </data>
+  <data name="MenuBillingPrice" xml:space="preserve">
+    <value>Billing prices</value>
+  </data>
+  <data name="MenuBinhDuong" xml:space="preserve">
+    <value>About Binh Duong</value>
+  </data>
+  <data name="MenuComplaint" xml:space="preserve">
+    <value>Complaint</value>
+  </data>
+  <data name="MenuCustomerCare" xml:space="preserve">
+    <value>Customer support</value>
+  </data>
+  <data name="MenuFeedback" xml:space="preserve">
+    <value>Feedback</value>
+  </data>
+  <data name="MenuHomePage" xml:space="preserve">
+    <value>Home page</value>
+  </data>
+  <data name="MenuHotline" xml:space="preserve">
+    <value>Hot line</value>
+  </data>
+  <data name="MenuInternationalCode" xml:space="preserve">
+    <value>International Codes</value>
+  </data>
+  <data name="MenuIntroductionProcedure" xml:space="preserve">
+    <value>Procedures</value>
+  </data>
+  <data name="MenuNewletter" xml:space="preserve">
+    <value>Newsletter</value>
+  </data>
+  <data name="MenuNewsEvents" xml:space="preserve">
+    <value>News - Events</value>
+  </data>
+  <data name="MenuOnlineRegistration" xml:space="preserve">
+    <value>Online registration</value>
+  </data>
+  <data name="MenuOverview" xml:space="preserve">
+    <value>Overview</value>
+  </data>
+  <data name="MenuPostalCode" xml:space="preserve">
+    <value>Postal code</value>
+  </data>
+  <data name="MenuProductionUnit" xml:space="preserve">
+    <value>Production units</value>
+  </data>
+  <data name="MenuProductService" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="MenuSearch" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="MenuServiceTemplates" xml:space="preserve">
+    <value>Service templates</value>
+  </data>
+  <data name="MenuTechnicalSupport" xml:space="preserve">
+    <value>Support - Consultancy</value>
+  </data>
+  <data name="MenuTelecom" xml:space="preserve">
+    <value>Telecom</value>
+  </data>
+  <data name="MenuTelephoneBook" xml:space="preserve">
+    <value>Telephone book</value>
+  </data>
+  <data name="MenuTimeStandard" xml:space="preserve">
+    <value>Time standard</value>
+  </data>
+  <data name="MenuVietnamCode" xml:space="preserve">
+    <value>Provincial Codes</value>
+  </data>
+  <data name="RequiredServiceTextName" xml:space="preserve">
+    <value>Required Service Text Name</value>
+  </data>
+  <data name="ServiceText" xml:space="preserve">
+    <value>Service Text</value>
+  </data>
+  <data name="ServiceTextInfo" xml:space="preserve">
+    <value>Service Text Information</value>
+  </data>
+  <data name="servicetextname" xml:space="preserve">
+    <value>Service Text Name</value>
+  </data>
+  <data name="ServiceTextType" xml:space="preserve">
+    <value>Service Text Type</value>
+  </data>
+  <data name="ServiceTextTypeInfo" xml:space="preserve">
+    <value>Service Text Type Info</value>
+  </data>
+  <data name="ServiceTextTypeName" xml:space="preserve">
+    <value>Service Text Type Name</value>
+  </data>
+  <data name="RequiredNameServiceTextType" xml:space="preserve">
+    <value>Required Name Service Text Type</value>
+  </data>
+  <data name="BinhDuong" xml:space="preserve">
+    <value>Binh Duong</value>
+  </data>
+  <data name="BinhDuongType" xml:space="preserve">
+    <value>BinhDuong Type</value>
+  </data>
+  <data name="BinhDuongTypeInfo" xml:space="preserve">
+    <value>Binh Duong Type Information</value>
+  </data>
+  <data name="BinhDuongTypeName" xml:space="preserve">
+    <value>BinhDuong Type Name</value>
+  </data>
+  <data name="RefundComplaint" xml:space="preserve">
+    <value>Refund Complaint</value>
+  </data>
+  <data name="RefundComplaintInfo" xml:space="preserve">
+    <value>Refund Complaint Information</value>
+  </data>
+  <data name="RefundComplaintName" xml:space="preserve">
+    <value>Refund Complaint Name</value>
+  </data>
+  <data name="RefundComplaintType" xml:space="preserve">
+    <value>Refund Complaint Type</value>
+  </data>
+  <data name="RefundComplaintTypeInfo" xml:space="preserve">
+    <value>Refund Complaint Type Information</value>
+  </data>
+  <data name="RefundComplaintTypeName" xml:space="preserve">
+    <value>Refund Complaint Type Name</value>
+  </data>
+  <data name="RequiredBinhDuongName" xml:space="preserve">
+    <value>Required BinhDuong Name</value>
+  </data>
+  <data name="RequiredNameBinhDuongType" xml:space="preserve">
+    <value>Required Name BinhDuong Type</value>
+  </data>
+  <data name="RequiredNameRefundComplaintType" xml:space="preserve">
+    <value>Required Name Refund Complaint Type</value>
+  </data>
+  <data name="RequiredRefundComplaintName" xml:space="preserve">
+    <value>Required Refund Complaint Name</value>
+  </data>
+  <data name="BinhDuongInfo" xml:space="preserve">
+    <value>Thông tin Bình Dương</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Post</value>
+  </data>
+  <data name="PostInfo" xml:space="preserve">
+    <value>Post Information</value>
+  </data>
+  <data name="PostName" xml:space="preserve">
+    <value>Post Name</value>
+  </data>
+  <data name="PostType" xml:space="preserve">
+    <value>Post Type</value>
+  </data>
+  <data name="PostTypeInfo" xml:space="preserve">
+    <value>Post Type Information</value>
+  </data>
+  <data name="PostTypeName" xml:space="preserve">
+    <value>Post Type Name</value>
+  </data>
+  <data name="RequiredNamePostType" xml:space="preserve">
+    <value>Required Name Post Type</value>
+  </data>
+  <data name="RequiredNameTimeCriteriaType" xml:space="preserve">
+    <value>Required Name Time Criteria Type</value>
+  </data>
+  <data name="RequiredPostName" xml:space="preserve">
+    <value>Required Post Name</value>
+  </data>
+  <data name="RequiredTimeCriteriaName" xml:space="preserve">
+    <value>Required Time Criteria Name</value>
+  </data>
+  <data name="TimeCriteria" xml:space="preserve">
+    <value>Time Criteria</value>
+  </data>
+  <data name="TimeCriteriaInfo" xml:space="preserve">
+    <value>Time Criteria Information</value>
+  </data>
+  <data name="TimeCriteriaName" xml:space="preserve">
+    <value>Time Criteria Name</value>
+  </data>
+  <data name="TimeCriteriaType" xml:space="preserve">
+    <value>Time Criteria Type</value>
+  </data>
+  <data name="TimeCriteriaTypeInfo" xml:space="preserve">
+    <value>Time Criteria Type Information</value>
+  </data>
+  <data name="TimeCriteriaTypeName" xml:space="preserve">
+    <value>Time Criteria Type Name</value>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="DepartmentInfo" xml:space="preserve">
+    <value>Department Information</value>
+  </data>
+  <data name="DepartmentName" xml:space="preserve">
+    <value>Department Name</value>
+  </data>
+  <data name="DepartmentType" xml:space="preserve">
+    <value>Deparment Type</value>
+  </data>
+  <data name="RequiredDepartmentName" xml:space="preserve">
+    <value>Required Department Name</value>
+  </data>
+  <data name="MenuProductServiceIntroduction" xml:space="preserve">
+    <value>Introduction</value>
+  </data>
+  <data name="RequiredNameThirdLevelBaseType" xml:space="preserve">
+    <value>Required Name Third Level Base Type</value>
+  </data>
+  <data name="RequiredThirdLevelBaseName" xml:space="preserve">
+    <value>Required Third Level Base Name</value>
+  </data>
+  <data name="ThirdLevelBase" xml:space="preserve">
+    <value>Third Level Base</value>
+  </data>
+  <data name="ThirdLevelBaseInfo" xml:space="preserve">
+    <value>Third Level Base Information</value>
+  </data>
+  <data name="ThirdLevelBaseName" xml:space="preserve">
+    <value>Trade place </value>
+  </data>
+  <data name="ThirdLevelBaseType" xml:space="preserve">
+    <value>Third Level Base Type</value>
+  </data>
+  <data name="ThirdLevelBaseTypeInfo" xml:space="preserve">
+    <value>Third Level Base Type Information</value>
+  </data>
+  <data name="ThirdLevelBaseTypeName" xml:space="preserve">
+    <value>Third Level Base Type Name</value>
+  </data>
+  <data name="AreaType" xml:space="preserve">
+    <value>Area Type</value>
+  </data>
+  <data name="AreaTypeInfo" xml:space="preserve">
+    <value>Area Type Information</value>
+  </data>
+  <data name="AreaTypeName" xml:space="preserve">
+    <value>Area Type Name</value>
+  </data>
+  <data name="RequiredNameAreaType" xml:space="preserve">
+    <value>Required Name Area Type</value>
+  </data>
+  <data name="DVBCVTTHTYPES" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="DVBCVTTHTYPESInfo" xml:space="preserve">
+    <value>DVBCVTTH TYPES Information</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="HelpProducedure" xml:space="preserve">
+    <value>Usage</value>
+  </data>
+  <data name="MenuPostText" xml:space="preserve">
+    <value>VNPT documents</value>
+  </data>
+  <data name="RequiredDVBCVTTHTYPES" xml:space="preserve">
+    <value>Required DVBCVTTH TYPES</value>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="FeedBackManagement" xml:space="preserve">
+    <value>Feedback Management</value>
+  </data>
+  <data name="RequiredNameSubWebType" xml:space="preserve">
+    <value>Yêu cầu nhập tên loại SubWeb</value>
+  </data>
+  <data name="RequiredNameWebType" xml:space="preserve">
+    <value>Required Name Web Type</value>
+  </data>
+  <data name="RequiredWebName" xml:space="preserve">
+    <value>Required Web Name</value>
+  </data>
+  <data name="SubWebType" xml:space="preserve">
+    <value>SubWeb Type</value>
+  </data>
+  <data name="SubWebTypeInfo" xml:space="preserve">
+    <value>SubWeb Type Information</value>
+  </data>
+  <data name="SubWebTypeName" xml:space="preserve">
+    <value>SubWeb Type Name</value>
+  </data>
+  <data name="WebInfo" xml:space="preserve">
+    <value>Web Information</value>
+  </data>
+  <data name="WebName" xml:space="preserve">
+    <value>Web Name</value>
+  </data>
+  <data name="WebType" xml:space="preserve">
+    <value>Web Type</value>
+  </data>
+  <data name="WebTypeInfo" xml:space="preserve">
+    <value>Web Type Information</value>
+  </data>
+  <data name="WebTypeName" xml:space="preserve">
+    <value>Web Type Name</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>Choose file</value>
+  </data>
+  <data name="ProductionUnitEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="ProductionUnitName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ProductionUnitTel" xml:space="preserve">
+    <value>Telephone number</value>
+  </data>
+  <data name="ThirdLevelManagedDepartment" xml:space="preserve">
+    <value>Managed unit</value>
+  </data>
+  <data name="ThirdLevelName" xml:space="preserve">
+    <value>Base name</value>
+  </data>
+  <data name="ThirdLevelTel" xml:space="preserve">
+    <value>Telephone number</value>
+  </data>
+  <data name="RequiredNameServiceTextAreaType" xml:space="preserve">
+    <value>Required Name Service Text Area Type</value>
+  </data>
+  <data name="ServiceTextArea" xml:space="preserve">
+    <value>Service Text Area</value>
+  </data>
+  <data name="ServiceTextAreaType" xml:space="preserve">
+    <value>Service Text Area Type</value>
+  </data>
+  <data name="ServiceTextAreaTypeInfo" xml:space="preserve">
+    <value>Service Text Area Type Information</value>
+  </data>
+  <data name="ServiceTextAreaTypeName" xml:space="preserve">
+    <value>Service Text Area Type Name</value>
+  </data>
+  <data name="RegistrationProcedure" xml:space="preserve">
+    <value>Registration Procedure</value>
+  </data>
+  <data name="RegistrationProcedureInfo" xml:space="preserve">
+    <value>Registration Procedure Information</value>
+  </data>
+  <data name="RegistrationProcedureName" xml:space="preserve">
+    <value>Registration Procedure Name</value>
+  </data>
+  <data name="RegistrationProcedureType" xml:space="preserve">
+    <value>Registration Procedure Type</value>
+  </data>
+  <data name="RegistrationProcedureTypeInfo" xml:space="preserve">
+    <value>Registration Procedure Type Information</value>
+  </data>
+  <data name="RegistrationProcedureTypeName" xml:space="preserve">
+    <value>Registration Procedure Type Name</value>
+  </data>
+  <data name="RequiredNameRegistrationProcedureType" xml:space="preserve">
+    <value>Required Name Registration Procedure Type</value>
+  </data>
+  <data name="RequiredNameTechnicalSupportType" xml:space="preserve">
+    <value>Required Name Technical Support Type</value>
+  </data>
+  <data name="RequiredNameUnitIntroductionType" xml:space="preserve">
+    <value>Required Name Unit Introduction Type</value>
+  </data>
+  <data name="RequiredRegistrationProcedureName" xml:space="preserve">
+    <value>Required Registration Procedure Name</value>
+  </data>
+  <data name="TechnicalSupportType" xml:space="preserve">
+    <value>Technical Support Type</value>
+  </data>
+  <data name="TechnicalSupportTypeInfo" xml:space="preserve">
+    <value>Technical Support Type Information</value>
+  </data>
+  <data name="TechnicalSupportTypeName" xml:space="preserve">
+    <value>Technical Support Type Name</value>
+  </data>
+  <data name="UnitIntroductionType" xml:space="preserve">
+    <value>Unit Introduction Type</value>
+  </data>
+  <data name="UnitIntroductionTypeInfo" xml:space="preserve">
+    <value>Unit Introduction Type Information</value>
+  </data>
+  <data name="UnitIntroductionTypeName" xml:space="preserve">
+    <value>Unit Introduction Type Name</value>
+  </data>
+  <data name="S108Address" xml:space="preserve">
+    <value>Subcribe Address</value>
+  </data>
+  <data name="S108Department" xml:space="preserve">
+    <value>Subcirbe Department</value>
+  </data>
+  <data name="S108Job" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="S108Name" xml:space="preserve">
+    <value>Subcribe Name</value>
+  </data>
+  <data name="S108Province" xml:space="preserve">
+    <value>Province</value>
+  </data>
+  <data name="S108Result" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="S108Tel" xml:space="preserve">
+    <value>Subcribe Telephone</value>
+  </data>
+  <data name="S108Title" xml:space="preserve">
+    <value>Search 108</value>
+  </data>
+  <data name="RequiredTechnicalSupportName" xml:space="preserve">
+    <value>Required Technical Support Name</value>
+  </data>
+  <data name="TechnicalSupport" xml:space="preserve">
+    <value>Technical Support</value>
+  </data>
+  <data name="TechnicalSupportInfo" xml:space="preserve">
+    <value>Technical Support Information</value>
+  </data>
+  <data name="TechnicalSupportName" xml:space="preserve">
+    <value>Technical Support Name</value>
+  </data>
+  <data name="RequiredServiceIntroductionName" xml:space="preserve">
+    <value>Required Service Introduction Name</value>
+  </data>
+  <data name="ServiceIntroduction" xml:space="preserve">
+    <value>Service Introduction</value>
+  </data>
+  <data name="ServiceIntroductionInfo" xml:space="preserve">
+    <value>Service Introduction Information</value>
+  </data>
+  <data name="ExchangeRate" xml:space="preserve">
+    <value>EXCHANGE RATE</value>
+  </data>
+  <data name="GoldPricing" xml:space="preserve">
+    <value>GOLD PRICING</value>
+  </data>
+  <data name="NewEventLabel" xml:space="preserve">
+    <value>NEWS AND EVENTS</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="TelecomLabel" xml:space="preserve">
+    <value>INFORMATION TECHNOLOGY</value>
+  </data>
+  <data name="Weather" xml:space="preserve">
+    <value>WEATHER</value>
+  </data>
+  <data name="BackToTop" xml:space="preserve">
+    <value>Back to top</value>
+  </data>
+  <data name="LatestNew" xml:space="preserve">
+    <value>Latest news</value>
+  </data>
+  <data name="OtherNew" xml:space="preserve">
+    <value>Others</value>
+  </data>
+  <data name="RelatedNews" xml:space="preserve">
+    <value>Related news</value>
+  </data>
+  <data name="NewEventInfo" xml:space="preserve">
+    <value>New Event Information</value>
+  </data>
+  <data name="NewEventName" xml:space="preserve">
+    <value>New Event Name</value>
+  </data>
+  <data name="RequiredNewEventName" xml:space="preserve">
+    <value>Required New Event Name</value>
+  </data>
+  <data name="ServicePriceDownloadAlert" xml:space="preserve">
+    <value>Please download services' prices in the below links</value>
+  </data>
+  <data name="AdvanceSearch" xml:space="preserve">
+    <value>Advance Search</value>
+  </data>
+  <data name="SearchType" xml:space="preserve">
+    <value>Loại tìm kiếm</value>
+  </data>
+  <data name="CurrentUsers" xml:space="preserve">
+    <value>Current number of users</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Total number of users</value>
+  </data>
+  <data name="MenuAdvanceSearch" xml:space="preserve">
+    <value>Advanced search</value>
+  </data>
+  <data name="MenuForum" xml:space="preserve">
+    <value>Forum</value>
+  </data>
+  <data name="RequiredAddress" xml:space="preserve">
+    <value>Address is required</value>
+  </data>
+  <data name="RequiredSubject" xml:space="preserve">
+    <value>Sụbject is required</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="InputCaptchaError" xml:space="preserve">
+    <value>Authentication Code is Incorrect</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="faqsManagement" xml:space="preserve">
+    <value>FAQs Management</value>
+  </data>
+  <data name="SuccessfulReply" xml:space="preserve">
+    <value>Successful Reply</value>
+  </data>
+  <data name="CustomerConfirmPassword" xml:space="preserve">
+    <value>Re-type password</value>
+  </data>
+  <data name="CustomerDistrictCommune" xml:space="preserve">
+    <value>Distirct/Commune</value>
+  </data>
+  <data name="CustomerIdentityNumber" xml:space="preserve">
+    <value>Identity number/Passport</value>
+  </data>
+  <data name="CustomerMobile" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="CustomerPassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="CustomerPlace" xml:space="preserve">
+    <value>Customer address</value>
+  </data>
+  <data name="CustomerProvince" xml:space="preserve">
+    <value>Province/City</value>
+  </data>
+  <data name="CustomerRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="CustomerRegistrationClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="CustomerServiceSelection" xml:space="preserve">
+    <value>Service selection section</value>
+  </data>
+  <data name="CustomerUserName" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="OnlineRegistration" xml:space="preserve">
+    <value>Online registration</value>
+  </data>
+  <data name="RequiredCustomerPlace" xml:space="preserve">
+    <value>Please enter address</value>
+  </data>
+  <data name="SuccessfulRegister" xml:space="preserve">
+    <value>Thank you for using VNPT BinhDuong's services.We will contact as soon as possible.</value>
+  </data>
+  <data name="OnlineRegistrationCustomerInfo" xml:space="preserve">
+    <value>Online Registration Customer Information</value>
+  </data>
+  <data name="ConfirmPasswordInvalid" xml:space="preserve">
+    <value>Password is invalid</value>
+  </data>
+  <data name="MenuOnlineBilling" xml:space="preserve">
+    <value>Online billing</value>
+  </data>
+  <data name="BDIntroduction" xml:space="preserve">
+    <value>VNPT Bịnh Duong introduction</value>
+  </data>
+  <data name="DepartmentList" xml:space="preserve">
+    <value>Departments</value>
+  </data>
+  <data name="TradeplaceList" xml:space="preserve">
+    <value>Trade places</value>
+  </data>
+  <data name="InformationType" xml:space="preserve">
+    <value>Information type</value>
+  </data>
+  <data name="RequiredText" xml:space="preserve">
+    <value>Content is required</value>
+  </data>
+  <data name="Units" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="ParentMenu" xml:space="preserve">
+    <value>Parent menu</value>
+  </data>
+  <data name="RequiredMenuTitle" xml:space="preserve">
+    <value>Menu title is required</value>
+  </data>
+  <data name="BinhDuongFooter" xml:space="preserve">
+    <value>VNPT Binh Duong</value>
+  </data>
+  <data name="BinhDuongFooter1" xml:space="preserve">
+    <value>All Rights Reserved</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Advertising" xml:space="preserve">
+    <value>Advertising</value>
+  </data>
+  <data name="MenuUnsubcriberNewletter" xml:space="preserve">
+    <value>Unsubscribe newsletter</value>
+  </data>
+  <data name="UserDepartment" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="CustomerSupport" xml:space="preserve">
+    <value>Customer support</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="MenuVNPTNews" xml:space="preserve">
+    <value>VNPT's news</value>
+  </data>
+  <data name="MenuEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="MenuVNPTForum" xml:space="preserve">
+    <value>Forum</value>
+  </data>
+  <data name="MenuVNPTIntroduction" xml:space="preserve">
+    <value>Introduction</value>
+  </data>
+  <data name="MenuVNPTNewsCaption" xml:space="preserve">
+    <value>News</value>
+  </data>
+  <data name="MenuOrganizationFramework" xml:space="preserve">
+    <value>Framework of organization</value>
+  </data>
+  <data name="MenuTradeArea" xml:space="preserve">
+    <value>Trade areas</value>
+  </data>
+  <data name="ServiceDetailInformation" xml:space="preserve">
+    <value>Service detailed information</value>
+  </data>
+  <data name="Menu119Alert" xml:space="preserve">
+    <value>119 failure alert</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Assigned</value>
+  </data>
+  <data name="FailureAlertInfo" xml:space="preserve">
+    <value>Failure Alert Information</value>
+  </data>
+  <data name="Fixed" xml:space="preserve">
+    <value>Fixed</value>
+  </data>
+  <data name="Repairing" xml:space="preserve">
+    <value>Repairing</value>
+  </data>
+  <data name="SuccessfulUpdate" xml:space="preserve">
+    <value>Successful Update</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="FailureAlert" xml:space="preserve">
+    <value>Failure Alert</value>
+  </data>
+  <data name="MenuSitemap" xml:space="preserve">
+    <value>Sitemap</value>
+  </data>
+  <data name="Solution" xml:space="preserve">
+    <value>Solution</value>
+  </data>
+  <data name="VNPTBinhDuongName" xml:space="preserve">
+    <value>VNPT Binh Duong</value>
+  </data>
+  <data name="VNPTBinhDuongSloganPart1" xml:space="preserve">
+    <value>We always try our best</value>
+  </data>
+  <data name="VNPTBinhDuongSloganPart2" xml:space="preserve">
+    <value>The trust address for customers</value>
+  </data>
+  <data name="InternetService" xml:space="preserve">
+    <value>Informatics - Internet</value>
+  </data>
+  <data name="TelecommunicationService" xml:space="preserve">
+    <value>Telecommunication</value>
+  </data>
+  <data name="NewsletterRegistration" xml:space="preserve">
+    <value>Newsletter registration</value>
+  </data>
+  <data name="MenReceiveCustomerIdeas" xml:space="preserve">
+    <value>Feedback</value>
+  </data>
+  <data name="Menu119DirectALert" xml:space="preserve">
+    <value>Direct 119 alert</value>
+  </data>
+  <data name="MenuAnswerComplaint" xml:space="preserve">
+    <value>Answer customer's questions</value>
+  </data>
+  <data name="MenuTemplateDownloading" xml:space="preserve">
+    <value>Download services' templates</value>
+  </data>
+  <data name="MenuRegisterService" xml:space="preserve">
+    <value>Registration</value>
+  </data>
+  <data name="119TelAccount" xml:space="preserve">
+    <value>Telephone (Account)</value>
+  </data>
+  <data name="ComplainManagement" xml:space="preserve">
+    <value>Complain Management</value>
+  </data>
+  <data name="Complaint" xml:space="preserve">
+    <value>Complaint</value>
+  </data>
+  <data name="ChooseMonth" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="ChooseYear" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="ReportChartColumn" xml:space="preserve">
+    <value>Column</value>
+  </data>
+  <data name="ReportChartPie" xml:space="preserve">
+    <value>Pie</value>
+  </data>
+  <data name="ReportDisplayType" xml:space="preserve">
+    <value>Display type</value>
+  </data>
+  <data name="ViewReport" xml:space="preserve">
+    <value>View Report</value>
+  </data>
+  <data name="ProvinceName" xml:space="preserve">
+    <value>Binh Duong Province</value>
+  </data>
+  <data name="OtherRequest" xml:space="preserve">
+    <value>Other Requests</value>
+  </data>
+  <data name="ServiceSelection" xml:space="preserve">
+    <value>Service Selection</value>
+  </data>
+  <data name="SuitableCallTime" xml:space="preserve">
+    <value>Suitable Call Time</value>
+  </data>
+  <data name="MenuOtherNews" xml:space="preserve">
+    <value>Other news</value>
+  </data>
+  <data name="ReceiptRequest" xml:space="preserve">
+    <value>Receipt Request</value>
+  </data>
+  <data name="WaitingProcess" xml:space="preserve">
+    <value>Waiting Process</value>
+  </data>
+  <data name="VNPTPostReply" xml:space="preserve">
+    <value>VNPT Bình Dương reply</value>
+  </data>
+  <data name="SuccessfulProcessRegistrationRequest" xml:space="preserve">
+    <value>Registration request is approved</value>
+  </data>
+  <data name="FailurePendingRequest" xml:space="preserve">
+    <value>Pending request</value>
+  </data>
+  <data name="UnPublishNoPemission" xml:space="preserve">
+    <value>You don't have permission to where publish or unpublish thiscontent</value>
+  </data>
+</root>

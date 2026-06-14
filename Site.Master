@@ -1,0 +1,133 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" Inherits="SiteMaster" CodeBehind="Site.master.cs" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title>APC System</title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script type="text/javascript" src="Scripts/jquery-1.4.1.min.js"></script>
+    <script type="text/javascript" src="Scripts/scrolltopcontrol.js"></script>
+<%--    <script type="text/javascript">
+        $(document).ready(function(){
+
+        $.autoScroll({
+
+        scrollDuration: 2000,
+
+        showDuration: 600,
+
+        hideDuration: 300
+
+        });
+
+        });​
+    </script>--%>
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+    <div id="wrapper">
+        <div id="header">
+            <h1 id="logo">
+                <a href="/Default.aspx">Alapamapower</a></h1>
+            <div id="social">
+                <a href="http://www.facebook.com/AlabamaPower" target="_blank" title="facebook">
+                    <img src="/images/facebook.png" /></a> <a href="http://twitter.com/alabamapower"
+                        target="_blank" title="twitter">
+                        <img src="/images/twitter.png" /></a> <a href="http://www.youtube.com/alabamapower"
+                            target="_blank" title="youtube">
+                            <img src="/images/youtube.png" /></a>
+            </div>
+            <br />
+            <br />
+            <div style="float: right;">
+                <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+                        <a href="~/Account/Login.aspx" id="HeadLoginStatus" runat="server">Log In</a>
+                        
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+                        Welcome <span class="bold">
+                            <asp:LoginName ID="HeadLoginName" runat="server" />
+                        </span>! [
+                        <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Log Out"
+                            LogoutPageUrl="~/" />
+                        ] | [ <a href="~/Account/ChangePassword.aspx" id="A1" runat="server">Change Password</a>
+                        ]
+                    </LoggedInTemplate>
+                </asp:LoginView>
+            </div>
+        </div>
+        <!--End #header-->
+        <div id='cssmenu'>
+            <ul>
+                <li><a href="/Default.aspx"><span>Home</span></a></li>
+                <li><a href="/Admin/Realtime/RealtimeData.aspx"><span>Real-Time Data</span></a></li>
+                <li><a href="/Admin/Realtime/RTModelPerformance.aspx"><span>RT Model Performance</span></a></li>
+                <li class='has-sub '><a href='#'><span>Scenarios</span></a>
+                    <ul class="sub">
+                        <li><a href="/Admin/Scenario/Viewer/ScenarioData.aspx"><span>Load Dispatch Scenario</span></a></li>
+                        <li><a href="/Admin/Scenario/Builder/ScenarioBuilder.aspx"><span>Build Scenarios</span></a></li>
+                        <li><a href="/Admin/Scenario/Builder/ScenarioLaunching.aspx"><span>Launch Scenarios</span></a></li>
+                        <li><a href="/Admin/Scenario/Viewer/ScenariosAnalysis.aspx"><span>Scenarios Analysis</span></a></li>
+                    </ul>
+                </li>
+                <li class='has-sub '><a href='#'><span>Administration</span></a>
+                    <ul class="sub">
+                        <li><a href="/Account/Register.aspx">Create a New Account</a></li>
+                        <li><a href="/Account/Users.aspx">Manage Accounts</a></li>
+                        <li><a href="/Account/Configuration.aspx">Configuration</a></li>
+                        <li><a href="/Account/SchemeParam.aspx">Base Inputs</a></li>
+                        <li><a href="/Account/DataMap.aspx">Real-Time Parameter Description</a></li>
+                        <li><a href="/Account/ProjectedData.aspx">Load Dispatch Parameter Description</a></li>
+                        <li><a href="/Account/Station.aspx">Station Description</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div id="mainContent">
+            <div id="primary">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+            <!--End #primary-->
+        </div>
+        <!--End #mainContent-->
+    </div>
+    <!--End #wrapper-->
+    <div id="footer_outer">
+        <div id="footer_wrapper">
+            <div id="footer_links">
+                <asp:ContentPlaceHolder ID="Footer" runat="server" />
+                <div class="alapama">
+                    <p>
+                        <a href="http://www.alabamapower.com/">
+                            <img src="/images/logo.png" /></a><br />
+                        © 2012 Southern Company. All rights reserved. Do not reuse text or graphics without
+                        written permission. Privacy policy and terms of use.
+                    </p>
+                </div>
+                <!--End .alapama-->
+                <div class="dsi">
+                    <p>
+                        <a href="http://ds-intl.biz/">
+                            <img src="/images/logo_DSI.png" /></a><br />
+                        Dynamic Solutions-International, LLC.<br />
+                        Copyright © 2012 All rights reserved
+                    </p>
+                </div>
+                <!--End .dsi-->
+                <div class="clear">
+                </div>
+            </div>
+            <!--End #footer_links-->
+        </div>
+        <!--End #footer_wrapper-->
+    </div>
+    <!--End #footer_outer-->
+    </form>
+</body>
+</html>

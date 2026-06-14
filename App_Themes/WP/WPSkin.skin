@@ -1,0 +1,35 @@
+﻿<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+--%>
+<asp:HyperLink SkinID="LinkButton" runat="server" CssClass="button-secondary" Width="90px" style="text-align:center;" />
+<asp:LinkButton SkinID="LinkButton" runat="server" CssClass="button-secondary" Width="90px" style="text-align:center; margin:5px" />
+<asp:Button SkinID="SubmitButton" runat="server" CssClass="button-primary" Width="80px" />
+
+<asp:GridView runat="server" AllowPaging="True" AutoGenerateColumns="False" CssClass="widefat" style="border-collapse:separate">
+    <RowStyle Height="28px" />
+    <PagerStyle HorizontalAlign="Right" />
+    <AlternatingRowStyle CssClass="alternate" />
+</asp:GridView>
+<asp:GridView SkinID="AutoColumns" runat="server" AllowPaging="True" 
+    AutoGenerateColumns="true" CssClass="widefat" style="border-collapse:separate">
+    <RowStyle Height="28px" />
+    <PagerStyle HorizontalAlign="Left" />
+    <AlternatingRowStyle CssClass="alternate" />
+</asp:GridView>
+<asp:GridView SkinID="GridPortal" runat="server" AllowPaging="false" AutoGenerateColumns="False" CssClass="widefat" style="border-collapse:separate">
+    <RowStyle Height="28px" />
+    <PagerStyle HorizontalAlign="Right" />
+    <AlternatingRowStyle CssClass="alternate" />
+</asp:GridView>

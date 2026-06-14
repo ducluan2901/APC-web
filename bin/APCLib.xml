@@ -1,0 +1,1477 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+APCLib
+</name>
+</assembly>
+<members>
+<member name="T:My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.SetSQLUpdateTable">
+ <summary>
+ Select a table that contains SQL Update after inserting data into database
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.ReadExcelFileUpload(System.String,System.String,System.String)">
+ <summary>
+ This function will pick up these files from the specific folder and save data into database
+ </summary>
+ <param name="strFolderExcelUploaded">Contains Excel files uploaded</param>
+ <param name="strFolderExelBackupHierarchy">Backups all Excel files in a appropriate backup folder</param>
+ <param name="strFolderExelBackup">Backups all Excel files in a single folder only</param>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFiles(System.Boolean,System.DateTime)">
+ <summary>
+ Create 4 INP Files
+ </summary>
+ <param name="IsHourlyCreation"></param>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.SQL_Commands(System.DateTime)">
+ <summary>
+ phuong added 9May2014 : deal with missing data
+ </summary>
+ <param name="DateCurrent">CDT time, We need to convert to utc time when filling gaps and interpolate data</param>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFilesHourly(System.DateTime,System.Boolean)">
+ <summary>
+ For creating hourly inp files only
+ </summary>
+ <param name="DateCurrent">CDT time, We need to convert to utc time when filling gaps and interpolate data</param>
+ <param name="FillingGap"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFiles(System.Boolean,System.Boolean,System.DateTime,System.String,System.String,System.String,System.Boolean)">
+ <summary>
+ Create INP file hourly in a specific folder
+ </summary>
+ <param name="IsHourlyCreation">must be True when creating inp file hourly</param>
+ <param name="FillGapData">If True will fill gap data and interpolate data</param>
+ <param name="DateINPMax">inp max date</param>
+ <param name="FolderINPParent">Parent folder to contain inp files</param>
+ <param name="OleDBConnectionString">OLEDB connection string</param>
+ <param name="ClientConnectionString">Client connection string</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFiles(System.String,System.DateTime,System.DateTime,System.String,System.String,System.Boolean)">
+ <summary>
+ 
+ </summary>
+ <param name="strINPFolderOutput">Folder contains *.inp file</param>
+ <param name="TimeFirstDay">Start time of inp files</param>
+ <param name="TimeLastDay">end time of inp files </param>
+ <param name="strConnectionStringADONet">Connection string by ADO.NET</param>
+ <param name="strConnectionSQLClient">Connection string by SQL Client</param>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFiles(System.String,System.DateTime,System.DateTime)">
+ <summary>
+ Will create 4 INP files: aser, wser, tser, qser
+ Now: not used   ( 21Feb2012 ) 
+ </summary>
+ <param name="strINPFolderOutput">Folder to contain 4 INP files</param>
+ <param name="TimeFirstDay"></param>
+ <param name="TimeLastDay"></param>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFilesHourlyInDuration(System.DateTime,System.DateTime,System.Boolean,System.String,System.String,System.String)">
+ <summary>
+ Create hourly inp files in a long time duration.
+ The files will be in the appropriate realtime hourly folder 
+ </summary>
+ <param name="DateStart">Start date of hourly inp files, CDT Time</param>
+ <param name="DateEnd">End date of hourly inp files, CDT Time</param>
+ <returns>True if successfully</returns>
+ <remarks>Use to generate hourly inp file manually</remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Create4INPFilesDailyInDuration(System.DateTime,System.DateTime,System.Boolean,System.String,System.String,System.String)">
+ <summary>
+ Create daily inp files in a long time duration.
+ The files will be in the appropriate realtime daily folder 
+ </summary>
+ <param name="DateStart">Start date of daily inp files, CDT Time</param>
+ <param name="DateEnd">End date of daily inp files, CDT Time</param>
+ <returns>True if successfully</returns>
+ <remarks>Use to generate daily inp file manually</remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.ReadConfiguration">
+ <summary>
+ Read configuration from table ADCConfiguration
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CalculateJulianFromDate(System.DateTime)">
+ <summary>
+ Calculate julian date
+ The Julian Date of midnight, December 30, 1899 is 2415018.5
+ </summary>
+ <param name="myDate"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CalculateRoundDateByMinute(System.DateTime)">
+ <summary>
+ Make round by minute
+ 9:29:57   => 9:30
+ 10:00:02  => 10:00
+ 10:59:57  => 11:00:00
+ </summary>
+ <param name="myDate"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CreateFileWSER(System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Select data from inpWser with condition utc in [DateStart, DateEnd]   
+ </summary>
+ <param name="DateStart">Start date to get data</param>
+ <param name="DateEnd">End date to get data</param>
+ <param name="FileName">File name that data save to</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CreateFileASER(System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Select data from inpAser with condition utc in [DateStart, DateEnd]   
+ </summary>
+ <param name="DateStart">Start date to get data</param>
+ <param name="DateEnd">End date to get data</param>
+ <param name="FileName">File name that data save to</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CreateFileTSER(System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Select data from inpWser with condition utc in [DateStart, DateEnd]   
+ </summary>
+ <param name="DateStart">Start date to get data</param>
+ <param name="DateEnd">End date to get data</param>
+ <param name="FileName">File name that data save to</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CreateFileQSER(System.DateTime,System.DateTime,System.Boolean,System.String)">
+ <summary>
+ Create Qser file
+ </summary>
+ <param name="DateStart">Start DateTime of Qser, usually at the midnight, Ex: 2013-03-15 00:00</param>
+ <param name="DateEnd">End DateTime of Qser, Ex:  2013-03-15 00:59</param>
+ <param name="FileName">Qser file name, Ex: C:\INP\qser.inp </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.DoUpdateRow(System.Data.DataRow,System.DateTime)">
+ <summary>
+ Update dr.utc = newDate
+ </summary>
+ <param name="dr"></param>
+ <param name="newDate"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.GetPressureCloudFromTable(System.Data.DataTable,System.DateTime,System.Decimal@,System.Decimal@)">
+ <summary>
+ Find approximate value of Pressure and Cloud
+ </summary>
+ <param name="myTable"> dt(TimeCDT, Temperature, HeatIndex, DewPoint, Humidity, Pressure, Visibility, WindDir, WindSpeed, GustSpeed, Precip, Events, Conditions  ) </param>
+ <param name="DateQuery"> date of data</param>
+ <param name="PressureValue"> Get pressure</param>
+ <param name="ConditionsValue">Get cloud</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.GetCloudValueTable(System.String)">
+ <summary>
+ This will return a datatable(conditions(text), cloudcover (decimal)) 
+ </summary>
+ <param name="strConnect"> Connection string to database</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.WriteServerTableLog(System.String,System.String,System.String)">
+ <summary>
+ Write log to table UPLOADLOG
+ </summary>
+ <param name="strFileName"></param>
+ <param name="strStatus"></param>
+ <param name="strError"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.WriteLog(System.String,System.String,System.String,System.String)">
+ <summary>
+ Write to text log file
+ </summary>
+ <param name="strModuleName">Class of function</param>
+ <param name="strFunctionName">Function name</param>
+ <param name="strLogContent">The content that is wrote to file</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CreateINPOfScenario(System.Data.DataTable,System.Data.DataTable,System.Data.DataTable,System.Data.DataTable,System.Data.DataTable,System.Data.DataTable,System.Double,System.String)">
+ <summary>
+ Create inp file of scenario
+ </summary>
+ <param name="dtAser">data for aser.inp dtAser(utc, patm, tdry, twet, rain, evap, solsr, cloud, inporder)</param>
+ <param name="dtTser">data for tser.inp dtTser(utc,temp,realfile,inporder)</param>
+ <param name="dtWser">dtWser(utc, winds, windd)</param>
+ <param name="dtQwrs">dtQwrs(utc, flow, sal, tem, dye, gas, realfile, inporder)</param>
+ <param name="dtQser1">dtQser1(utc, flow, realfile, inporder)</param>
+ <param name="dtQser2">dtQser1(utc, flow, realfile, inporder)</param>
+ <param name="INPOutputFolder">Folder contains all *.inp file</param>
+ <returns>Return True if successully</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.FillMissingData(DSI.APC.APCLib.FileType,System.Data.DataTable@,System.Data.DataTable@,System.String,System.Int32,System.DateTime,System.DateTime)">
+ <summary>
+ hehehe - Good
+ </summary>
+ <param name="dt">The table, that need to find missing, Default having one column UTC</param>
+ <param name="dtNew">The table, that contains all missing point</param>
+ <param name="strDateTimeFieldName">DateTime field name</param>
+ <param name="IntervalMinute">Interval minute, if 2 near record with time diff than IntervalMinute => Missing data </param>
+ <param name="UTCStartTime">Start time of data inquiry </param>
+ <param name="UTCEndTime">End time of data inquiry </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.SaveGapData(DSI.APC.APCLib.FileType,System.DateTime,System.DateTime,System.String,System.String)">
+ <summary>
+ Add Gap point into database
+ </summary>
+ <param name="FileTypeSearch"> File type to save </param>
+ <param name="UTCStartTime">UTC Start Time</param>
+ <param name="UTCEndTime">UTC End Time</param>
+ <param name="strADONetConnectionString">ADO.Net connection string</param>
+ <param name="BulkConnectionString">Sql client Bulk connection string</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CheckCanGONew(System.String,System.DateTime,System.DateTime)">
+ <summary>
+ Function will check NOGO coditions during Start to End time
+ </summary>
+ <param name="strConnectionStringOLEDB"></param>
+ <param name="DateMin">UTC start time</param>
+ <param name="DateMax">UTC end time</param>
+ <returns>Return True if NOGO cannot find else Return False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CheckCanGenerateINPRealtime(System.String,System.DateTime,System.DateTime,DSI.APC.APCLib.DateRange)">
+ <summary>
+ Check if RangeINPDateUTC having in any point in [DateMin, DateMax] => Return False
+ </summary>
+ <param name="strConnectionStringOLEDB"></param>
+ <param name="DateMin"> UTC Date Min</param>
+ <param name="DateMax"> UTC Date Max</param>
+ <param name="RangeINPDateUTC"> UTC RangeDate need to check</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.FindNOGO(System.Data.DataTable,System.String,System.String,System.Int32,System.Data.DataTable@)">
+ <summary>
+ Find a continueous bad range with duration is greater than MinuteLimit
+ </summary>
+ <param name="dtData"></param>
+ <param name="strFieldName"></param>
+ <param name="MinuteLimit"></param>
+ <param name="dtNOGO">dtNOGO(TBName, FieldName, DateStart, DateEnd, MissingDetail), contain NOGO data section </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CalculateQserRatio(System.Data.DataTable,System.Data.DataTable,System.Data.DataTable,System.Double)">
+ <summary>
+ Return a Ratio Table as dtRet(utc, qr, q1, q2, vdiff, vdiffpre, ratio, q11, q12, ratio1)
+ </summary>
+ <param name="dtQ1"> dtQ1( utc, flow, realfile, inporder) with inporder in [1, 11]</param>
+ <param name="dtQ2"> dtQ2( utc, flow, realfile, inporder) with inporder in [12, 28]</param>
+ <param name="dtAser"> dtAser(utc,...,rain, evap, inporder (=0))</param>
+ <param name="AreaValue"> Lake area, usually = 54.13 * 1000000 (old = 57.62 * 1000000) </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.GetRatioAdjustment_bak(System.DateTime,System.DateTime,System.String,System.Data.DataTable@)">
+ <summary>
+ Adjust table dtRatiowork( utc, qr, q1, q2, vdiff , vdiffpre, ratio)
+ vdiff    = Value of StartTime of Day
+ vdiffpre = Value of EndTime of Day
+ </summary>
+ <param name="StartTime"> Start time of querying </param>
+ <param name="EndTime"> End time of querying </param>
+ <param name="strConnectionDb"></param>
+ <param name="dtRatioWork"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.VerifyToMidnight(System.Data.DataTable@,System.DateTime)">
+ <summary>
+ dt(utc,...)
+ Check dtData.utc must cover midnight yyyy-MM-dd 00:00
+ no need a record yyyy-MM-dd 00:00, Ex 2013-03-04 23:30, 2013-03-05 00:30 => it already contains 2013-03-05 00:00  
+ if cannot find => set the first row of dtData.utc = yyyy-MM-dd 00:00
+ </summary>
+ <param name="dt">must have column name utc</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.VerifyData(System.Data.DataTable@,System.String,System.DateTime,System.DateTime,System.Object[])">
+ <summary>
+ Check if table contains first point is DateStart, if not, add more
+ Check if table contains last point is DateEnd, if not, add more
+ </summary>
+ <param name="dtData"></param>
+ <param name="DateStart"></param>
+ <param name="DateEnd"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CheckFileFormatRealtime(System.String,DSI.APC.APCLib.FileType@,System.DateTime@)">
+ <summary>
+ Check format file is correct
+ </summary>
+ <param name="FileName"></param>
+ <param name="FileTypeGot"></param>
+ <param name="DateFile"> as yyyyMMddHH </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CheckFileFormatScenario(System.String,DSI.APC.APCLib.ScenarioFileType@,System.DateTime@)">
+ <summary>
+ Check format file is correct
+ </summary>
+ <param name="FileName"></param>
+ <param name="FileTypeGot"></param>
+ <param name="DateFile"> as yyyyMMddHH </param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.VerifyExcelData(System.Data.DataTable@,DSI.APC.APCLib.FileType)">
+ <summary>
+ Verify DataTable after reading excel file, fill missing data
+ Deal with inpAser view, We must get pressure, cloud from internet and save into GASMET Table
+ </summary>
+ <param name="dtData">all the field names must be lower case, the same Excel file structure (except GASMET file because Excel file did not have two field CLOUD, CLOUD_Q) </param>
+ <param name="FileTypeGot"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.AdjustInputValue(System.Data.DataRow@,System.String[],System.Double[],System.Double)">
+ <summary>
+ Adjust input value
+ </summary>
+ <param name="RowProcessing">DataRow needs to process</param>
+ <param name="strFieldNameValue">Field F Value Array</param>
+ <param name="LimitValueArr">Limit Value Array</param>
+ <param name="DiffValue">Abnormal Data Different</param>
+ <returns>True if processing successfully</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.TruncateIncorrectInputValue(DSI.APC.APCLib.FileType,System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Correct input data
+ </summary>
+ <param name="TableFileType">File type (table name) to correct</param>
+ <param name="UTCStartDate">UTC Start Date</param>
+ <param name="UTCEndDate"> UTC End Date </param>
+ <param name="strADONetConnectionString">Oledb connection string</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.TruncateIncorrectInputValueTemperature(DSI.APC.APCLib.FileType,System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Truncate incorrect data with temperature, deal with case having value exceed abnormally
+ </summary>
+ <param name="TableFileType">File type (table name) to correct</param>
+ <param name="UTCStartDate">UTC Start Date</param>
+ <param name="UTCEndDate"> UTC End Date </param>
+ <param name="strADONetConnectionString">Oledb connection string</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.TruncateIncorrectInputValueFlow(DSI.APC.APCLib.FileType,System.DateTime,System.DateTime,System.String)">
+ <summary>
+ Truncate incorrect data with flow, deal with case having value exceed abnormally
+ </summary>
+ <param name="TableFileType">File type (table name) to correct</param>
+ <param name="UTCStartDate">UTC Start Date</param>
+ <param name="UTCEndDate"> UTC End Date </param>
+ <param name="strADONetConnectionString">Oledb connection string</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.TruncateIncorrectInputValueByRange(DSI.APC.APCLib.FileType,System.DateTime,System.DateTime,System.String,System.Data.DataTable)">
+ <summary>
+ Truncate incorrect data. All the data out of range will be marked as abnormal
+ </summary>
+ <param name="TableFileType">File type (table name) to correct</param>
+ <param name="UTCStartDate">UTC Start Date</param>
+ <param name="UTCEndDate"> UTC End Date </param>
+ <param name="strADONetConnectionString">Oledb connection string</param>
+ <param name="dtTruncSQL"> dtTruncSQL(TABLENAME, SQLDO) contains SQL for truncating data</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@,System.Boolean)">
+ <summary>
+ Verify input data
+ Apply NOGO coditions
+ If you don't want to apply NOGO condition, you just only rem "bRet = InterpolateData_..." and turn on "InterpolateData_..."
+ </summary>
+ <param name="fileTypeRead">Is FileType</param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin">Start date to get data, This is CST' => Convert to utc = CST' + 5  </param>
+ <param name="DateMax">End date to get data, This is CST' => Convert to utc = CST' + 5 </param>
+ <param name="dtData">DataTable return, if interpolation fail => dtData must be nothing</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_GASTON(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Verify input data, must apply NOGO condition for creation *.INP files
+ If cannot interpolate any more => write log NOGO conditions => Cannot generate *.INP files
+ </summary>
+ <param name="fileTypeRead">Is FileType</param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin">Start date to get data</param>
+ <param name="DateMax">End date to get data</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_LAY(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Verify input data
+ </summary>
+ <param name="fileTypeRead">Is FileType</param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin">Start date to get data</param>
+ <param name="DateMax">End date to get data</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_LOGANMARTIN(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Verify input data of table LOGANMARTIN
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_EDAS_LOG(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Verify input data of table EDAS_LOG(UTC, LM_GW_F, LM_OUT1_F, LM_OUT2_F) => moved from LOGANMARTIN 
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_EDAS_GAS(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Verify input data
+ </summary>
+ <param name="fileTypeRead">Is FileType</param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin">Start date to get data</param>
+ <param name="DateMax">End date to get data</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_ALPINE_Q(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate ALPINE Table
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_CHILD2(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate CHILD2 Table
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_VINCENT_Q(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate VINCENT Table
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_WEST_Q(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate _WEST Table
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_WEST_T(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate data of WEST_T table
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_VINCENT_T(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+  Interpolate data of VINCENT_T
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolateData_GASMET(DSI.APC.APCLib.FileType,System.String,System.DateTime,System.DateTime,System.Data.DataTable@)">
+ <summary>
+ Interpolate data GASMET
+ </summary>
+ <param name="fileTypeRead"></param>
+ <param name="strConnectionString"></param>
+ <param name="DateMin"></param>
+ <param name="DateMax"></param>
+ <param name="dtData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CheckRowGoodBefore(System.Data.DataRow,System.String,System.DateTime)">
+ <summary>
+ Check the nearest row before dr must be a good row
+ </summary>
+ <param name="dr">row need to check</param>
+ <param name="QualityField">Good or Bad row will be based on this field</param>
+ <param name="DateMinGoodPoint">Good date data</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.DoUpdateRow(System.Data.DataRow@,System.String,System.Decimal,System.String,System.Int32)">
+ <summary>
+ Update fields with values
+ </summary>
+ <param name="dr"></param>
+ <param name="FieldNameSet">Field value</param>
+ <param name="Val">Value to write</param>
+ <param name="FieldNameQ">Field qualify</param>
+ <param name="ValQ">Qualify value</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CalculateResidual(System.String,System.Int32,System.Data.DataRow@,System.String,System.String)">
+ <summary>
+ Calculate residual value
+ </summary>
+ <param name="dateFieldName">field DateTime</param>
+ <param name="IntervalMinute">data inteval</param>
+ <param name="dr">DataRow is checking</param>
+ <param name="FieldNameValue">Value field name</param>
+ <param name="FieldNameQuality">Quality field name</param>
+ <returns>True is successful</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CalculateResidualPreviousDay(System.String,System.Data.DataRow@,System.String,System.String)">
+ <summary>
+ Get value at the same time of the previous day
+ </summary>
+ <param name="dateFieldName"></param>
+ <param name="dr"></param>
+ <param name="FieldNameValue"></param>
+ <param name="FieldNameQuality"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.RepeatLastData(System.String,System.Data.DataRow@,System.String,System.String,System.String)">
+ <summary>
+ Get the latest data that is good
+ </summary>
+ <param name="dateFieldName">DateTime field</param>
+ <param name="dr">DataRow</param>
+ <param name="FieldNameValue">Field to get value</param>
+ <param name="FieldNameQuality">Field to get quality</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.CrossUpdate(System.String,System.Data.DataRow@,System.String,System.String,System.String,System.String)">
+ <summary>
+ Update Destination = Source
+ </summary>
+ <param name="dateFieldName"></param>
+ <param name="dr">DataRow need to update</param>
+ <param name="FieldSource">Source field</param>
+ <param name="FieldSourceQuality">Source quality field</param>
+ <param name="FieldDestination">Destination field</param>
+ <param name="FieldDestinationQuality">Destination field quality</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.Interpolatelinear(System.Double,System.Double,System.Double,System.Double,System.Double)">
+ <summary>
+ Linear interpolation at a single point x.
+ </summary>
+ <param name="x">double</param>
+ <param name="x0">double</param>
+ <param name="x1">double</param>
+ <param name="y0">double</param>
+ <param name="y1">double</param>
+ <returns>double</returns>
+</member>
+<member name="M:DSI.APC.APCLib.ADCHelper.InterpolatelinearExtension(System.Double,System.Double[],System.Double[])">
+ <summary>
+ Lagrange polynomial interpolation at a single point x. Because Lagrange polynomials tend to be ill behaved, this method should be used with care.
+ A LagrangeInterpolator object should be used if multiple interpolations are to be performed using the same data
+ </summary>
+ <param name="x">double</param>
+ <param name="xd">the x data</param>
+ <param name="yd">the y data</param>
+ <returns>double</returns>
+</member>
+<member name="T:DSI.APC.APCLib.KeyConfiguration">
+ <summary>
+ Config key from database, using this value to query
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:DSI.APC.APCLib.DAL">
+ <summary>
+ This class will work with mdb database
+ This class will provide the basic methods to work with database as: SELECT, INSERT, UPDATE, Get DataTable, Get DataSet, Get Scalar
+ For further, We can extend the abilities to connect any type of database management system as MySql, Oracle...
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="P:DSI.APC.APCLib.DAL.ConnectionString">
+ <summary>
+ Property for Get, Set Connection string
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetScalar(System.String)">
+ <summary>
+ Get scalar value
+ </summary>
+ <param name="strSQLQuery"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetScalar(System.String,System.String)">
+ <summary>
+ Get scalar value
+ </summary>
+ <param name="strSQLQuery"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetScalar(System.String,System.Data.OleDb.OleDbParameter[])">
+ <summary>
+ Get scalar by using parameters
+ </summary>
+ <param name="strSQLQuery"></param>
+ <param name="arrParamName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetScalar(System.String,System.String,System.Data.OleDb.OleDbParameter[])">
+ <summary>
+ Get scalar by using parameters
+ </summary>
+ <param name="strSQLQuery"></param>
+ <param name="strConnection"></param>
+ <param name="arrParamName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetDataTable(System.String,System.String)">
+ <summary>
+ Get a DataTable by the strSQLQuery query 
+ </summary>
+ <param name="strSQLQuery">SQL Select</param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetDataTable(System.String,System.String,System.String)">
+ <summary>
+ Get a DataTable by the strSQLQuery query 
+ </summary>
+ <param name="strSQLQuery">SQL Select</param>
+ <param name="strConnection">Connection string to a database</param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetDataTable(System.String,System.String,System.Data.OleDb.OleDbParameter[])">
+ <summary>
+ Get DataTable by using SQL select with parameters
+ </summary>
+ <param name="strSQLQuery"></param>
+ <param name="strTableName"></param>
+ <param name="arrParamName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetDataTable(System.String,System.String,System.String,System.Data.OleDb.OleDbParameter[]@)">
+ <summary>
+ Get DataTable by using SQL select with parameters
+ </summary>
+ <param name="strSQLQuery"></param>
+ <param name="strConnection"></param>
+ <param name="strTableName"></param>
+ <param name="arrParamName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataTable,System.String)">
+ <summary>
+ Save a DataTable into a table in database with automatical inserting, updating, deleting activities
+ </summary>
+ <param name="dt"></param>
+ <param name="strTableName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataTable,System.String,System.String)">
+ <summary>
+ Save a DataTable into a table in database with automatical inserting, updating, deleting activities
+ </summary>
+ <param name="dt"></param>
+ <param name="strTableName"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataTable,System.String,System.String,System.String[])">
+ <summary>
+ Save a DataTable into a table in database with automatical inserting, updating, deleting activities
+ </summary>
+ <param name="dt"></param>
+ <param name="strTableName"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataSet,System.String[])">
+ <summary>
+ Save a dataset into collection of table in database
+ </summary>
+ <param name="ds"></param>
+ <param name="strTableName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataSet,System.String[],System.String)">
+ <summary>
+ Save a dataset into collection of table in database
+ </summary>
+ <param name="ds"></param>
+ <param name="strTableName"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataTable[],System.String[])">
+ <summary>
+ Save a collection of DataTable into Tables 
+ </summary>
+ <param name="strArrDataTable"></param>
+ <param name="strTableName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.Data.DataTable[],System.String[],System.String)">
+ <summary>
+ Save a collection of DataTable into Tables 
+ </summary>
+ <param name="strArrDataTable"></param>
+ <param name="strTableName"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.String)">
+ <summary>
+ Save data by using action query
+ </summary>
+ <param name="strSQLAction"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.String,System.String)">
+ <summary>
+ Save data by using action query
+ </summary>
+ <param name="strSQLAction"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.String,System.Data.OleDb.OleDbParameter[])">
+ <summary>
+ Save data into database by using SQL and parameters
+ </summary>
+ <param name="strSQLAction"></param>
+ <param name="oleParams"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveData(System.String,System.Data.OleDb.OleDbParameter[],System.String)">
+ <summary>
+ Save data into database by using SQL and parameters
+ </summary>
+ <param name="strSQLAction"></param>
+ <param name="oleParams"></param>
+ <param name="strConnection"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetTableSchema(System.String)">
+ <summary>
+ Get table schema
+ </summary>
+ <param name="strTableName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetTableSchema(System.String,System.String)">
+ <summary>
+ Get table schema
+ </summary>
+ <param name="strTableName"></param>
+ <param name="strConnectionString"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetFieldList(System.String,System.String,System.Data.OleDb.OleDbType[]@)">
+ <summary>
+ Get all fields and field type of a Table
+ </summary>
+ <param name="strTableName"></param>
+ <param name="strConnectionString"></param>
+ <param name="arrDataType"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetFieldList(System.String,System.String[],System.String,System.Data.OleDb.OleDbType[]@)">
+ <summary>
+ get field type of field in fieldArr
+ </summary>
+ <param name="strTableName"></param>
+ <param name="fieldArr">fields need to get DataType</param>
+ <param name="strConnectionString"></param>
+ <param name="arrDataType">Return type of fields</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.SaveDataDeleteOnly(System.Data.DataTable[],System.String[],System.String)">
+ <summary>
+ Save deleting data
+ </summary>
+ <param name="arrTable"></param>
+ <param name="attTableName"></param>
+ <param name="strConnectionString"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.ExecuteUpdate(System.String,System.String)">
+ <summary>
+ Update data
+ </summary>
+ <param name="strArrSQLUpdate"></param>
+ <param name="strConnectionString"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.ExecuteUpdate(System.String,System.String,System.Data.OleDb.OleDbParameter[])">
+ <summary>
+ Update data by using parameters
+ </summary>
+ <param name="strArrSQLUpdate"></param>
+ <param name="strConnectionString"></param>
+ <param name="arrParamName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetSelectSQLAdv(System.String)">
+ <summary>
+ Get select SQL, if null _Q field => replace by 1
+ </summary>
+ <param name="DatabaseTableName">Table name to select</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetSelectSQLAdv(System.String,System.String)">
+ <summary>
+ Get select SQL, if null _Q field => replace by 1
+ </summary>
+ <param name="DatabaseTableName">Table name to select</param>
+ <param name="strConnection">Connection string to a specific database</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetSelectSQL(System.String)">
+ <summary>
+ Get select SQL, If select *, maybe the column order as not same design
+ </summary>
+ <param name="DatabaseTableName">Table name to select</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.GetSelectSQL(System.String,System.String)">
+ <summary>
+ Get select SQL, If select *, maybe the column order as not same design
+ </summary>
+ <param name="DatabaseTableName">Table name to select</param>
+ <param name="strConnection">Connection string to a specific database</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.DAL.WriteToDatabaseBulk(System.String,System.Data.DataTable,System.String,System.String[])">
+ <summary>
+ Write bulk data
+ </summary>
+ <param name="strDBTableName"> Database Table Name</param>
+ <param name="dtData">DataTable need to save</param>
+ <param name="strConnectionDB">Connection to DB, Ex: connectionString="server=118.70.182.90;database=APC;uid=sa;pwd=dsi@apc#;connect timeout=50;"</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.AESSecurity.AESStringEncryption(System.String)">
+ <summary>
+ Applies .NET Framework AES (Advanced Encryption Standard) Level encryption to the provided string parameter.
+ Utilizies the UTF8 encoding stardard for the conversion from string to byte[].
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.AESSecurity.AESStringDecryption(System.String)">
+ <summary>
+ Applies .NET Framework AES (Advanced Encryption Standard) Level decryption to the provided string parameter.
+ Utilizies the UTF8 encoding stardard for the conversion from byte[] to string.
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.AESSecurity.AESByteArrayEncryption(System.Byte[])">
+ <summary>
+ Applies .NET Framework AES (Advanced Encryption Standard) Level encryption to the provided byte array parameter.
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.AESSecurity.AESByteArrayDecryption(System.Byte[])">
+ <summary>
+ Applies .NET Framework AES (Advanced Encryption Standard) Level decryption to the provided byte array parameter.
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.ReadExcelRawData(System.String,System.String[],System.Int32,System.String)">
+ <summary>
+ Get data from csv for excel file and return tabular data
+ </summary>
+ <param name="strExcelFilePath"></param>
+ <param name="TableFieldArr">field name</param>
+ <param name="RowStart"></param>
+ <param name="ColumnStartName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.GetRawValueGeneral(System.String,System.String[],System.Int32,System.Int32,System.Int32,System.Int32,System.String,System.String,System.Single,System.Int32,System.Data.DataTable@,System.Data.DataTable@)">
+ <summary>
+ 
+ </summary>
+ <param name="strExcelFilePath"></param>
+ <param name="RowStart"></param>
+ <param name="RowEnd"></param>
+ <param name="ColumnStart"></param>
+ <param name="ColumnEnd"></param>
+ <param name="IsContinuedSheet"></param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.GetRawValueGeneral_YYMMDD(System.String,System.String[],System.Int32,System.Int32,System.Int32,System.Int32,System.String,System.String,System.Single,System.Int32,System.Data.DataTable@,System.Data.DataTable@)">
+ <summary>
+ Each sheet will have the name by the format YYMMDD
+ </summary>
+ <param name="strExcelFilePath"></param>
+ <param name="strArrSheetName"></param>
+ <param name="RowStart"></param>
+ <param name="RowEnd"></param>
+ <param name="ColumnStart"></param>
+ <param name="ColumnEnd"></param>
+ <param name="TimeColumnName"></param>
+ <param name="ValueColumnName"></param>
+ <param name="ConversionValue"></param>
+ <param name="StationInt"></param>
+ <param name="dtDup"></param>
+ <param name="dtAllData"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.MinColumnArray(System.String[])">
+ <summary>
+ Return the Min Column name from column name collection
+ Ex: A, F, B, C, => F
+ </summary>
+ <param name="strCol"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.MaxColumnArray(System.String[])">
+ <summary>
+ Return the Max Column name from column name collection
+ Ex: A, F, B, C, => F
+ </summary>
+ <param name="strCol"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.GetColumnNumberFromName(System.String)">
+ <summary>
+ Get column number from column name
+ ex: A -> 1, B -> 2
+ </summary>
+ <param name="name"></param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.GetColumnNameFromInt(System.Int32)">
+ <summary>
+ Get Column name from column number
+ ex: 1 -> A, 2 -> B
+ </summary>
+ <param name="columnNumber"></param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelHelper.DisposeCOMObject(System.Object)">
+ <summary>
+ Disposal COM object
+ </summary>
+ <param name="obj">obj is one of the following: Excel Application, Excel Workbook, Worksheets, Sheet, Range </param>
+</member>
+<member name="M:DSI.APC.APCLib.ReadWriteExcelEventArgs.#ctor(System.Double,System.String)">
+ <summary>
+ Event Constructor
+ </summary>
+ <param name="PercentValue"></param>
+ <param name="strWorkingStatusMess"></param>
+</member>
+<member name="P:DSI.APC.APCLib.ReadWriteExcelEventArgs.PercentDone">
+ <summary>
+ Property PercentDone 
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ReadWriteExcelEventArgs.WorkingMessage">
+ <summary>
+ Property WorkingMessage
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.INP.WSER_Write(System.Data.DataTable,System.String)">
+ <summary>
+ Write to WSER.INP file
+ </summary>
+ <param name="dt">must contain column: utc, winds, windd </param>
+ <param name="Filename">inp file name</param>
+ <returns>True if write successfully Else False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.ASER_Write(System.Data.DataTable,System.String)">
+ <summary>
+ write datatable to aser.inp file
+ </summary>
+ <param name="dt">utc,patm,tdry,twet,rain,evap,solsr,cloud</param>
+ <param name="Filename"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.TSER_Write(System.Data.DataTable,System.String,System.DateTime,System.DateTime,System.Double)">
+ <summary>
+ Write to TSER.INP file
+ </summary>
+ <param name="dt">must contain column: utc, temp, realfile, inporder </param>
+ <param name="Filename">inp file name</param>
+ <returns>True if write successfully Else False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.QSER_Write(System.Data.DataTable,System.Data.DataTable,System.String)">
+ <summary>
+ Write to QSER.INP file
+ </summary>
+ <param name="dt">must contain column: utc, flow, realfile, inporder </param>
+ <param name="dtRatio">must contain column: utc, qr, q1, q2, vdiff , vdiffpre, ratio(mean ratio 2), q11, q12, ratio1 </param>
+ <param name="Filename">inp file name</param>
+ <returns>True if write successfully Else False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.Scenario_ASER_Write(System.Data.DataTable,System.String)">
+ <summary>
+ write datatable to aser.inp file, only one thing that is different from realtime is 
+ EFDC_DS_USESHADE  (T/F): False
+ </summary>
+ <param name="dt">utc,patm,tdry,twet,rain,evap,solsr,cloud</param>
+ <param name="Filename"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.QWRS_Write(System.Data.DataTable,System.String)">
+ <summary>
+ Write to QWRS.INP file
+ </summary>
+ <param name="dt">must contain column: utc, temp, realfile, inporder </param>
+ <param name="Filename">inp file name</param>
+ <returns>True if write successfully Else False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.INP.Scenario_QSER_Write(System.Data.DataTable,System.Data.DataTable,System.String)">
+ <summary>
+ Write to QSER.INP file of scenario
+ </summary>
+ <param name="dt">must contain column: utc, flow, realfile, inporder </param>
+ <param name="dtRatio">must contain column: utc, qr, q1, q2, vdiff , vdiffpre, ratio(mean ratio 2), q11, q12, ratio1.
+                       ratio of scenario is not group by day(different real-time)
+                       ,so We will got the value of Row(0) in  dtRatio and use for all days (using the same ratio) </param>
+ <param name="Filename">inp file name</param>
+ <returns>True if write successfully Else False</returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.MappedDriveResolver.ResolveToUNC(System.String)">
+ <summary>Resolves the given path to a full UNC path, or full local drive path.</summary>
+ <param name="pPath"></param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.MappedDriveResolver.ResolveToRootUNC(System.String)">
+ <summary>Resolves the given path to a root UNC path, or root local drive path.</summary>
+ <param name="pPath"></param>
+ <returns>\\server\share OR C:\</returns>
+</member>
+<member name="M:DSI.APC.APCLib.MappedDriveResolver.isNetworkDrive(System.String)">
+ <summary>Checks if the given path is on a network drive.</summary>
+ <param name="pPath"></param>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.MappedDriveResolver.GetDriveLetter(System.String)">
+ <summary>Given a path will extract just the drive letter with volume separator.</summary>
+ <param name="pPath"></param>
+ <returns>C:</returns>
+</member>
+<member name="T:DSI.APC.APCLib.ExcelBase">
+ <summary>
+  The classes in this file use oledb to query excel worksheets and thus can be
+ used without the interop assemblies.
+ In other words, you can simply copy , paste and use :D
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.WorkBook">
+ <summary>
+ The workbook (file) name to query
+ </summary>
+</member>
+<member name="F:DSI.APC.APCLib.ExcelBase.m_range">
+ <summary>
+ The Range which to query. This can be any Excel range (eg "A1:B5") or
+ just a worksheet name.
+ If this value is null, the first sheet of the <see cref="P:DSI.APC.APCLib.ExcelBase.WorkBook"/> is used
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.WorkSheetIndex">
+ <summary>
+ The 0 based INDEX of the worksheet to query.
+ If you want to set the name of the worksheet, use <see cref="P:DSI.APC.APCLib.ExcelBase.Range"/> instead.
+ NB: if <see cref="P:DSI.APC.APCLib.ExcelBase.Range"/> is set, this property is ignored
+ </summary>
+</member>
+<member name="F:DSI.APC.APCLib.ExcelBase.determinedrange">
+ <summary>
+ If a range was determined in a previous step, keep it buffered here
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.GetRange">
+ <summary>
+ Gets the properly formatted sheet name
+ if no worksheet was provided, read out sheet information and select everything
+ from the first sheet
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.DetermineRange">
+ <summary>
+ See <see cref="P:DSI.APC.APCLib.ExcelBase.AutoDetermineRange"/> property for more info
+ </summary>
+ <returns></returns>
+</member>
+<member name="F:DSI.APC.APCLib.ExcelBase.RangeFinder.min">
+ <summary>
+ minimum amount of columns that need to be filled
+ <seealso cref="F:DSI.APC.APCLib.ExcelBase.RangeFinder.minfilled"/>
+ </summary>
+</member>
+<member name="F:DSI.APC.APCLib.ExcelBase.RangeFinder.minfilled">
+ <summary>
+ minimum percentage that needs to be filled to count as a datarow
+ </summary>            
+</member>
+<member name="F:DSI.APC.APCLib.ExcelBase.RangeFinder.CheckRows">
+ <summary>
+ The amount of subsequent (or preceding) rows that need to be filled a <see cref="F:DSI.APC.APCLib.ExcelBase.RangeFinder.minfilled"/> percentage
+ for it to count as a datarow
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.RangeFinder.DecreaseRange">
+ <summary>
+ Decrease the range step by step
+ The problem is that when obtaining all, a lot more nulls are returned
+ than you would visibly see. That makes most algorithms to get the
+ block useless.
+ this is also why just obtaining the datatable complete and removing the
+ rows will not suffice: the proper field data types will not have been set
+ Best way I could figure without using interop was to increase the start
+ range to see if the avarage filled values increase.
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.WorkBookExists">
+ <summary>
+ Checks if the <see cref="P:DSI.APC.APCLib.ExcelBase.WorkBook"/> exists
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.CheckWorkbook">
+ <summary>
+ Checks if the workbook exists and throws an exception if it doesn't
+ <seealso cref="P:DSI.APC.APCLib.ExcelBase.WorkBookExists"/>
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.CreateConnection">
+ <summary>
+ Creates a NEW connection. If this method is called directly, this
+ class will not check if it is closed.
+ To get a handled connection, use the <see cref="P:DSI.APC.APCLib.ExcelBase.Connection"/> property.
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.UseHeaders">
+ <summary>
+ Determines if the first row in the specified <see cref="P:DSI.APC.APCLib.ExcelBase.Range"/> contains the headers
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.InterMixedAsText">
+ <summary>
+ if this value is <c>true</c>, 'intermixed' data columns are handled as text (otherwise Excel tries to make a calcuated guess on what the datatype should be)
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.AutoDetermineRange">
+ <summary>
+ Tries to obtain the range automatically by looking for a large chunk of data. Use this value if there's a lot of
+ static around the actual data.
+ Beware though: this takes some additional steps and can cause performance loss
+ when querying larger files.
+ automatically determening the range is not fullproof. Be sure to check the results
+ on first time use.
+ NB: if the <see cref="P:DSI.APC.APCLib.ExcelBase.Range"/> is set, this property is ignored.
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.ExcelBase.Connection">
+ <summary>
+ Gets a connection to the current <see cref="P:DSI.APC.APCLib.ExcelBase.WorkBook"/>
+ When called for the first time (or after changing the workbook)
+ a new connection is created.
+ To close the connection, preferred is the use of <see cref="M:DSI.APC.APCLib.ExcelBase.CloseConnection"/>
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.CloseConnection">
+ <summary>
+ Closes the connection (if open)
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.OpenConnection">
+ <summary>
+ Opens the <see cref="P:DSI.APC.APCLib.ExcelBase.Connection"/>
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.GetSheetNames">
+ <summary>
+ queries the connection for the sheetnames and returns them
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.ExcelBase.GetFirstSheet">
+ <summary>
+ Gets the name of the first sheet
+ (this is also the default range used, when no <see cref="P:DSI.APC.APCLib.ExcelBase.Range"/> is specified)
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.Import.Query(System.String)">
+ <summary>
+ Imports the first worksheet of the specified file
+ </summary>
+ <param name="File"></param>
+</member>
+<member name="M:DSI.APC.APCLib.Import.Query(System.String,System.String)">
+ <summary>
+ Imports the specified sheet in the specified file
+ </summary>
+ <param name="File"></param>
+ <param name="Range">The worksheet or excel range to query</param>
+ <returns></returns>
+</member>
+<member name="P:DSI.APC.APCLib.Import.Fields">
+ <summary>
+ The fields which should be returned (default all fields with data: "*")
+ </summary>
+</member>
+<member name="P:DSI.APC.APCLib.Import.Where">
+ <summary>
+ An optional where clause. Works pretty much the same as 'normal' SQL. (Default=null)
+ </summary>
+</member>
+<member name="M:DSI.APC.APCLib.Import.Query">
+ <summary>
+ Performs the query with the specifed settings
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetAser_S0_OLD">
+ <summary>
+ Get Aser for Scenario Zero
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetLastGoodDataDiffZero(System.Data.DataTable@,System.String,System.String,System.String,System.String,System.Double)">
+ <summary>
+ Get output table result dtSearch, Repeat last good point data (24h)
+ </summary>
+ <param name="dtSearch"></param>
+ <param name="utcField"></param>
+ <param name="FieldNameVal"></param>
+ <param name="TableViewName"></param>
+ <param name="OLEConnString"></param>
+ <returns></returns>
+ <remarks></remarks>
+Public Function GetLastGoodDataDiffZero(ByRef dtSearch As DataTable, utcField As String, FieldNameVal As String, TableViewName As String, OLEConnString As String) As Double
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetLastGoodADayDataDiffZero(System.Data.DataTable@,System.String,System.String,System.String,System.String,System.Double)">
+ <summary>
+ Get output table result dtSearch, Repeat last good day data (24h)
+ </summary>
+ <param name="dtSearch"></param>
+ <param name="utcField"></param>
+ <param name="FieldNameVal"></param>
+ <param name="TableViewName"></param>
+ <param name="OLEConnString"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetAser_S0">
+ <summary>
+ Get Aser for Scenario Zero
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetWser_S0">
+ <summary>
+ Get Wser for Scenario Zero
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetTserOld">
+ <summary>
+ Get Tser from realtime data with StartTime = gStartTime, EndTime = gStartTime.AddDays(gLoopDays)
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetTser_S0">
+ <summary>
+ Get Tser from realtime data with StartTime = gStartTime, EndTime = gStartTime.AddDays(gLoopDays)
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.GetTser_S0_New">
+ <summary>
+ Get Tser from realtime data with StartTime = gStartTime, EndTime = gStartTime.AddDays(gLoopDays)
+ Repeat data of (gLoopDays + 2) days 
+ As usually gStartTime is sooner than lasttime data 1 day => loop back to find the day that have data, 
+ if found => loop data in (gLoopDays + 2) days  [gStartTime - 1 day, gStartTime + gLoopDays + 1]
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.WriteScenarioZeroINPFile">
+ <summary>
+ Main function to write scenario zero inp files
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.WriteScenarioZeroINPFileNew">
+ <summary>
+ Main function to write scenario zero inp files
+ The old one above calculates ratio by day
+ This new one will process lacking point and calculate ratio by all duration 
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.ScenarioHelper.FillMissingPoint(System.Data.DataTable,System.Data.DataTable@,System.String,System.Int32,System.Object[])">
+ <summary>
+ Fill missing points
+ </summary>
+ <param name="dt">original table</param>
+ <param name="dtNew">table returned</param>
+ <param name="strDateTimeFieldName"></param>
+ <param name="IntervalMinute">Interval minute of each row</param>
+ <param name="objVal">Default value array of all fields except strDateTimeFieldName</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:DSI.APC.APCLib.SystemConfiguration.SetCloudData">
+ <summary>
+ Get Cloud data
+ </summary>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

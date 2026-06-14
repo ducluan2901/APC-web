@@ -1,0 +1,95 @@
+﻿<%@ Master Language="C#" CodeBehind="MasterPage.master.cs" Inherits="MasterPage"
+    EnableViewState="false" %>
+<head id="Head1" runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>APC System</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" href="App_Themes/WP/VietUni.js" />
+    <link rel="Stylesheet" href="App_Themes/WP/Css/colors-classic.css" />
+    <link rel="Stylesheet" href="App_Themes/WP/Css/style.css" />
+    <%--<link rel="stylesheet" href="style.css" />--%>
+    <%--<link rel="stylesheet" href="menu_style.css" />--%>
+    <%--<link rel="Stylesheet" href="App_Themes/WP/Css/global.css" />--%>
+    <%--<link rel="stylesheet" href="MyStylesheet.css" />--%>
+    <%--<link rel="stylesheet" href="App_Themes/WP/Box.css" />--%>
+    <asp:ContentPlaceHolder ID="Head" runat="server" />
+</head>
+<body>
+ <form id="frmMain" runat="server">
+ 
+	<div id="wrapper">
+        <div id="header">
+            <h1 id="logo"><a href="#">Alapamapower</a></h1>
+            <div id="social">
+            	<a href="http://www.facebook.com/AlabamaPower" target="_blank" title="facebook"><img src="images/facebook.png" /></a>
+                <a href="http://twitter.com/alabamapower" target="_blank" title="twitter"><img src="images/twitter.png" /></a>
+                <a href="http://www.youtube.com/alabamapower" target="_blank" title="youtube"><img src="images/youtube.png" /></a>
+            
+            </div>
+                <br />
+                <br />
+                
+            <div style="float:right;">
+                        <asp:LoginView ID="abc" runat="server">
+                                <LoggedInTemplate>
+                                    <asp:LoginName ID="LoginName1" runat="server" FormatString="<%$ Resources:Resource, WelcomeUser %>" />
+                                    |
+                                </LoggedInTemplate>
+                            </asp:LoginView>
+                            <asp:LoginStatus ID="LoginStatus1" runat="server" LoginText="Login"
+                                LogoutText="<%$ Resources:Resource, Logout %>" LogoutAction="RedirectToLoginPage" />
+            
+            </div>
+                                   
+        </div><!--End #header-->
+        <div id='cssmenu'>
+            <ul>
+               <li><a href='#'><span>Home</span></a></li>
+               <li class='has-sub '><a href='#'><span>View Data</span></a>
+                 <ul class="sub">
+		                <li><a href="Default.aspx?page=RealtimeData"">Real-time data</a></li>
+		                <li><a href="Default.aspx?page=#"">Input files</a></li>
+		                <li><a href="Default.aspx?page=#"">Output files</a></li>
+		                <li><a href="Default.aspx?page=#">Graph</a></li>
+	                </ul>
+               </li>
+               <li><a href="Default.aspx?page=#">Configuration</a></li>
+               <li><a href='#'><span>About</span></a></li>
+               <li><a href='#'><span>Contact</span></a></li>
+            </ul>
+        </div>
+        <div id="mainContent">
+            <div id="primary">
+                <asp:ContentPlaceHolder ID="Content" runat="server"/>
+            </div><!--End #primary-->
+        </div><!--End #mainContent-->
+	</div><!--End #wrapper-->
+    <div id="footer_outer">
+        <div id="footer_wrapper">
+            <div id="footer_links">
+                <asp:ContentPlaceHolder ID="Footer" runat="server" />
+                <div class="alapama">
+                <p>
+                <a href="http://www.alabamapower.com/"><img src="images/logo.png" /></a><br />
+                 © 2012 Southern Company. All rights reserved. Do not reuse text or graphics without written permission. Privacy policy and terms of use. 
+               </p>
+               </div><!--End .alapama-->
+               
+                
+                <div class="dsi">
+                <p>
+                <a href="http://www.alabamapower.com/"><img src="images/logo_DSI.png" /></a><br />
+                Dynamic Solutions-International, LLC.<br />
+                Copyright © 2012 All rights reserved
+                </p> 
+                
+                </div><!--End .dsi-->
+            <div class="clear"></div>
+            </div><!--End #footer_links-->
+           
+        </div><!--End #footer_wrapper-->
+    </div><!--End #footer_outer-->
+     <asp:ContentPlaceHolder ID="AfterBody" runat="server" />
+    </form>
+</body>
+</html>

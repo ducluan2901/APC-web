@@ -1,0 +1,1223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F28F33DF-FDB3-4E74-8251-F0832031442F}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>APCWeb</RootNamespace>
+    <AssemblyName>APCWeb</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=3.5.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Dlls\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="CollectionPager, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Dlls\CollectionPager.dll</HintPath>
+    </Reference>
+    <Reference Include="DateTimePicker, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Dlls\DateTimePicker.dll</HintPath>
+    </Reference>
+    <Reference Include="DSI.DataAccess.SQLServer, Version=1.0.4567.17675, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Dlls\DSI.DataAccess.SQLServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip.Reduced, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Dlls\Ionic.Zip.Reduced.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="AccessDenied.aspx" />
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Account\DataMap.aspx" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="Account\ManageRoles.aspx" />
+    <Content Include="Account\MembersOnly.aspx" />
+    <Content Include="Account\ProjectedData.aspx" />
+    <Content Include="Account\Register.aspx" />
+    <Content Include="Account\Station.aspx" />
+    <Content Include="Account\Users.aspx" />
+    <Content Include="Account\Configuration.aspx" />
+    <Content Include="Admin\LayMap.aspx" />
+    <Content Include="Admin\Realtime\RealtimeData.aspx" />
+    <Content Include="Admin\Realtime\RTModelPerformance.aspx" />
+    <Content Include="Admin\Scenario\Builder\ScenarioAtmospheric.aspx" />
+    <Content Include="Admin\Scenario\Builder\ScenarioConfiguration.aspx" />
+    <Content Include="Admin\Scenario\Viewer\ScenarioData.aspx" />
+    <Content Include="Admin\Scenario\Builder\ScenarioHeader.ascx" />
+    <Content Include="Admin\Scenario\Viewer\ScenariosAnalysis.aspx" />
+    <Content Include="Admin\Scenario\Builder\ScenarioTemperature.aspx" />
+    <Content Include="App_Themes\Default\activeArrowRight.gif" />
+    <Content Include="App_Themes\Default\AjaxRequest.js" />
+    <Content Include="App_Themes\Default\arrowRight.gif" />
+    <Content Include="App_Themes\Default\banner2ben.js" />
+    <Content Include="App_Themes\Default\bg_nav.gif" />
+    <Content Include="App_Themes\Default\Box.css" />
+    <Content Include="App_Themes\Default\ButtonImages\add.png" />
+    <Content Include="App_Themes\Default\ButtonImages\apply.png" />
+    <Content Include="App_Themes\Default\ButtonImages\browse.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btAdd.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btAgree.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btCancel.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btContinue.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btDelete.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btFind.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btLogin.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btPreview.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btPriority.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btRegister.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btReturn.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btSave.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btSearch.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btView.png" />
+    <Content Include="App_Themes\Default\ButtonImages\btViewReport.png" />
+    <Content Include="App_Themes\Default\ButtonImages\cancel.png" />
+    <Content Include="App_Themes\Default\ButtonImages\choose-file.png" />
+    <Content Include="App_Themes\Default\ButtonImages\download.png" />
+    <Content Include="App_Themes\Default\ButtonImages\NextButton.gif" />
+    <Content Include="App_Themes\Default\ButtonImages\plot.png" />
+    <Content Include="App_Themes\Default\ButtonImages\PriviousButton.gif" />
+    <Content Include="App_Themes\Default\ButtonImages\register.png" />
+    <Content Include="App_Themes\Default\ButtonImages\send-email.png" />
+    <Content Include="App_Themes\Default\ButtonImages\upload.png" />
+    <Content Include="App_Themes\Default\Default.css" />
+    <Content Include="App_Themes\Default\Icons\Add.png" />
+    <Content Include="App_Themes\Default\Icons\address_48.png" />
+    <Content Include="App_Themes\Default\Icons\Back.png" />
+    <Content Include="App_Themes\Default\Icons\Bar Chart.png" />
+    <Content Include="App_Themes\Default\Icons\block_48.png" />
+    <Content Include="App_Themes\Default\Icons\bookmark_48.png" />
+    <Content Include="App_Themes\Default\Icons\briefcase_48.png" />
+    <Content Include="App_Themes\Default\Icons\bubble_48.png" />
+    <Content Include="App_Themes\Default\Icons\buy_48.png" />
+    <Content Include="App_Themes\Default\Icons\calendar_48.png" />
+    <Content Include="App_Themes\Default\Icons\clipboard_48.png" />
+    <Content Include="App_Themes\Default\Icons\clock_48.png" />
+    <Content Include="App_Themes\Default\Icons\Comment.png" />
+    <Content Include="App_Themes\Default\Icons\Delete.png" />
+    <Content Include="App_Themes\Default\Icons\delete_48.png" />
+    <Content Include="App_Themes\Default\Icons\diagram_48.png" />
+    <Content Include="App_Themes\Default\Icons\document_48.png" />
+    <Content Include="App_Themes\Default\Icons\down_48.png" />
+    <Content Include="App_Themes\Default\Icons\Email.png" />
+    <Content Include="App_Themes\Default\Icons\Exit.png" />
+    <Content Include="App_Themes\Default\Icons\flag_48.png" />
+    <Content Include="App_Themes\Default\Icons\folder_48.png" />
+    <Content Include="App_Themes\Default\Icons\gear_48.png" />
+    <Content Include="App_Themes\Default\Icons\globe_48.png" />
+    <Content Include="App_Themes\Default\Icons\heart_48.png" />
+    <Content Include="App_Themes\Default\Icons\help_48.png" />
+    <Content Include="App_Themes\Default\Icons\home_48.png" />
+    <Content Include="App_Themes\Default\Icons\Info.png" />
+    <Content Include="App_Themes\Default\Icons\info_48.png" />
+    <Content Include="App_Themes\Default\Icons\key_48.png" />
+    <Content Include="App_Themes\Default\Icons\label_48.png" />
+    <Content Include="App_Themes\Default\Icons\left_48.png" />
+    <Content Include="App_Themes\Default\Icons\letter_48.png" />
+    <Content Include="App_Themes\Default\Icons\Line Chart.png" />
+    <Content Include="App_Themes\Default\Icons\Load.png" />
+    <Content Include="App_Themes\Default\Icons\Loading.png" />
+    <Content Include="App_Themes\Default\Icons\Modify.png" />
+    <Content Include="App_Themes\Default\Icons\monitor_48.png" />
+    <Content Include="App_Themes\Default\Icons\Next.png" />
+    <Content Include="App_Themes\Default\Icons\pencil_48.png" />
+    <Content Include="App_Themes\Default\Icons\Picture.png" />
+    <Content Include="App_Themes\Default\Icons\Pie Chart.png" />
+    <Content Include="App_Themes\Default\Icons\plus_48.png" />
+    <Content Include="App_Themes\Default\Icons\present_48.png" />
+    <Content Include="App_Themes\Default\Icons\Print.png" />
+    <Content Include="App_Themes\Default\Icons\print_48.png" />
+    <Content Include="App_Themes\Default\Icons\Profile.png" />
+    <Content Include="App_Themes\Default\Icons\right_48.png" />
+    <Content Include="App_Themes\Default\Icons\role.png" />
+    <Content Include="App_Themes\Default\Icons\role_48.png" />
+    <Content Include="App_Themes\Default\Icons\role_64.png" />
+    <Content Include="App_Themes\Default\Icons\Save.png" />
+    <Content Include="App_Themes\Default\Icons\save_48.png" />
+    <Content Include="App_Themes\Default\Icons\Search.png" />
+    <Content Include="App_Themes\Default\Icons\search_48.png" />
+    <Content Include="App_Themes\Default\Icons\shield_48.png" />
+    <Content Include="App_Themes\Default\Icons\statistics_48.png" />
+    <Content Include="App_Themes\Default\Icons\stop_48.png" />
+    <Content Include="App_Themes\Default\Icons\tick_48.png" />
+    <Content Include="App_Themes\Default\Icons\trash_48.png" />
+    <Content Include="App_Themes\Default\Icons\up_48.png" />
+    <Content Include="App_Themes\Default\Icons\users_group_48.png" />
+    <Content Include="App_Themes\Default\Icons\user_48.png" />
+    <Content Include="App_Themes\Default\Icons\wallet_48.png" />
+    <Content Include="App_Themes\Default\Icons\Warning.png" />
+    <Content Include="App_Themes\Default\Icons\warning_48.png" />
+    <Content Include="App_Themes\Default\Images\18_license.gif" />
+    <Content Include="App_Themes\Default\Images\add.gif" />
+    <Content Include="App_Themes\Default\Images\address_16.png" />
+    <Content Include="App_Themes\Default\Images\address_32.png" />
+    <Content Include="App_Themes\Default\Images\address_48.png" />
+    <Content Include="App_Themes\Default\Images\address_64.png" />
+    <Content Include="App_Themes\Default\Images\Advertisement.GIF" />
+    <Content Include="App_Themes\Default\Images\animated_favicon1.gif" />
+    <Content Include="App_Themes\Default\Images\APC_Maps.png" />
+    <Content Include="App_Themes\Default\Images\apc_plants_lg2.gif" />
+    <Content Include="App_Themes\Default\Images\application_edit.png" />
+    <Content Include="App_Themes\Default\Images\arrow1.jpg" />
+    <Content Include="App_Themes\Default\Images\arw.gif" />
+    <Content Include="App_Themes\Default\Images\atmosphenic.png" />
+    <Content Include="App_Themes\Default\Images\authors.gif" />
+    <Content Include="App_Themes\Default\Images\backup.gif" />
+    <Content Include="App_Themes\Default\Images\ban.gif" />
+    <Content Include="App_Themes\Default\Images\banner.jpg" />
+    <Content Include="App_Themes\Default\Images\banner2.JPG" />
+    <Content Include="App_Themes\Default\Images\banner2.png" />
+    <Content Include="App_Themes\Default\Images\banners.gif" />
+    <Content Include="App_Themes\Default\Images\bg.gif" />
+    <Content Include="App_Themes\Default\Images\bg191.jpg" />
+    <Content Include="App_Themes\Default\Images\bg192.JPG" />
+    <Content Include="App_Themes\Default\Images\bg20.jpg" />
+    <Content Include="App_Themes\Default\Images\bg34.jpg" />
+    <Content Include="App_Themes\Default\Images\bgBackEnd.gif" />
+    <Content Include="App_Themes\Default\Images\bgshade.gif" />
+    <Content Include="App_Themes\Default\Images\bg_blue.gif" />
+    <Content Include="App_Themes\Default\Images\bg_blue.png" />
+    <Content Include="App_Themes\Default\Images\bg_botton.jpg" />
+    <Content Include="App_Themes\Default\Images\bg_head.png" />
+    <Content Include="App_Themes\Default\Images\bg_top.jpg" />
+    <Content Include="App_Themes\Default\Images\bigimage.gif" />
+    <Content Include="App_Themes\Default\Images\blocks.gif" />
+    <Content Include="App_Themes\Default\Images\block_16.png" />
+    <Content Include="App_Themes\Default\Images\block_32.png" />
+    <Content Include="App_Themes\Default\Images\block_48.png" />
+    <Content Include="App_Themes\Default\Images\block_64.png" />
+    <Content Include="App_Themes\Default\Images\blog_post_edit.png" />
+    <Content Include="App_Themes\Default\Images\blue_sidebar_bg.jpg" />
+    <Content Include="App_Themes\Default\Images\blue_sidebar_fade.jpg" />
+    <Content Include="App_Themes\Default\Images\bookmark_16.png" />
+    <Content Include="App_Themes\Default\Images\bookmark_32.png" />
+    <Content Include="App_Themes\Default\Images\bookmark_48.png" />
+    <Content Include="App_Themes\Default\Images\bookmark_64.png" />
+    <Content Include="App_Themes\Default\Images\briefcase_16.png" />
+    <Content Include="App_Themes\Default\Images\briefcase_32.png" />
+    <Content Include="App_Themes\Default\Images\briefcase_48.png" />
+    <Content Include="App_Themes\Default\Images\briefcase_64.png" />
+    <Content Include="App_Themes\Default\Images\btn_left.png" />
+    <Content Include="App_Themes\Default\Images\btn_right.png" />
+    <Content Include="App_Themes\Default\Images\btn_stretch.png" />
+    <Content Include="App_Themes\Default\Images\bubble_16.png" />
+    <Content Include="App_Themes\Default\Images\bubble_32.png" />
+    <Content Include="App_Themes\Default\Images\bubble_48.png" />
+    <Content Include="App_Themes\Default\Images\bubble_64.png" />
+    <Content Include="App_Themes\Default\Images\bulet.jpg" />
+    <Content Include="App_Themes\Default\Images\bullet.gif" />
+    <Content Include="App_Themes\Default\Images\buy_16.png" />
+    <Content Include="App_Themes\Default\Images\buy_32.png" />
+    <Content Include="App_Themes\Default\Images\buy_48.png" />
+    <Content Include="App_Themes\Default\Images\buy_64.png" />
+    <Content Include="App_Themes\Default\Images\calendar_16.png" />
+    <Content Include="App_Themes\Default\Images\calendar_32.png" />
+    <Content Include="App_Themes\Default\Images\calendar_48.png" />
+    <Content Include="App_Themes\Default\Images\calendar_64.png" />
+    <Content Include="App_Themes\Default\Images\checkdomain_2.gif" />
+    <Content Include="App_Themes\Default\Images\clipboard.ico" />
+    <Content Include="App_Themes\Default\Images\clipboard_16.png" />
+    <Content Include="App_Themes\Default\Images\clipboard_32.png" />
+    <Content Include="App_Themes\Default\Images\clipboard_48.png" />
+    <Content Include="App_Themes\Default\Images\clipboard_64.png" />
+    <Content Include="App_Themes\Default\Images\clock_16.png" />
+    <Content Include="App_Themes\Default\Images\clock_32.png" />
+    <Content Include="App_Themes\Default\Images\clock_48.png" />
+    <Content Include="App_Themes\Default\Images\clock_64.png" />
+    <Content Include="App_Themes\Default\Images\cntt.jpg" />
+    <Content Include="App_Themes\Default\Images\comment.gif" />
+    <Content Include="App_Themes\Default\Images\community_users.png" />
+    <Content Include="App_Themes\Default\Images\consultancy.jpg" />
+    <Content Include="App_Themes\Default\Images\contact48.png" />
+    <Content Include="App_Themes\Default\Images\corner.gif" />
+    <Content Include="App_Themes\Default\Images\cub_no.gif" />
+    <Content Include="App_Themes\Default\Images\CustomerSearch.JPG" />
+    <Content Include="App_Themes\Default\Images\dec.gif" />
+    <Content Include="App_Themes\Default\Images\delete.gif" />
+    <Content Include="App_Themes\Default\Images\delete_16.png" />
+    <Content Include="App_Themes\Default\Images\delete_32.png" />
+    <Content Include="App_Themes\Default\Images\delete_48.png" />
+    <Content Include="App_Themes\Default\Images\delete_64.png" />
+    <Content Include="App_Themes\Default\Images\diagram_16.png" />
+    <Content Include="App_Themes\Default\Images\diagram_32.png" />
+    <Content Include="App_Themes\Default\Images\diagram_48.png" />
+    <Content Include="App_Themes\Default\Images\diagram_64.png" />
+    <Content Include="App_Themes\Default\Images\document_16.png" />
+    <Content Include="App_Themes\Default\Images\document_32.png" />
+    <Content Include="App_Themes\Default\Images\document_48.png" />
+    <Content Include="App_Themes\Default\Images\document_64.png" />
+    <Content Include="App_Themes\Default\Images\domain-icon.png" />
+    <Content Include="App_Themes\Default\Images\down_16.png" />
+    <Content Include="App_Themes\Default\Images\down_32.png" />
+    <Content Include="App_Themes\Default\Images\down_48.png" />
+    <Content Include="App_Themes\Default\Images\down_64.png" />
+    <Content Include="App_Themes\Default\Images\edit.gif" />
+    <Content Include="App_Themes\Default\Images\email.jpg" />
+    <Content Include="App_Themes\Default\Images\ENG.gif" />
+    <Content Include="App_Themes\Default\Images\eng.png" />
+    <Content Include="App_Themes\Default\Images\England.png" />
+    <Content Include="App_Themes\Default\Images\event48.png" />
+    <Content Include="App_Themes\Default\Images\favicon.ico" />
+    <Content Include="App_Themes\Default\Images\favorite.png" />
+    <Content Include="App_Themes\Default\Images\file.gif" />
+    <Content Include="App_Themes\Default\Images\files.gif" />
+    <Content Include="App_Themes\Default\Images\find.gif" />
+    <Content Include="App_Themes\Default\Images\flag_16.png" />
+    <Content Include="App_Themes\Default\Images\flag_32.png" />
+    <Content Include="App_Themes\Default\Images\flag_48.png" />
+    <Content Include="App_Themes\Default\Images\flag_64.png" />
+    <Content Include="App_Themes\Default\Images\folder.gif" />
+    <Content Include="App_Themes\Default\Images\folder_16.png" />
+    <Content Include="App_Themes\Default\Images\folder_32.png" />
+    <Content Include="App_Themes\Default\Images\folder_48.png" />
+    <Content Include="App_Themes\Default\Images\folder_64.png" />
+    <Content Include="App_Themes\Default\Images\footer2006.gif" />
+    <Content Include="App_Themes\Default\Images\foot_search.png" />
+    <Content Include="App_Themes\Default\Images\forex_icon.gif" />
+    <Content Include="App_Themes\Default\Images\forward.gif" />
+    <Content Include="App_Themes\Default\Images\forwarddo.gif" />
+    <Content Include="App_Themes\Default\Images\forwardleft.gif" />
+    <Content Include="App_Themes\Default\Images\gear_16.png" />
+    <Content Include="App_Themes\Default\Images\gear_32.png" />
+    <Content Include="App_Themes\Default\Images\gear_48.png" />
+    <Content Include="App_Themes\Default\Images\gear_64.png" />
+    <Content Include="App_Themes\Default\Images\getdata.gif" />
+    <Content Include="App_Themes\Default\Images\getpr.gif" />
+    <Content Include="App_Themes\Default\Images\globe_16.png" />
+    <Content Include="App_Themes\Default\Images\globe_32.png" />
+    <Content Include="App_Themes\Default\Images\globe_48.png" />
+    <Content Include="App_Themes\Default\Images\globe_64.png" />
+    <Content Include="App_Themes\Default\Images\gold_icon.gif" />
+    <Content Include="App_Themes\Default\Images\greenlight.gif" />
+    <Content Include="App_Themes\Default\Images\group.png" />
+    <Content Include="App_Themes\Default\Images\headerbg.gif" />
+    <Content Include="App_Themes\Default\Images\headline.gif" />
+    <Content Include="App_Themes\Default\Images\heart_16.png" />
+    <Content Include="App_Themes\Default\Images\heart_32.png" />
+    <Content Include="App_Themes\Default\Images\heart_48.png" />
+    <Content Include="App_Themes\Default\Images\heart_64.png" />
+    <Content Include="App_Themes\Default\Images\help_16.png" />
+    <Content Include="App_Themes\Default\Images\help_32.png" />
+    <Content Include="App_Themes\Default\Images\help_48.png" />
+    <Content Include="App_Themes\Default\Images\help_64.png" />
+    <Content Include="App_Themes\Default\Images\home16.jpg" />
+    <Content Include="App_Themes\Default\Images\home_16.png" />
+    <Content Include="App_Themes\Default\Images\home_32.png" />
+    <Content Include="App_Themes\Default\Images\home_48.png" />
+    <Content Include="App_Themes\Default\Images\home_64.png" />
+    <Content Include="App_Themes\Default\Images\h_32.jpg" />
+    <Content Include="App_Themes\Default\Images\ibe_selected_curve_left.gif" />
+    <Content Include="App_Themes\Default\Images\ibe_selected_curve_right.gif" />
+    <Content Include="App_Themes\Default\Images\ibe_selected_divider.gif" />
+    <Content Include="App_Themes\Default\Images\ibe_unselected_curve_right.gif" />
+    <Content Include="App_Themes\Default\Images\icon-48-article.png" />
+    <Content Include="App_Themes\Default\Images\icon-48-category.png" />
+    <Content Include="App_Themes\Default\Images\image.gif" />
+    <Content Include="App_Themes\Default\Images\img01.jpg" />
+    <Content Include="App_Themes\Default\Images\img02.jpg" />
+    <Content Include="App_Themes\Default\Images\img03.gif" />
+    <Content Include="App_Themes\Default\Images\img04.gif" />
+    <Content Include="App_Themes\Default\Images\img05.gif" />
+    <Content Include="App_Themes\Default\Images\img06.gif" />
+    <Content Include="App_Themes\Default\Images\img07.gif" />
+    <Content Include="App_Themes\Default\Images\img08.gif" />
+    <Content Include="App_Themes\Default\Images\img10.gif" />
+    <Content Include="App_Themes\Default\Images\img4.jpg" />
+    <Content Include="App_Themes\Default\Images\img5.jpg" />
+    <Content Include="App_Themes\Default\Images\import48.png" />
+    <Content Include="App_Themes\Default\Images\ImproveProfile.JPG" />
+    <Content Include="App_Themes\Default\Images\inc.gif" />
+    <Content Include="App_Themes\Default\Images\info_16.png" />
+    <Content Include="App_Themes\Default\Images\info_32.png" />
+    <Content Include="App_Themes\Default\Images\info_48.png" />
+    <Content Include="App_Themes\Default\Images\info_64.png" />
+    <Content Include="App_Themes\Default\Images\key_16.png" />
+    <Content Include="App_Themes\Default\Images\key_32.png" />
+    <Content Include="App_Themes\Default\Images\key_48.png" />
+    <Content Include="App_Themes\Default\Images\key_64.png" />
+    <Content Include="App_Themes\Default\Images\label_16.png" />
+    <Content Include="App_Themes\Default\Images\label_32.png" />
+    <Content Include="App_Themes\Default\Images\label_48.png" />
+    <Content Include="App_Themes\Default\Images\label_64.png" />
+    <Content Include="App_Themes\Default\Images\lauch.png" />
+    <Content Include="App_Themes\Default\Images\lb.gif" />
+    <Content Include="App_Themes\Default\Images\lbhover.gif" />
+    <Content Include="App_Themes\Default\Images\left_16.png" />
+    <Content Include="App_Themes\Default\Images\left_32.png" />
+    <Content Include="App_Themes\Default\Images\left_48.png" />
+    <Content Include="App_Themes\Default\Images\left_64.png" />
+    <Content Include="App_Themes\Default\Images\letter_16.png" />
+    <Content Include="App_Themes\Default\Images\letter_32.png" />
+    <Content Include="App_Themes\Default\Images\letter_48.png" />
+    <Content Include="App_Themes\Default\Images\letter_64.png" />
+    <Content Include="App_Themes\Default\Images\library.js" />
+    <Content Include="App_Themes\Default\Images\license.txt" />
+    <Content Include="App_Themes\Default\Images\line180.gif" />
+    <Content Include="App_Themes\Default\Images\lo.gif" />
+    <Content Include="App_Themes\Default\Images\loading6.gif" />
+    <Content Include="App_Themes\Default\Images\logout.gif" />
+    <Content Include="App_Themes\Default\Images\main.gif" />
+    <Content Include="App_Themes\Default\Images\main1.swf" />
+    <Content Include="App_Themes\Default\Images\menu-top-right.jpg" />
+    <Content Include="App_Themes\Default\Images\menu-under-bg.jpg" />
+    <Content Include="App_Themes\Default\Images\menu-under-left.jpg" />
+    <Content Include="App_Themes\Default\Images\menu-under-right.jpg" />
+    <Content Include="App_Themes\Default\Images\menuline.gif" />
+    <Content Include="App_Themes\Default\Images\messages.gif" />
+    <Content Include="App_Themes\Default\Images\modules.gif" />
+    <Content Include="App_Themes\Default\Images\monitor_16.png" />
+    <Content Include="App_Themes\Default\Images\monitor_32.png" />
+    <Content Include="App_Themes\Default\Images\monitor_48.png" />
+    <Content Include="App_Themes\Default\Images\monitor_64.png" />
+    <Content Include="App_Themes\Default\Images\new.gif" />
+    <Content Include="App_Themes\Default\Images\news.gif" />
+    <Content Include="App_Themes\Default\Images\newsletter.gif" />
+    <Content Include="App_Themes\Default\Images\notes.gif" />
+    <Content Include="App_Themes\Default\Images\nut.gif" />
+    <Content Include="App_Themes\Default\Images\nutright.gif" />
+    <Content Include="App_Themes\Default\Images\online.gif" />
+    <Content Include="App_Themes\Default\Images\oval-blue-left.gif" />
+    <Content Include="App_Themes\Default\Images\oval-blue-right.gif" />
+    <Content Include="App_Themes\Default\Images\oval-gray-left.gif" />
+    <Content Include="App_Themes\Default\Images\oval-gray-right.gif" />
+    <Content Include="App_Themes\Default\Images\oval-green-left.gif" />
+    <Content Include="App_Themes\Default\Images\oval-green-right.gif" />
+    <Content Include="App_Themes\Default\Images\parameters.png" />
+    <Content Include="App_Themes\Default\Images\pencil_16.png" />
+    <Content Include="App_Themes\Default\Images\pencil_32.png" />
+    <Content Include="App_Themes\Default\Images\pencil_48.png" />
+    <Content Include="App_Themes\Default\Images\pencil_64.png" />
+    <Content Include="App_Themes\Default\Images\photo.gif" />
+    <Content Include="App_Themes\Default\Images\pixel.gif" />
+    <Content Include="App_Themes\Default\Images\plus_16.png" />
+    <Content Include="App_Themes\Default\Images\plus_32.png" />
+    <Content Include="App_Themes\Default\Images\plus_48.png" />
+    <Content Include="App_Themes\Default\Images\plus_64.png" />
+    <Content Include="App_Themes\Default\Images\point.gif" />
+    <Content Include="App_Themes\Default\Images\preferences.gif" />
+    <Content Include="App_Themes\Default\Images\present_16.png" />
+    <Content Include="App_Themes\Default\Images\present_32.png" />
+    <Content Include="App_Themes\Default\Images\present_48.png" />
+    <Content Include="App_Themes\Default\Images\present_64.png" />
+    <Content Include="App_Themes\Default\Images\print.jpg" />
+    <Content Include="App_Themes\Default\Images\print_16.png" />
+    <Content Include="App_Themes\Default\Images\print_32.png" />
+    <Content Include="App_Themes\Default\Images\print_48.png" />
+    <Content Include="App_Themes\Default\Images\print_64.png" />
+    <Content Include="App_Themes\Default\Images\product.JPG" />
+    <Content Include="App_Themes\Default\Images\producttype.JPG" />
+    <Content Include="App_Themes\Default\Images\redlight.gif" />
+    <Content Include="App_Themes\Default\Images\RegisteredServices.JPG" />
+    <Content Include="App_Themes\Default\Images\reply.gif" />
+    <Content Include="App_Themes\Default\Images\right_16.png" />
+    <Content Include="App_Themes\Default\Images\right_32.png" />
+    <Content Include="App_Themes\Default\Images\right_48.png" />
+    <Content Include="App_Themes\Default\Images\right_64.png" />
+    <Content Include="App_Themes\Default\Images\role.png" />
+    <Content Include="App_Themes\Default\Images\rss.jpg" />
+    <Content Include="App_Themes\Default\Images\rule.jpg" />
+    <Content Include="App_Themes\Default\Images\rule.png" />
+    <Content Include="App_Themes\Default\Images\save_16.png" />
+    <Content Include="App_Themes\Default\Images\save_32.png" />
+    <Content Include="App_Themes\Default\Images\save_48.png" />
+    <Content Include="App_Themes\Default\Images\save_64.png" />
+    <Content Include="App_Themes\Default\Images\scenario-builders.png" />
+    <Content Include="App_Themes\Default\Images\scenario-launching.png" />
+    <Content Include="App_Themes\Default\Images\scenario.jpg" />
+    <Content Include="App_Themes\Default\Images\Scenario_Configuration.png" />
+    <Content Include="App_Themes\Default\Images\scheme-builder.png" />
+    <Content Include="App_Themes\Default\Images\scheme-parameters.png" />
+    <Content Include="App_Themes\Default\Images\searchbg.gif" />
+    <Content Include="App_Themes\Default\Images\search_16.png" />
+    <Content Include="App_Themes\Default\Images\search_32.png" />
+    <Content Include="App_Themes\Default\Images\search_48.png" />
+    <Content Include="App_Themes\Default\Images\search_64.png" />
+    <Content Include="App_Themes\Default\Images\ServiceProperties.JPG" />
+    <Content Include="App_Themes\Default\Images\services.JPG" />
+    <Content Include="App_Themes\Default\Images\servicetype.JPG" />
+    <Content Include="App_Themes\Default\Images\shield_16.png" />
+    <Content Include="App_Themes\Default\Images\shield_32.png" />
+    <Content Include="App_Themes\Default\Images\shield_48.png" />
+    <Content Include="App_Themes\Default\Images\shield_64.png" />
+    <Content Include="App_Themes\Default\Images\spacer.gif" />
+    <Content Include="App_Themes\Default\Images\spaces.gif" />
+    <Content Include="App_Themes\Default\Images\starting-time.png" />
+    <Content Include="App_Themes\Default\Images\statistics_16.png" />
+    <Content Include="App_Themes\Default\Images\statistics_32.png" />
+    <Content Include="App_Themes\Default\Images\statistics_48.png" />
+    <Content Include="App_Themes\Default\Images\statistics_64.png" />
+    <Content Include="App_Themes\Default\Images\stop.png" />
+    <Content Include="App_Themes\Default\Images\stop_16.png" />
+    <Content Include="App_Themes\Default\Images\stop_32.png" />
+    <Content Include="App_Themes\Default\Images\stop_48.png" />
+    <Content Include="App_Themes\Default\Images\stop_64.png" />
+    <Content Include="App_Themes\Default\Images\stories.gif" />
+    <Content Include="App_Themes\Default\Images\submissions.gif" />
+    <Content Include="App_Themes\Default\Images\surveys.gif" />
+    <Content Include="App_Themes\Default\Images\tab10.jpg" />
+    <Content Include="App_Themes\Default\Images\tab2.jpg" />
+    <Content Include="App_Themes\Default\Images\tab4.jpg" />
+    <Content Include="App_Themes\Default\Images\tab5.jpg" />
+    <Content Include="App_Themes\Default\Images\tab7.jpg" />
+    <Content Include="App_Themes\Default\Images\tab8.jpg" />
+    <Content Include="App_Themes\Default\Images\tab9.jpg" />
+    <Content Include="App_Themes\Default\Images\target.gif" />
+    <Content Include="App_Themes\Default\Images\tdt1.jpg" />
+    <Content Include="App_Themes\Default\Images\rerun.png" />
+    <Content Include="App_Themes\Default\Images\tick_16.png" />
+    <Content Include="App_Themes\Default\Images\tick_32.png" />
+    <Content Include="App_Themes\Default\Images\tick_48.png" />
+    <Content Include="App_Themes\Default\Images\tick_64.png" />
+    <Content Include="App_Themes\Default\Images\tim kiem.jpg" />
+    <Content Include="App_Themes\Default\Images\title-bg.jpg" />
+    <Content Include="App_Themes\Default\Images\topicsbg.gif" />
+    <Content Include="App_Themes\Default\Images\trash_16.png" />
+    <Content Include="App_Themes\Default\Images\trash_32.png" />
+    <Content Include="App_Themes\Default\Images\trash_48.png" />
+    <Content Include="App_Themes\Default\Images\trash_64.png" />
+    <Content Include="App_Themes\Default\Images\under-construction.jpg" />
+    <Content Include="App_Themes\Default\Images\up_16.png" />
+    <Content Include="App_Themes\Default\Images\up_32.png" />
+    <Content Include="App_Themes\Default\Images\up_48.png" />
+    <Content Include="App_Themes\Default\Images\up_64.png" />
+    <Content Include="App_Themes\Default\Images\user.png" />
+    <Content Include="App_Themes\Default\Images\users.gif" />
+    <Content Include="App_Themes\Default\Images\user_16.png" />
+    <Content Include="App_Themes\Default\Images\user_32.png" />
+    <Content Include="App_Themes\Default\Images\user_48.png" />
+    <Content Include="App_Themes\Default\Images\user_64.png" />
+    <Content Include="App_Themes\Default\Images\VIE.gif" />
+    <Content Include="App_Themes\Default\Images\Viet Nam.png" />
+    <Content Include="App_Themes\Default\Images\view.gif" />
+    <Content Include="App_Themes\Default\Images\wallet_16.png" />
+    <Content Include="App_Themes\Default\Images\wallet_32.png" />
+    <Content Include="App_Themes\Default\Images\wallet_48.png" />
+    <Content Include="App_Themes\Default\Images\wallet_64.png" />
+    <Content Include="App_Themes\Default\Images\warning_16.png" />
+    <Content Include="App_Themes\Default\Images\warning_32.png" />
+    <Content Include="App_Themes\Default\Images\warning_48.png" />
+    <Content Include="App_Themes\Default\Images\warning_64.png" />
+    <Content Include="App_Themes\Default\Images\weather_icon.gif" />
+    <Content Include="App_Themes\Default\Images\yellowlight.gif" />
+    <Content Include="App_Themes\Default\Images\_r1_c1.gif" />
+    <Content Include="App_Themes\Default\jquery-latest.js" />
+    <Content Include="App_Themes\Default\MenuExample.css" />
+    <Content Include="App_Themes\Default\tabber.js" />
+    <Content Include="App_Themes\Default\VietUni.js" />
+    <Content Include="App_Themes\WP\Css\colors-classic.css" />
+    <Content Include="App_Themes\WP\Css\style.css" />
+    <Content Include="App_Themes\WP\Images\ajax-loader.gif" />
+    <Content Include="App_Themes\WP\Images\background.png" />
+    <Content Include="App_Themes\WP\Images\blue-grad.png" />
+    <Content Include="App_Themes\WP\Images\button-grad-active-vs.png" />
+    <Content Include="App_Themes\WP\Images\button-grad-active.png" />
+    <Content Include="App_Themes\WP\Images\button-grad-vs.png" />
+    <Content Include="App_Themes\WP\Images\button-grad.png" />
+    <Content Include="App_Themes\WP\Images\Calendar_scheduleHS.png" />
+    <Content Include="App_Themes\WP\Images\ed-bg.gif" />
+    <Content Include="App_Themes\WP\Images\fade-butt.png" />
+    <Content Include="App_Themes\WP\Images\fav-top-vs.gif" />
+    <Content Include="App_Themes\WP\Images\fav-top.png" />
+    <Content Include="App_Themes\WP\Images\fav-vs.png" />
+    <Content Include="App_Themes\WP\Images\fav.png" />
+    <Content Include="App_Themes\WP\Images\gray-grad.png" />
+    <Content Include="App_Themes\WP\Images\icons32-vs.png" />
+    <Content Include="App_Themes\WP\Images\lb-bg.gif" />
+    <Content Include="App_Themes\WP\Images\menu-arrows.gif" />
+    <Content Include="App_Themes\WP\Images\menu-vs.png" />
+    <Content Include="App_Themes\WP\Images\white-grad-active.png" />
+    <Content Include="App_Themes\WP\Images\white-grad.png" />
+    <Content Include="App_Themes\WP\Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery-1.4.1.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery-1.4.1.min.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery-1.6.1.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery.validate.js" />
+    <Content Include="App_Themes\WP\Scripts\jquery.validate.min.js" />
+    <Content Include="App_Themes\WP\Scripts\VietUni.js" />
+    <Content Include="Controls\ChartOption.ascx" />
+    <Content Include="csspopup.js" />
+    <Content Include="Dlls\AjaxControlToolkit.dll" />
+    <Content Include="Dlls\CollectionPager.dll" />
+    <Content Include="Dlls\DateTimePicker.dll" />
+    <Content Include="Dlls\DSI.DataAccess.SQLServer.dll" />
+    <Content Include="Dlls\ExcelUtil.dll" />
+    <Content Include="Dlls\Ionic.Zip.Reduced.dll" />
+    <Content Include="Dlls\MSCaptcha.dll" />
+    <Content Include="Dlls\NumericTextBox.dll" />
+    <Content Include="Dlls\WebControlCaptcha.dll" />
+    <Content Include="Encrypt.aspx" />
+    <Content Include="images\comment.gif" />
+    <Content Include="images\content-bg-shadow.png" />
+    <Content Include="images\facebook.png" />
+    <Content Include="images\featuredImg.jpg" />
+    <Content Include="images\footer-bg.jpg" />
+    <Content Include="images\in-cat.gif" />
+    <Content Include="images\lock.png" />
+    <Content Include="images\logo.png" />
+    <Content Include="images\logo_DSI.png" />
+    <Content Include="images\next.gif" />
+    <Content Include="images\on-date.png" />
+    <Content Include="images\post.png" />
+    <Content Include="images\previous.gif" />
+    <Content Include="images\readMore.png" />
+    <Content Include="images\twitter.png" />
+    <Content Include="images\underconstruction.jpg" />
+    <Content Include="images\up.png" />
+    <Content Include="images\user.png" />
+    <Content Include="images\username.png" />
+    <Content Include="images\youtube.png" />
+    <Content Include="Admin\Scenario\Builder\ScenarioBuilder.aspx" />
+    <Content Include="Admin\Scenario\Builder\ScenarioLaunching.aspx" />
+    <Content Include="Admin\Scenario\Builder\SchemeBuilder.aspx" />
+    <Content Include="Account\SchemeParam.aspx" />
+    <Content Include="Scripts\animatedcollapse.js" />
+    <Content Include="Scripts\FileSaver.js" />
+    <Content Include="Scripts\jquery.min.js" />
+    <Content Include="Scripts\scrolltopcontrol.js" />
+    <Content Include="style.css" />
+    <Content Include="Styles\Site.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.4.1.js" />
+    <Content Include="Scripts\jquery-1.4.1.min.js" />
+    <Content Include="TestPage.aspx" />
+    <Content Include="tiny_mce\langs\en.js" />
+    <Content Include="tiny_mce\license.txt" />
+    <Content Include="tiny_mce\plugins\advhr\css\advhr.css" />
+    <Content Include="tiny_mce\plugins\advhr\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\advhr\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\advhr\js\rule.js" />
+    <Content Include="tiny_mce\plugins\advhr\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\advhr\rule.htm" />
+    <Content Include="tiny_mce\plugins\advimage\css\advimage.css" />
+    <Content Include="tiny_mce\plugins\advimage\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\advimage\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\advimage\image.htm" />
+    <Content Include="tiny_mce\plugins\advimage\img\sample.gif" />
+    <Content Include="tiny_mce\plugins\advimage\js\image.js" />
+    <Content Include="tiny_mce\plugins\advimage\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\advlink\css\advlink.css" />
+    <Content Include="tiny_mce\plugins\advlink\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\advlink\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\advlink\js\advlink.js" />
+    <Content Include="tiny_mce\plugins\advlink\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\advlink\link.htm" />
+    <Content Include="tiny_mce\plugins\advlist\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\advlist\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\autolink\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\autolink\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\autoresize\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\autoresize\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\autosave\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\autosave\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\bbcode\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\bbcode\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\contextmenu\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\contextmenu\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\directionality\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\directionality\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\emotions\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\emotions\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\emotions\emotions.htm" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-cool.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-cry.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-embarassed.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-foot-in-mouth.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-frown.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-innocent.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-kiss.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-laughing.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-money-mouth.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-sealed.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-smile.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-surprised.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-tongue-out.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-undecided.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-wink.gif" />
+    <Content Include="tiny_mce\plugins\emotions\img\smiley-yell.gif" />
+    <Content Include="tiny_mce\plugins\emotions\js\emotions.js" />
+    <Content Include="tiny_mce\plugins\emotions\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\example\dialog.htm" />
+    <Content Include="tiny_mce\plugins\example\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\example\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\example\img\example.gif" />
+    <Content Include="tiny_mce\plugins\example\js\dialog.js" />
+    <Content Include="tiny_mce\plugins\example\langs\en.js" />
+    <Content Include="tiny_mce\plugins\example\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\example_dependency\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\example_dependency\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\fullpage\css\fullpage.css" />
+    <Content Include="tiny_mce\plugins\fullpage\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\fullpage\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\fullpage\fullpage.htm" />
+    <Content Include="tiny_mce\plugins\fullpage\js\fullpage.js" />
+    <Content Include="tiny_mce\plugins\fullpage\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\fullscreen\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\fullscreen\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\fullscreen\fullscreen.htm" />
+    <Content Include="tiny_mce\plugins\iespell\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\iespell\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\inlinepopups\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\inlinepopups\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\alert.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\button.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\buttons.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\confirm.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\corners.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\horizontal.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\img\vertical.gif" />
+    <Content Include="tiny_mce\plugins\inlinepopups\skins\clearlooks2\window.css" />
+    <Content Include="tiny_mce\plugins\inlinepopups\template.htm" />
+    <Content Include="tiny_mce\plugins\insertdatetime\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\insertdatetime\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\layer\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\layer\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\legacyoutput\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\legacyoutput\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\lists\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\lists\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\media\css\media.css" />
+    <Content Include="tiny_mce\plugins\media\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\media\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\media\js\embed.js" />
+    <Content Include="tiny_mce\plugins\media\js\media.js" />
+    <Content Include="tiny_mce\plugins\media\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\media\media.htm" />
+    <Content Include="tiny_mce\plugins\media\moxieplayer.swf" />
+    <Content Include="tiny_mce\plugins\nonbreaking\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\nonbreaking\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\noneditable\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\noneditable\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\pagebreak\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\pagebreak\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\paste\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\paste\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\paste\js\pastetext.js" />
+    <Content Include="tiny_mce\plugins\paste\js\pasteword.js" />
+    <Content Include="tiny_mce\plugins\paste\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\paste\pastetext.htm" />
+    <Content Include="tiny_mce\plugins\paste\pasteword.htm" />
+    <Content Include="tiny_mce\plugins\preview\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\preview\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\preview\example.html" />
+    <Content Include="tiny_mce\plugins\preview\jscripts\embed.js" />
+    <Content Include="tiny_mce\plugins\preview\preview.html" />
+    <Content Include="tiny_mce\plugins\print\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\print\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\save\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\save\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\searchreplace\css\searchreplace.css" />
+    <Content Include="tiny_mce\plugins\searchreplace\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\searchreplace\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\searchreplace\js\searchreplace.js" />
+    <Content Include="tiny_mce\plugins\searchreplace\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\searchreplace\searchreplace.htm" />
+    <Content Include="tiny_mce\plugins\spellchecker\css\content.css" />
+    <Content Include="tiny_mce\plugins\spellchecker\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\spellchecker\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\spellchecker\img\wline.gif" />
+    <Content Include="tiny_mce\plugins\style\css\props.css" />
+    <Content Include="tiny_mce\plugins\style\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\style\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\style\js\props.js" />
+    <Content Include="tiny_mce\plugins\style\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\style\props.htm" />
+    <Content Include="tiny_mce\plugins\style\readme.txt" />
+    <Content Include="tiny_mce\plugins\tabfocus\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\tabfocus\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\table\cell.htm" />
+    <Content Include="tiny_mce\plugins\table\css\cell.css" />
+    <Content Include="tiny_mce\plugins\table\css\row.css" />
+    <Content Include="tiny_mce\plugins\table\css\table.css" />
+    <Content Include="tiny_mce\plugins\table\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\table\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\table\js\cell.js" />
+    <Content Include="tiny_mce\plugins\table\js\merge_cells.js" />
+    <Content Include="tiny_mce\plugins\table\js\row.js" />
+    <Content Include="tiny_mce\plugins\table\js\table.js" />
+    <Content Include="tiny_mce\plugins\table\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\table\merge_cells.htm" />
+    <Content Include="tiny_mce\plugins\table\row.htm" />
+    <Content Include="tiny_mce\plugins\table\table.htm" />
+    <Content Include="tiny_mce\plugins\template\blank.htm" />
+    <Content Include="tiny_mce\plugins\template\css\template.css" />
+    <Content Include="tiny_mce\plugins\template\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\template\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\template\js\template.js" />
+    <Content Include="tiny_mce\plugins\template\langs\en_dlg.js" />
+    <Content Include="tiny_mce\plugins\template\template.htm" />
+    <Content Include="tiny_mce\plugins\visualblocks\css\visualblocks.css" />
+    <Content Include="tiny_mce\plugins\visualblocks\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\visualblocks\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\visualchars\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\visualchars\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\wordcount\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\wordcount\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\abbr.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\acronym.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\attributes.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\cite.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\css\attributes.css" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\css\popup.css" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\del.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\editor_plugin.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\editor_plugin_src.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\ins.htm" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\abbr.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\acronym.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\attributes.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\cite.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\del.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\element_common.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\js\ins.js" />
+    <Content Include="tiny_mce\plugins\xhtmlxtras\langs\en_dlg.js" />
+    <Content Include="tiny_mce\themes\advanced\about.htm" />
+    <Content Include="tiny_mce\themes\advanced\anchor.htm" />
+    <Content Include="tiny_mce\themes\advanced\charmap.htm" />
+    <Content Include="tiny_mce\themes\advanced\color_picker.htm" />
+    <Content Include="tiny_mce\themes\advanced\editor_template.js" />
+    <Content Include="tiny_mce\themes\advanced\editor_template_src.js" />
+    <Content Include="tiny_mce\themes\advanced\image.htm" />
+    <Content Include="tiny_mce\themes\advanced\img\colorpicker.jpg" />
+    <Content Include="tiny_mce\themes\advanced\img\flash.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\icons.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\iframe.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\pagebreak.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\quicktime.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\realmedia.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\shockwave.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\trans.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\video.gif" />
+    <Content Include="tiny_mce\themes\advanced\img\windowsmedia.gif" />
+    <Content Include="tiny_mce\themes\advanced\js\about.js" />
+    <Content Include="tiny_mce\themes\advanced\js\anchor.js" />
+    <Content Include="tiny_mce\themes\advanced\js\charmap.js" />
+    <Content Include="tiny_mce\themes\advanced\js\color_picker.js" />
+    <Content Include="tiny_mce\themes\advanced\js\image.js" />
+    <Content Include="tiny_mce\themes\advanced\js\link.js" />
+    <Content Include="tiny_mce\themes\advanced\js\source_editor.js" />
+    <Content Include="tiny_mce\themes\advanced\langs\en.js" />
+    <Content Include="tiny_mce\themes\advanced\langs\en_dlg.js" />
+    <Content Include="tiny_mce\themes\advanced\link.htm" />
+    <Content Include="tiny_mce\themes\advanced\shortcuts.htm" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\content.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\dialog.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\buttons.png" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\items.gif" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\menu_arrow.gif" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\menu_check.gif" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\progress.gif" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\img\tabs.gif" />
+    <Content Include="tiny_mce\themes\advanced\skins\default\ui.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\highcontrast\content.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\highcontrast\dialog.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\highcontrast\ui.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\content.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\dialog.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\img\button_bg.png" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\img\button_bg_black.png" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\img\button_bg_silver.png" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\ui.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\ui_black.css" />
+    <Content Include="tiny_mce\themes\advanced\skins\o2k7\ui_silver.css" />
+    <Content Include="tiny_mce\themes\advanced\source_editor.htm" />
+    <Content Include="tiny_mce\themes\simple\editor_template.js" />
+    <Content Include="tiny_mce\themes\simple\editor_template_src.js" />
+    <Content Include="tiny_mce\themes\simple\img\icons.gif" />
+    <Content Include="tiny_mce\themes\simple\langs\en.js" />
+    <Content Include="tiny_mce\themes\simple\skins\default\content.css" />
+    <Content Include="tiny_mce\themes\simple\skins\default\ui.css" />
+    <Content Include="tiny_mce\themes\simple\skins\o2k7\content.css" />
+    <Content Include="tiny_mce\themes\simple\skins\o2k7\img\button_bg.png" />
+    <Content Include="tiny_mce\themes\simple\skins\o2k7\ui.css" />
+    <Content Include="tiny_mce\tiny_mce.js" />
+    <Content Include="tiny_mce\tiny_mce_popup.js" />
+    <Content Include="tiny_mce\tiny_mce_src.js" />
+    <Content Include="tiny_mce\utils\editable_selects.js" />
+    <Content Include="tiny_mce\utils\form_utils.js" />
+    <Content Include="tiny_mce\utils\mctabs.js" />
+    <Content Include="tiny_mce\utils\validate.js" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccessDenied.aspx.cs">
+      <DependentUpon>AccessDenied.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccessDenied.aspx.designer.cs">
+      <DependentUpon>AccessDenied.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\DataMap.aspx.cs">
+      <DependentUpon>DataMap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\DataMap.aspx.designer.cs">
+      <DependentUpon>DataMap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ManageRoles.aspx.cs">
+      <DependentUpon>ManageRoles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ManageRoles.aspx.designer.cs">
+      <DependentUpon>ManageRoles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\MembersOnly.aspx.cs">
+      <DependentUpon>MembersOnly.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\MembersOnly.aspx.designer.cs">
+      <DependentUpon>MembersOnly.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ProjectedData.aspx.cs">
+      <DependentUpon>ProjectedData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ProjectedData.aspx.designer.cs">
+      <DependentUpon>ProjectedData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Station.aspx.cs">
+      <DependentUpon>Station.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Station.aspx.designer.cs">
+      <DependentUpon>Station.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Users.aspx.cs">
+      <DependentUpon>Users.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Users.aspx.designer.cs">
+      <DependentUpon>Users.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Configuration.aspx.cs">
+      <DependentUpon>Configuration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Configuration.aspx.designer.cs">
+      <DependentUpon>Configuration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\LayMap.aspx.cs">
+      <DependentUpon>LayMap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\LayMap.aspx.designer.cs">
+      <DependentUpon>LayMap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Realtime\RealtimeData.aspx.cs">
+      <DependentUpon>RealtimeData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Realtime\RealtimeData.aspx.designer.cs">
+      <DependentUpon>RealtimeData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Realtime\RTModelPerformance.aspx.cs">
+      <DependentUpon>RTModelPerformance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Realtime\RTModelPerformance.aspx.designer.cs">
+      <DependentUpon>RTModelPerformance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioAtmospheric.aspx.cs">
+      <DependentUpon>ScenarioAtmospheric.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioAtmospheric.aspx.designer.cs">
+      <DependentUpon>ScenarioAtmospheric.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioConfiguration.aspx.cs">
+      <DependentUpon>ScenarioConfiguration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioConfiguration.aspx.designer.cs">
+      <DependentUpon>ScenarioConfiguration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Viewer\ScenarioData.aspx.cs">
+      <DependentUpon>ScenarioData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Viewer\ScenarioData.aspx.designer.cs">
+      <DependentUpon>ScenarioData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioHeader.ascx.cs">
+      <DependentUpon>ScenarioHeader.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioHeader.ascx.designer.cs">
+      <DependentUpon>ScenarioHeader.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Viewer\ScenariosAnalysis.aspx.cs">
+      <DependentUpon>ScenariosAnalysis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Viewer\ScenariosAnalysis.aspx.designer.cs">
+      <DependentUpon>ScenariosAnalysis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioTemperature.aspx.cs">
+      <DependentUpon>ScenarioTemperature.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioTemperature.aspx.designer.cs">
+      <DependentUpon>ScenarioTemperature.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\Resource.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\ChartSetting.cs" />
+    <Compile Include="Classes\ColorTranslator.cs" />
+    <Compile Include="Classes\CommonClass.cs" />
+    <Compile Include="Classes\CSVReader.cs" />
+    <Compile Include="Classes\DBClass.cs" />
+    <Compile Include="Classes\Expoter.cs" />
+    <Compile Include="Classes\ScenarioINPCreation.cs" />
+    <Compile Include="Controls\ChartOption.ascx.cs">
+      <DependentUpon>ChartOption.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Controls\ChartOption.ascx.designer.cs">
+      <DependentUpon>ChartOption.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Encrypt.aspx.cs">
+      <DependentUpon>Encrypt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Encrypt.aspx.designer.cs">
+      <DependentUpon>Encrypt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Admin\Scenario\Builder\ScenarioBuilder.aspx.cs">
+      <DependentUpon>ScenarioBuilder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioBuilder.aspx.designer.cs">
+      <DependentUpon>ScenarioBuilder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioLaunching.aspx.cs">
+      <DependentUpon>ScenarioLaunching.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\ScenarioLaunching.aspx.designer.cs">
+      <DependentUpon>ScenarioLaunching.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\SchemeBuilder.aspx.cs">
+      <DependentUpon>SchemeBuilder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Scenario\Builder\SchemeBuilder.aspx.designer.cs">
+      <DependentUpon>SchemeBuilder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\SchemeParam.aspx.cs">
+      <DependentUpon>SchemeParam.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\SchemeParam.aspx.designer.cs">
+      <DependentUpon>SchemeParam.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="TestPage.aspx.cs">
+      <DependentUpon>TestPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TestPage.aspx.designer.cs">
+      <DependentUpon>TestPage.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Admin\InpFiles\" />
+    <Folder Include="Admin\UploadFiles\AtmosphericData\" />
+    <Folder Include="Admin\UploadFiles\RealtimeData\" />
+    <Folder Include="Admin\UploadFiles\ScenarioBuilder\" />
+    <Folder Include="Admin\UploadFiles\WaterTemperature\" />
+    <Folder Include="App_Code\" />
+    <Folder Include="App_Data\" />
+    <Folder Include="App_LocalResources\" />
+    <Folder Include="App_Themes\Default\BoxImages\" />
+    <Folder Include="tiny_mce\plugins\spellchecker\classes\utils\" />
+    <Folder Include="tiny_mce\plugins\spellchecker\includes\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\Web.config" />
+    <Content Include="Site.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_GlobalResources\Resource.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>Resource.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Themes\Default\Default.skin" />
+    <Content Include="App_Themes\WP\WPSkin.skin" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\Scenario\Builder\Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\APCLib\APCLib.vbproj">
+      <Project>{A20730A4-0A18-4810-98D6-D337EEC2F234}</Project>
+      <Name>APCLib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>4790</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

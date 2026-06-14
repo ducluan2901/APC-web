@@ -1,0 +1,1349 @@
+﻿
+/*
+	project: internet broadcast template
+	author: luka cvrk (www.solucija.com) 
+	
+*/
+   
+/* default styles */
+body { padding: 0px 0 0 0; margin: 0; font: .7em Tahoma, Arial, sans-serif; line-height: 1.7em;  color: #454545; }
+a { color: #2F637A; background: inherit; }
+a:hover { color: #808080; background: inherit; }
+p {	margin: 0 0 5px 0; }
+h1 {	font: bold 2.2em Arial, Sans-Serif; padding: 8px 0px 0px 280px; margin: 0; letter-spacing: -1px; }
+h2 { margin: 0; padding: 0; font: bold 1.8em Arial, Sans-Serif; letter-spacing: -1px; }
+h1 a, h2 a { color: #000; background: inherit; text-decoration: none; }
+ul { margin: 0; padding : 0; list-style : none; }
+img { border: 0; }
+
+/* FAQ style */
+.style7 {
+	color: #0033FF;
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.tin-tieu-de-list {
+	FONT-FAMILY: 'Times New Roman'; COLOR: #008000; FONT-SIZE: 12pt; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.tin-tieude-list {
+	PADDING-BOTTOM: 10px; PADDING-LEFT: 5px; FONT-FAMILY: 'Times New Roman'; COLOR: #008000; FONT-SIZE: 12pt; FONT-WEIGHT: bold; TEXT-DECORATION: none; PADDING-TOP: 14px
+}
+
+.container_sidebar_head {
+	BACKGROUND-IMAGE: url(images/blue_sidebar_bg.jpg); PADDING-BOTTOM: 0px; PADDING-LEFT: 10px; PADDING-RIGHT: 0px; BACKGROUND-REPEAT: repeat-x; FONT-FAMILY: Arial, Helvetica, sans-serif; HEIGHT: 28px; COLOR: #ffffff; FONT-SIZE: 14px; FONT-WEIGHT: bold; PADDING-TOP: 5px
+}
+.container_sidebar_head .text {
+	FLOAT: left
+}
+.container_sidebar_head .logo {
+	FLOAT: right
+}
+.container_sidebar {
+	BACKGROUND-IMAGE: url(images/blue_sidebar_fade.jpg); BORDER-BOTTOM: #1c66dd 1px solid; BORDER-LEFT: #1c66dd 1px solid; PADDING-BOTTOM: 3px; MARGIN: 0px; PADDING-LEFT: 3px; BORDER-SPACING: 0px; PADDING-RIGHT: 3px; BACKGROUND-REPEAT: repeat-x; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-POSITION: 50% top; COLOR: #4664be; FONT-SIZE: 11px; BORDER-TOP: #1c66dd 1px; BORDER-RIGHT: #1c66dd 1px solid; PADDING-TOP: 3px
+}
+
+/* sitemap */
+.main_path {
+	TEXT-ALIGN: left; HEIGHT: 68px; VERTICAL-ALIGN: bottom
+}
+.main_path A {
+	COLOR: #464646; TEXT-DECORATION: none
+}
+
+.hotnew {
+	COLOR:White;TEXT-DECORATION: none;font-weight:bolder		
+}
+
+.hotnew:link {
+	COLOR: White; TEXT-DECORATION: none;font-weight:bolder
+}
+.hotnew:hover {
+	COLOR: White; text-decoration:underline
+}
+
+
+.homenews {
+	TEXT-DECORATION: none;font-weight:normal		
+}
+
+.homenews:link {
+	TEXT-DECORATION: none;font-weight:normal
+}
+.homenews:hover {
+	text-decoration:underline
+}
+
+/* weather, rate, gold  prices*/
+.box-weather {
+	PADDING-BOTTOM: 2px; PADDING-LEFT: 4px; WIDTH: 286px; PADDING-RIGHT: 8px; BACKGROUND: url(Images/Background/box-weather.gif) #c8d4da repeat-x 50% top; PADDING-TOP: 2px
+}
+.txt-Weather {
+	TEXT-ALIGN: left; PADDING-BOTTOM: 5px; MARGIN: 5pt 0pt 0pt 5pt; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; FONT-FAMILY: Verdana; FONT-SIZE: 11px; PADDING-TOP: 5px
+}
+.box-weather P {
+	PADDING-BOTTOM: 5px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 5px
+}
+.weather {
+	WIDTH: 135px; PADDING-RIGHT: 10px
+}
+.slt-weather {
+	BORDER-BOTTOM: #9d9da1 1px solid; BORDER-LEFT: 0px; PADDING-BOTTOM: 2px; PADDING-LEFT: 2px; WIDTH: 110px; PADDING-RIGHT: 2px; FONT: 11px arial; HEIGHT: 20px; BORDER-TOP: #9d9da1 1px solid; BORDER-RIGHT: #9d9da1 1px solid; PADDING-TOP: 2px
+}
+.tbl-goldprice {
+	BACKGROUND-COLOR: #a8a8a8; FONT: 11px arial
+}
+.tbl-weather {
+	BACKGROUND-COLOR: #a8a8a8; FONT: 11px arial
+}
+.tbl-goldprice {
+	WIDTH: 97%
+}
+.tbl-weather {
+	WIDTH: 85%
+}
+.td-weather-title {
+	BACKGROUND-COLOR: #ffffff; WIDTH: 40px
+}
+.td-weather-data {
+	BACKGROUND-COLOR: #ffffff
+}
+.forex-rate {
+	OVERFLOW-X: hidden; HEIGHT: 58px; OVERFLOW: scroll
+}
+.gold-price {
+	PADDING-BOTTOM: 0px; MARGIN: 5px 0px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+.forex-rate {
+	PADDING-BOTTOM: 0px; MARGIN: 5px 0px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+
+/* home page*/
+.border1 {
+	BORDER-BOTTOM: #bcbcbc 1px solid; BORDER-LEFT: #bcbcbc 1px solid; BORDER-TOP: #bcbcbc 1px solid; BORDER-RIGHT: #bcbcbc 1px solid
+}
+
+.td-weather-data {
+	BACKGROUND-COLOR: #ffffff
+}
+.td-weather-title {
+	BACKGROUND-COLOR: #ffffff; WIDTH: 40px
+}
+.txt-Weather {
+	TEXT-ALIGN: left; PADDING-BOTTOM: 5px; MARGIN: 5pt 0pt 0pt 5pt; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; FONT-FAMILY: Verdana; FONT-SIZE: 11px; PADDING-TOP: 5px
+}
+.slt-weather {
+	BORDER-BOTTOM: #9d9da1 1px solid; BORDER-LEFT: 0px; PADDING-BOTTOM: 2px; PADDING-LEFT: 2px; WIDTH: 110px; PADDING-RIGHT: 2px; FONT: 11px arial; HEIGHT: 20px; BORDER-TOP: #9d9da1 1px solid; BORDER-RIGHT: #9d9da1 1px solid; PADDING-TOP: 2px
+}
+.fl {
+	FLOAT: left
+}
+.info {
+	FONT-FAMILY: verdana; COLOR: #000000; FONT-SIZE: 12px; FONT-WEIGHT: bold
+}
+.hompagetitle {
+	PADDING-BOTTOM: 10px; PADDING-LEFT: 10px; PADDING-RIGHT: 0px; FONT-FAMILY: Arial; COLOR: #000000; FONT-SIZE: 15px; FONT-WEIGHT: bold; PADDING-TOP: 4px
+}
+.textmain {
+	TEXT-ALIGN: justify; PADDING-BOTTOM: 4px; LINE-HEIGHT: 130%; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; FONT-FAMILY: Arial; COLOR: #000000; FONT-SIZE: 12px; PADDING-TOP: 4px
+}
+
+.link3:link {
+	TEXT-ALIGN: left; COLOR: #555555; TEXT-DECORATION: none
+}
+.link3:visited {
+	COLOR: #555555; TEXT-DECORATION: none
+}
+.link3:hover {
+	COLOR: #5aa4ed; TEXT-DECORATION: none
+}
+.link4:link {
+	FONT-FAMILY: Arial; COLOR: #5aa4ed; FONT-SIZE: 12px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.link4:visited {
+	FONT-FAMILY: Arial; COLOR: #5aa4ed; FONT-SIZE: 12px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.link4:hover {
+	FONT-FAMILY: Arial; COLOR: #5aa4ed; FONT-SIZE: 12px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+/* second class layout*/
+#left1 {
+	float: left;
+	width: 100px;
+	
+.nd_newtitle1 {
+	TEXT-ALIGN: left; LINE-HEIGHT: 18px; COLOR: #010101; VERTICAL-ALIGN: top; FONT-WEIGHT: bold; PADDING-TOP: 15px
+}
+
+}
+.news_textdate {
+	COLOR: #777777
+}
+.nd_content {
+	TEXT-ALIGN: left; LINE-HEIGHT: 20px; PADDING-RIGHT: 15px; FONT-FAMILY: Arial, Helvetica, sans-serif !important; FONT-SIZE: 12px !important
+}
+.nd_content A {
+	COLOR: #464646; FONT-WEIGHT: bold
+}
+.nd_content A:hover {
+	COLOR: #0163af; FONT-WEIGHT: bold
+}
+
+#search1 {
+	float: left;
+	border:1;
+
+	
+	width: 1000px;
+
+}
+#content1 {
+	float: right;
+	border:0;
+
+	
+	width: 765px;
+
+}
+.new_bg3 {
+	TEXT-ALIGN: left; PADDING-LEFT: 5px; BACKGROUND: url(Images/tab8.jpg) no-repeat left top; HEIGHT: 30px; COLOR: #444446; FONT-WEIGHT: bold
+}
+.new_bg3 A {
+	COLOR: #444446; TEXT-DECORATION: none
+}
+.new_bg4 {
+	TEXT-ALIGN: left; PADDING-LEFT: 6px; BACKGROUND: url(images/tab2.jpg) no-repeat left top; HEIGHT: auto; COLOR: #767676
+}
+
+.new_bg {
+	BACKGROUND: url(images/tab7.jpg) repeat-y; HEIGHT: auto
+}
+.new_bg1 {
+	TEXT-ALIGN: left; PADDING-LEFT: 6px; BACKGROUND: url(Images/tab2.jpg) no-repeat left top; HEIGHT: 30px; COLOR: #444446;
+}
+.new_bg1 A {
+	COLOR: #444446; TEXT-DECORATION: none
+}
+
+
+/* layout */
+#content { margin: 10px auto; width: 963px; }
+#logo { margin: 0 0 5px 0; background: #fff url(images/banner.jpg) no-repeat; height:80px; width:959px;}
+
+#slogan { font-size: 1.0em; margin: 0 0 10px 2px;padding: 8px 0 0px 300px; color: #808080;  }
+#top_info { line-height: 27px; float: right; color: #808080; background: transparent; margin: 12px 5px 7px 0; text-align: right; height: 74px; }
+
+/* round blue login button */
+#loginbutton a { text-decoration: none; width: 24px; padding: 7px 12px; margin: 0 0 0 8px; height: 28px; background: #fff url(images/lb.gif) no-repeat; color: #000; }
+#loginbutton a:hover{ background: #fff url(images/lbhover.gif) no-repeat; color: #000;}
+
+/* main horizontal menu */
+#tablist{ padding: 0px 0; margin: 0; float: left; }
+	#tablist li{ list-style: none; display: inline; margin: 0; }
+	#tablist li a{
+		text-decoration: none;
+		padding: 4px 22px;
+		margin-right: 2px;
+		background: #808080 url(images/corner.gif) no-repeat top right;
+		font-weight: bold;
+		color: #fff;
+	}
+	#tablist li a:hover{
+		background: #6495AB url(images/corner.gif) no-repeat top right;
+		color: #fff;
+	}
+	#tablist li a.current{
+		background: #9FC7D8 url(images/corner.gif) no-repeat top right;
+		color: #2F637A;
+		padding: 6px 22px;
+	}
+	#tablist .key { text-decoration: underline; }
+
+/* main menu topics */
+#topics {
+	clear: left;
+	float: left;
+	width: 642px;
+	background: #F3EC90 url(images/topicsbg.gif) repeat-x left bottom;
+	padding: 8px 5px;
+	margin: 0 0 5px 0;
+	color: #fff;
+	height: 59px;
+}
+	#topics li a { background-image: url(images/bullet.gif); background-repeat: no-repeat; background-position: center left;  padding: 0 0 0 12px; }
+
+/* main menu search */
+#SearchItem
+{
+	BORDER-RIGHT-WIDTH:0;
+	WIDTH: 18px; 
+	BORDER-TOP-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	HEIGHT: 18px; 
+	BORDER-LEFT-WIDTH: 0px
+}
+#search {
+	float: right;
+	border:1
+	text-align: left;
+	color: #000;
+	border: 0;
+	padding: 6px 47px 12px 0px;
+	width: 128px;
+
+}
+	/* search form styling */
+	form, form p { margin: 0; padding: 0; line-height: 16px; }
+	
+		.search { width: 170px; border: 1px solid #357994; background: #fff; color: #478F36; padding: 4px; margin: 0; font-weight: bold; font-size: 1.3em;  }
+		.button { padding: 4px; font: bold 1em Arial, Sans-Serif; }
+
+/* left side */
+#left {
+	float: left;
+	width: 788px;
+	
+	margin-top: 4px;
+}
+	.subheader {
+		margin: 0 0 10px 0;
+		padding: 8px;
+		background: #f4f4f4 url(images/bgshade.gif) repeat-x;
+		color: #808080;
+		border-bottom: 1px solid #ccc;
+	}
+	.left_articles {
+		margin: 0px 0 10px 0;
+		background: #fff url(images/bgshade.gif) repeat-x;
+		color: #454545;
+		padding: 15px 15px 5px 10px;
+	}
+		.date { font-size: .9em; padding: 0 0 0 12px; background: #fff url(images/news.gif) no-repeat center left; color: #808080; }
+		.bigimage {
+			float: left;
+			clear: left;
+			border: 1px solid #ccc;
+			background: #eee;
+			color: #000;
+			width: 200px;
+			height: 150px;
+			margin: 0 15px 10px 0;
+		}
+	.left_box {
+		background: #f4f4f4;
+		color: #808080;
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		padding: 15px;
+		margin: 0 0 15px 0;
+	}
+	.thirds {
+		float: left;
+		width: 186px;
+		padding: 0 10px 0 10px;
+	}		
+		
+/* right side */
+#right {
+	float: right;
+	width: 180px;
+	margin: 0 0 0px 0;
+	border:1;
+}
+	.right_articles {
+		border: 1px solid #ccc;
+		padding: 8px;	
+		margin: 0 0 10px 0;
+		background: #eee;
+		color: #454545;
+	}
+	.image { float: left; margin: 0 9px 3px 0; }
+	.notes {
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		
+		margin: 0 0 10px 0;
+		
+		color: #454545;
+	}
+	.SubcriberDevelopment {
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		padding: 17px 10px 17px 80px;	
+		margin: 0 0 10px 0;
+		background: #fff url(images/SubcriberDevelopment.gif) no-repeat center left;
+		color: #454545;
+	}
+	.admin {
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		padding:  17px  17px 17px 80px;	
+		margin: 5px 5px 5px 15px;
+		background: #fff url(images/monitor_48.png) no-repeat center left;
+		color: #648ABD;
+		font: Arial;
+	}
+	.account {
+		border-top: 1px dotted #ccc;
+		border-bottom: 1px dotted #ccc;
+		padding:  17px  17px 17px 80px;	
+		margin: 5px 5px 5px 15px;
+		background: #fff url(images/key_48.png) no-repeat center left;
+		color: #648ABD;
+		font: Arial;
+	}
+/* footer */
+#footer { 
+	clear: both; 
+	color: #808080;
+	background: #FFF url(images/bg191.jpg) no-repeat;
+	height:80px;
+	padding: 10px 15px;
+	border-top: 1px solid #ccc;
+}
+	#footer .right { float: right; }
+/* CSS classes for the top header of the products.aspx page */
+
+#ProductTitle
+{
+	text-align:center;	
+}
+
+.MainProductContent
+{
+	float:left;
+	margin-right:0px;
+}
+
+/* CSS classes for the DataList that provides the product listing */
+
+#product
+{
+	width:175px;	
+}
+
+.productimage
+{
+	width:105px;
+	margin-left:25px;
+	padding-right:0px;
+	float:left;
+}
+
+.productdetails
+{
+	float:right;
+	width:125px;
+	margin-top:5px;
+	margin-bottom:5px;
+}
+
+.productaddbutton
+{
+	float:left;
+}
+.title
+{
+	font-family: arial, Helvetica, sans-serif;
+	font-size: medium;
+	font-weight: bold;
+	font-style: normal;
+	color: #000066;
+	line-height: normal;
+	vertical-align: baseline;
+	
+}
+.tdtitle
+{
+	background-color: #FFCCFF;
+}
+.field-input
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-weight: normal;
+	font-style: normal;
+}
+.img-subject {width: 130px; height: auto; border:1px solid #a5a5a5; margin-right:8px; margin-top:2px;margin-bottom:8px;}
+.img-subjecthot {width: 300; height: auto;border:1px solid #a5a5a5; margin-right:8px; margin-top:2px;margin-bottom:8px;}
+.img-products {width: 130px; height: 100px; border:1px solid #a5a5a5; margin-right:8px; margin-top:2px;margin-bottom:8px;}
+
+.fl {float:left;}
+
+.titleNews
+{
+	font-family: verdana;
+	font-size: small;
+	font-weight: bold;
+	font-style: normal;
+	font-variant: normal;
+	color: #990000;
+}
+.Lead1                  { font-family: 'Arial'; font-size: 11px; color: #919090; font-weight: bold }
+/**
+NavaBar
+**/
+#nav {
+	position: absolute;
+	left: 550px;
+	top: 40px;
+	width: 200px;
+}
+
+#nav, #nav a {
+	color: white;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+#nav a:hover {
+	text-decoration: underline;
+}
+
+#browse {
+	float: left;
+	width: 300px;
+	margin: 0;
+	padding: 0;
+	background: white;
+	border-bottom: 2px solid white;
+}
+
+#browse dt {
+	background: #F8C055; bottom repeat-x;
+	color: #fff;
+	margin: 2px 2px 1px 2px;
+	padding: 6px 0;
+	text-align: center;
+	font-weight: bold;
+}
+
+#browse dd {
+	background: #227293;
+	border-bottom: 1px solid #659db4;
+	padding: 0;
+	margin: 0 2px;
+}
+
+#browse dd a {
+	color: white;
+	font-weight: bold;
+	text-decoration: none;
+	display: block;
+	padding: 3px 22px;
+}
+
+* html #browse dd {
+	padding: 3px 22px;
+	padding: 0;
+}
+
+* html #browse dd a {
+	display: inline;
+	display: block;
+}
+
+#browse dd a:hover {
+	background: #74a7b7;
+}
+
+#browse .first {
+	padding-top: 10px;
+}
+
+#browse .last {
+	padding-bottom: 8px;
+	border-bottom: 1px solid white;
+}
+
+#browse .searchform {
+	padding: 10px;
+}
+
+#browse .text, #browse select {
+	width: 160px;
+}
+
+#browse form {
+	margin: 0;
+	padding: 0;
+}
+
+#browse form div {
+	padding-bottom: 8px;
+	width: 165px; 
+}
+#footnav {
+	position: absolute;
+	text-align: right;
+	right: 10px;
+	top: 0px;
+	padding: 8px 0 5px 0;
+}
+/**
+NavaBar
+**/
+/* $Id: example.css,v 1.5 2006/03/27 02:44:36 pat Exp $ */
+
+/*--------------------------------------------------
+  REQUIRED to hide the non-active tab content.
+  But do not hide them in the print stylesheet!
+  --------------------------------------------------*/
+.tabberlive .tabbertabhide {
+ display:none;
+}
+
+/*--------------------------------------------------
+  .tabber = before the tabber interface is set up
+  .tabberlive = after the tabber interface is set up
+  --------------------------------------------------*/
+.tabber {
+}
+.tabberlive {
+ margin-top:1em;
+}
+
+/*--------------------------------------------------
+  ul.tabbernav = the tab navigation list
+  li.tabberactive = the active tab
+  --------------------------------------------------*/
+ul.tabbernav
+{
+ margin:0;
+ padding: 3px 0;
+ border-bottom: 1px solid #778;
+ font: bold 12px Verdana, sans-serif;
+}
+
+ul.tabbernav li
+{
+ list-style: none;
+ margin: 0;
+ display: inline;
+}
+
+ul.tabbernav li a
+{
+ padding: 3px 0.5em;
+ margin-left: 3px;
+ border: 1px solid #778;
+ border-bottom: none;
+ background: #DDE;
+ text-decoration: none;
+}
+
+ul.tabbernav li a:link { color: #448; }
+ul.tabbernav li a:visited { color: #667; }
+
+ul.tabbernav li a:hover
+{
+ color: #000;
+ background: #AAE;
+ border-color: #227;
+}
+
+ul.tabbernav li.tabberactive a
+{
+ background-color: #fff;
+ border-bottom: 1px solid #fff;
+}
+
+ul.tabbernav li.tabberactive a:hover
+{
+ color: #000;
+ background: white;
+ border-bottom: 1px solid white;
+}
+
+/*--------------------------------------------------
+  .tabbertab = the tab content
+  Add style only after the tabber interface is set up (.tabberlive)
+  --------------------------------------------------*/
+.tabberlive .tabbertab {
+ padding:5px;
+ border:1px solid #aaa;
+ border-top:0;
+
+ /* If you don't want the tab size changing whenever a tab is changed
+    you can set a fixed height */
+
+ /* height:200px; */
+
+ /* If you set a fix height set overflow to auto and you will get a
+    scrollbar when necessary */
+
+ /* overflow:auto; */
+}
+
+/* If desired, hide the heading since a heading is provided by the tab */
+.tabberlive .tabbertab h2 {
+ display:none;
+}
+.tabberlive .tabbertab h3 {
+ display:none;
+}
+
+/* Example of using an ID to set different styles for the tabs on the page */
+.tabberlive#tab1 {
+}
+.tabberlive#tab2 {
+}
+.tabberlive#tab2 .tabbertab {
+ height:200px;
+ overflow:auto;
+}
+/* Menu Style */
+
+#page_menu {
+	margin : 0px auto;
+	width : 684px;
+	height : 35px;
+	float : none;
+	clear : both;
+	text-align : center;
+}
+
+#page_menu ul {
+	height : 35px;
+}
+
+#page_menu li {
+	padding : 12px 24px 0px;
+	height : 14px;
+	float : left;
+	display : block;
+	position: relative;
+}
+
+
+/* Main Body Style */
+
+#page_wrapper {
+	margin : 0px auto;
+	width : 753px;
+	text-align : justify;
+	display : block;
+	clear : both;
+}
+
+#page_leftcol {
+	width : 179px;
+	float : left;
+}
+
+#page_maincol {
+	margin-left : 14px;
+	width : 362px;
+	float : left;
+}
+
+#page_rightcol {
+	margin-left : 13px;
+	width : 185px;
+	float : left;
+}
+
+
+/* Left Column Style */
+
+.leftcol_box {
+	width : 177px;
+	background : #fff;
+	overflow : hidden;
+	display : block;
+	clear : both;
+}
+
+.leftcol_box h2 {
+	padding : 7px 0px;
+	width : 177px;
+	height : 11px;
+	color : #fff;
+	font-size : 11px;
+	line-height : 11px;
+	font-weight : bold;
+}
+
+.leftcol_box h2 span {
+	left : 13px;
+	display : block;
+	position : relative;
+}
+
+.leftcol_box .content {
+	margin : 15px 14px;
+	width : 149px;
+}
+
+.leftcol_box .footnote {
+	padding-left : 5px;
+	padding-right : 5px;
+	text-align : justify;
+	color : #949393;
+	clear : both;
+}
+
+.leftcol_box form {
+	width : 149px;
+	float : none;
+}
+
+#books_search {
+	
+}
+
+#books_search dt {
+	background-color : #7EB610;
+	border-bottom : #A2B565 1px solid;
+	
+	
+	margin: 2px 2px 1px 2px;
+	padding: 6px 0;
+	text-align: center;
+	font-weight: bold;
+}
+
+#books_search a {
+	color : #D14A4A;
+	font-weight : bold;
+}
+
+#books_search a:hover {
+	color : #EF7C7C;
+	text-decoration : none;
+	position : static;
+}
+
+#books_search input {
+	margin-bottom : 14px;
+	width : 140px;
+}
+
+#books_search select {
+	margin-left : 0px;
+	margin-bottom : 14px;
+	width : 100px;
+	float : left;
+	clear : right;
+}
+
+#books_search input.submit {
+	margin-left : 9px;
+	width : 28px;
+	height : 16px;
+	float : right;
+}
+
+#catalog h2 {
+	background-color : #F8C055;
+	border-bottom : #F8C055 1px solid;
+}
+
+#catalog .content {
+	text-align : center;
+}
+
+#catalog ul {
+	margin-left : 4px;
+	margin-right : 4px;
+	margin-bottom : 14px;
+	width : 141px;
+	height : 97px;
+	background : url('images/catalog_bg.gif') 0px 0px;
+	overflow : hidden;
+}
+
+#catalog li {
+	display : block;
+	float : left;
+}
+
+#catalog li span {
+	padding-top : 6px;
+	padding-bottom : 5px;
+	width : 20px;
+	text-align : center;
+	position : relative;
+	display : block;
+}
+
+#catalog li a {
+	color : #B0ADAD;
+	font-size : 11px;
+	font-weight : bold;
+	text-decoration : none;
+}
+
+#catalog a:hover {
+	color : #716E6E;
+}
+
+#catalog .footnote {
+	font-weight : bold;
+	line-height : 13px;
+}
+
+#catalog .footnote h4 {
+	padding-bottom : 5px;
+	color : #716E6E;
+	text-transform : uppercase;
+	font-size : 9px;
+}
+
+#catalog .footnote em {
+	color : #D14A4A;
+	font-style : normal;
+}
+
+#knowmore {
+	margin-top : 13px;
+	width : 179px;
+	height : 114px;
+	overflow : hidden;
+	background : url('images/knowmore_bg.gif') #83A028 no-repeat 0px 0px;
+	color : #FEFEFE;
+	text-align : justify;
+}
+
+#knowmore h2 {
+	height: 23px;
+	background : url('images/header_knowmore.gif') no-repeat 0px 0px;
+}
+
+#knowmore span.image {
+	float : left;
+	display : block;
+	width : 58px;
+	height : 45px;
+}
+
+#knowmore p {
+	margin-left : 10px;
+	width : 160px;
+}
+
+#knowmore .readmore {
+	margin-right : 5px;
+	text-align : right;
+	font-weight : bold;
+	clear : both;
+}
+
+#knowmore a {
+	color : #fff;
+}
+
+#newsletter h2 {
+	background-color : #58A4DE;
+	border-bottom : #58A4DE 1px solid;
+}
+
+#newsletter .content {
+	margin : 8px 14px 5px;
+	width : 149px;
+}
+
+#newsletter input {
+	margin-bottom : 8px;
+	width : 140px;
+}
+
+#newsletter input.submit {
+	margin-bottom : 10px;
+	width : 66px;
+	height : 17px;
+	float : right;
+}
+
+
+/* Main Column Style */
+
+#maincol_top {
+	margin-top : 13px;
+	width : 362px;
+	height : 137px;
+	background : url('images/maincol_bg.gif') repeat-x 0px 0px;
+	overflow : hidden;
+}
+
+#maincol_top h2 {
+	width : 121px;
+	height : 32px;
+	background : url('images/maincol_header.gif') no-repeat 0px 0px;
+}
+
+#maincol_top .sideimg {
+	position : absolute;
+	background : url('images/maincol_img.gif') no-repeat bottom left;
+	width : 87px;
+	height : 137px;
+}
+
+#maincol_top .content {
+	position : absolute;
+	margin-left : 95px;
+	width : 255px;
+	color : #fff;
+}
+
+#maincol_top .readmore {
+	margin-top : 8px;
+	text-align : right;
+}
+
+#maincol_top a {
+	color : #fff;
+	font-weight : bold;
+	text-decoration : none;
+}
+
+#maincol_top a:hover {
+	text-decoration : underline;
+}
+
+.maincol_box {
+	width : 360px;
+	background : url('images/maincol_vline.gif') #fff repeat-y 180px 0px;
+	overflow : hidden;
+}
+
+.maincol_box h2 {
+	width : 360px;
+	height : 26px;
+}
+
+#bestsellers {
+	overflow : hidden;
+	background : url('images/maincol_hline.gif') 0px 27px;
+}
+
+#bestsellers h2 {
+	background : url('images/header_bestsellers.gif') #075B9B no-repeat 0px 0px;
+}
+
+#bestsellers .content {
+	width : 179px;
+	height : 235px;
+	float : left;
+	overflow : hidden;
+}
+
+#bestsellers .wrapper {
+	margin-top : 10px;
+	margin-left : 10px;
+	position : absolute;
+	
+}
+
+#bestsellers .bookcover {
+	
+	float : left;
+	position : static;
+}
+
+
+
+#bestsellers .info {
+	float : none;
+	
+}
+
+#bestsellers .price h3 {
+	color : #E9993D;
+	font-size : 9px;
+	font-weight : bold;
+	float : left;
+	
+}
+
+#bestsellers .buynow {
+	font-weight : bold;
+	float : right;
+	font-size : 9px;
+}
+
+#bestsellers .buynow a {
+	color : #577D0E;
+}
+
+#bestsellers .buynow a:hover {
+	color : #7FAA2D;
+	text-decoration : underline;
+}
+/* RSS */
+#latest h2 {
+	background-color : #58A4DE;
+	border-bottom : #58A4DE 1px solid;
+	color: #fff;
+	margin: 2px 2px 1px 2px;
+	padding: 6px 0;
+	text-align: center;
+	
+	font-size : 12px;
+}
+
+#latest .wrapper {
+	position : relative;
+	margin : 0px 9px;
+	
+	overflow : hidden;
+}
+
+#latest h3 {
+	clear : both;
+	margin-top : 15px;
+	margin-bottom : 10px;
+	color : #234662;
+	font-size : 9px;
+	font-weight : bold;
+}
+
+#latest .thumbnail {
+	margin-right : 5px;
+	margin-bottom : 5px;
+	float : left;
+	position : static;
+}
+
+#latest p {
+	margin-top : 2px;
+	margin-bottom : 12px;
+}
+
+#latest .readmore {
+	margin : 30px 0px 5px;
+	text-align : right;
+	clear : both;
+	float : none;
+	font-weight : bold;
+}
+
+#latest .readmore a {
+	color : #5C5E5F;
+	text-decoration : none;
+}
+
+#latest .readmore a:hover {
+	color : #8C8F91;
+	text-decoration : none;
+}
+/** .paging {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+}
+.paging a{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #1e5f7b;
+	text-decoration: none;
+}
+.paging a:hover{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #990000;
+	text-decoration: underline;
+} */
+
+table.helpT
+{ text-align: left;
+font-family: Verdana;
+font-weight: normal;
+font-size: 11px;
+color: #404040;
+width: 500px;
+background-color: #fafafa;
+border: 1px #6699CC solid;
+border-collapse: collapse;
+border-spacing: 0px; } 
+
+td.helpHed
+{ border-bottom: 2px solid #6699CC;
+border-left: 1px solid #6699CC;
+background-color: #BEC8D1;
+text-align: left;
+text-indent: 5px;
+font-family: Verdana;
+font-weight: bold;
+font-size: 11px;
+color: #404040; }
+
+td.helpBod
+{ border-bottom: 1px solid #9CF;
+border-top: 0px;
+border-left: 1px solid #9CF;
+border-right: 0px;
+text-align: left;
+text-indent: 10px;
+font-family: Verdana, sans-serif, Arial;
+font-weight: normal;
+font-size: 11px;
+color: #404040;
+background-color: #fafafa; }
+
+table.sofT
+{ text-align: left;
+font-family: Verdana;
+font-weight: normal;
+font-size: 11px;
+color: #404040;
+width: 680px;
+background-color: #fafafa;
+border: 2px #6699CC solid;
+border-collapse: collapse;
+border-spacing: 0px; 
+
+} 
+
+/* Post */
+
+.post {
+}
+
+.post .title {
+	background: #3C74E6 url(images/img06.gif) repeat-x;
+	font-size: 1em;
+	text-transform: uppercase;
+	color: #FFFFFF;
+	font-family: Verdana;
+	font-weight: bold;
+}
+
+.post .title span {
+	display: block;
+	height: 20px;
+	padding: 5px 0 0 5px;
+	
+}
+
+.post .date {
+	margin-top: -25px;
+	padding-bottom: 10px;
+	padding-right: 20px;
+	text-align: right;
+	font-size: x-small;
+	color: #FFFFFF;
+}
+
+.post .date .month {
+}
+
+.post .date .day {
+}
+
+.post .date .year {
+}
+
+.post .meta {
+	clear: both;
+}
+
+.post .meta p {
+	margin: 0;
+	padding: 10px 20px 40px 20px;
+	border-top: 1px dotted #CCCCCC;
+	line-height: normal;
+	font-size: x-small;
+}
+
+.post .story {
+	padding: 20px;
+	border-top: 1px solid #FFFFFF;
+	background: url(images/img07.gif) repeat-x;
+}
+
+/*Credits: Dynamic Drive CSS Library */
+/*URL: http://www.dynamicdrive.com/style/ */
+
+a.ovalbutton{
+background: transparent url('images/oval-blue-left.gif') no-repeat top left;
+display: block;
+float: left;
+font: normal 12px Verdana bolder; /* Change 13px as desired */
+line-height: 16px; /* This value + 4px + 4px (top and bottom padding of SPAN) must equal height of button background (default is 24px) */
+height: 24px; /* Height of button background height */
+padding-left: 11px; /* Width of left menu image */
+text-decoration: none;
+}
+
+a:link.ovalbutton, a:visited.ovalbutton, a:active.ovalbutton{
+color: #494949; /*button text color*/
+}
+
+a.ovalbutton span{
+background: transparent url('images/oval-blue-right.gif') no-repeat top right;
+display: block;
+padding: 4px 11px 4px 0; /*Set 11px below to match value of 'padding-left' value above*/
+}
+
+a.ovalbutton:hover{ /* Hover state CSS */
+background-position: bottom left;
+}
+
+a.ovalbutton:hover span{ /* Hover state CSS */
+background-position: bottom right;
+color: black;
+
+}
+
+.buttonwrapper{ /* Container you can use to surround a CSS button to clear float */
+overflow: hidden; /*See: http://www.quirksmode.org/css/clearing.html */
+width: 100%;
+}
+
+.RegularButton {
+        background-color:#ffffff;
+        color:#FFFFFF;
+        font-weight:bold;
+}
+
+
+.BlueButton
+   {
+     background: blue;
+     color: Yellow !important;
+    border-top: 1px dotted #CCCCCC;
+	line-height: normal;
+   }
+   
+   
+.buttonStyle
+{
+background-color: #ffc080; background-image: none; border-style:solid; border-width:1; border-color: Gray
+
+}
+
+.btn {
+	float: left;
+	clear: both;
+	background: url(images/btn_left.png) no-repeat;
+	padding: 0 0 0 10px;
+	margin: 5px 0;
+}
+.btn a{
+	float: left;
+	height: 25px;
+	background: url(images/btn_stretch.png) repeat-x left top;
+	line-height: 25px;
+	padding: 0 10px;
+	color: #fff;
+	font-size: 1em;
+	text-decoration: none;
+}
+.btn span {
+	background: url(images/btn_right.png) no-repeat;
+	float: left;
+	width: 10px;
+	height: 25px;
+}
+.btn_addtocart { background-color: green; }
+.btn_checkout { background-color: red; }
+.btn_learnmore { background-color: orange; }
+.btn_try { background-color: #002c85; }
+.clear {
+	clear: both;
+}

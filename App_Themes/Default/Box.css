@@ -1,0 +1,19 @@
+﻿
+.bo_chung {
+	BACKGROUND-IMAGE: url(BoxImages/0_back_hearder_new.png)
+}
+.bo_chung_white {
+	BACKGROUND-IMAGE: url(BoxImages/0_back_hearder_new_white.png)
+}
+.bo_chung2 {
+	BACKGROUND-IMAGE: url(BoxImages/tracuu1.gif)
+}
+.bo_chung3 {
+	BACKGROUND-IMAGE: url(BoxImages/0_back_hearder2.png)
+}
+.bo_chung1 {
+	BACKGROUND-IMAGE: url(BoxImages/0_back_under.gif); background-position:center; background-repeat:repeat-x; }
+
+.table_spvadv {
+	BORDER-LEFT: #b2b2b2 1px solid; PADDING-LEFT: 1px; PADDING-RIGHT: 1px; BORDER-RIGHT: #b2b2b2 1px solid; PADDING-TOP: 0px;
+}
